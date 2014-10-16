@@ -20,13 +20,17 @@ statement2;
 _Please note that block statements do not provide a scope. In other languages such as Java, something inside curly brackets are considered private to that area, but this is not the case in JavaScript_
 
 #### Variable Statement
-Variables must be declared with the `var` keyword. You can optionally also assign a value when you declare variables. Once declared, the `var` keyword must not be used.
+Variables must be declared with the `var` keyword followed by the name of the variable. You can optionally also assign a value when you declare variables. Once declared, the `var` keyword must not be used.
 
 ```JavaScript
-var someVariable;
-var myVariable = 5;
-myVariable = 6;
+var some;
+var other = 5;
+other = 6;
 ```
+
+Names of variables must not be one of the keywords or built-in global variables.
+
+#### 
 
 ### Objects
 An _object_ in _JavaScript_ 
@@ -49,3 +53,4 @@ The _type_ attribute indicates the type of script. It is necessary to specify th
 The _src_ attribute gives the name of the file that contains the _JavaScript_ source code. 
 
 ## Where can I find more information?
+[Mozilla JavaScript Reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference)
