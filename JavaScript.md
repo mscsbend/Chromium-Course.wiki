@@ -95,6 +95,10 @@ Outputs:
 9
 ```
 
+The `console` is a global object that can output information to the browser's log.
+
+To see the log, use the Chrome browser developer tools.
+
 ### Objects
 An _object_ in _JavaScript_ 
 
