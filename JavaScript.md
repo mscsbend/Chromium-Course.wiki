@@ -54,7 +54,7 @@ Everything else is considered `true`.
 #### For Statement
 The _for_ statement creates a loop. The statement takes three _expressions_ separated by semicolon enclosed in parentheses followed by the statement to execute.
 
-The first expressions is the initial statement to execute.
+The first expression is the initial statement to execute.
 
 Then comes a _condition_ that has to be `true` in order for the loop to continue.
 
@@ -82,7 +82,18 @@ for(var i=1; i<10; i++) {
 }
 ```
 
-
+Outputs:
+```
+1
+2
+3
+4
+5
+6
+7
+8
+9
+```
 
 ### Objects
 An _object_ in _JavaScript_ 
