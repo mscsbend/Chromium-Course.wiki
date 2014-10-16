@@ -73,7 +73,7 @@ So the order of execution is:
 4. afterIteration
 5. condition
 
-Steps 3-5 will be repeated as long as the condition is `true`.
+Steps 3-5 will be repeated as long as the condition is `true`. If the condition is initially `false`, they will not be executed at all.
 
 Example:
 ```JavaScript
