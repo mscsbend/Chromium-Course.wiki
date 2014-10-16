@@ -113,7 +113,7 @@ var log = function(argument) {
 
 Declaration:
 ```JavaScript
-function(argument) {
+function log(argument) {
   console.log(argument);
 }
 ```
