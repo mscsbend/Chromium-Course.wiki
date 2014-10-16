@@ -2,3 +2,4 @@
 * [HTML5](HTML5)
 * [CSS](CSS)
 * [JavaScript](JavaScript)
+* [Interacting with the DOM](DOM)
