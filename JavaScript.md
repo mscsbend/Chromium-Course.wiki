@@ -99,6 +99,25 @@ The `console` is a global object that can output information to the browser's lo
 
 To see the log, use the Chrome browser developer tools.
 
+### Functions
+Functions is a way of grouping statements together and giving the group a name. This is convenient if you want to execute the same statements from different areas of you application.
+
+A function can be created in two different ways. Either as an expression or a declaration.
+
+Expression:
+```JavaScript
+var log = function(argument) {
+  console.log(argument);
+}
+```
+
+Declaration:
+```JavaScript
+function(argument) {
+  console.log(argument);
+}
+```
+
 ### Objects
 An _object_ in _JavaScript_ 
 
