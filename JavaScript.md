@@ -46,8 +46,43 @@ if(a < 6) {
 
 Since the variable `a` has the value `5` which is less than `6`, statements `statement1` and `statement2` will be executed.
 
-The following is considered `false`:
-**`undefined`, `null`, `0`, `NaN`, `""`**
+The following values are considered `false`:
+> `undefined`, `null`, `0`, `NaN`, `""`
+
+Everything else is considered `true`.
+
+#### For Statement
+The _for_ statement creates a loop. The statement takes three _expressions_ separated by semicolon enclosed in parentheses followed by the statement to execute.
+
+The first expressions is the initial statement to execute.
+
+Then comes a _condition_ that has to be `true` in order for the loop to continue.
+
+The final expression is the statement to execute after each iteration of the loop.
+
+```JavaScript
+for(initialStatement; condition; afterIteration)
+  loopStatement
+```
+
+So the order of execution is:
+
+1. initialStatement
+2. condition
+3. loopStatement
+4. afterIteration
+5. condition
+
+Steps 3-5 will be repeated as long as the condition is `true`.
+
+Example:
+```JavaScript
+for(var i=1; i<10; i++) {
+  console.log(i);
+}
+```
+
+
 
 ### Objects
 An _object_ in _JavaScript_ 
