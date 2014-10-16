@@ -30,7 +30,24 @@ other = 6;
 
 Names of variables must not be one of the keywords or built-in global variables.
 
-#### 
+#### If...else Statement
+The _if...else_ statement is used to execute some statements if a condition is `true` and something else if it is `false`.
+
+```JavaScript
+var a = 5;
+if(a < 6) {
+  statement1;
+  statement2;
+} else {
+  statement3;
+  statement4;
+}
+```
+
+Since the variable `a` has the value `5` which is less than `6`, statements `statement1` and `statement2` will be executed.
+
+The following is considered `false`:
+**`undefined`, `null`, `0`, `NaN`, `""`**
 
 ### Objects
 An _object_ in _JavaScript_ 
@@ -53,4 +70,4 @@ The _type_ attribute indicates the type of script. It is necessary to specify th
 The _src_ attribute gives the name of the file that contains the _JavaScript_ source code. 
 
 ## Where can I find more information?
-[Mozilla JavaScript Reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference)
+> [Mozilla JavaScript Reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference)
