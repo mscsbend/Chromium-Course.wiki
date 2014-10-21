@@ -1,1 +1,1 @@
-# Slide 15 Puzzle
+# What is it?
