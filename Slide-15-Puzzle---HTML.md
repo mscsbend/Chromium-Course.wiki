@@ -1,0 +1,15 @@
+```HTML
+<!DOCTYPE html>
+
+<html>
+<head>
+  <title>SlidePuzzle</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="text/javascript" src="main.js"></script>
+</head>
+
+<body>
+  <canvas id="puzzle" height="500px" width="500px" />
+</body>
+</html>
+```
