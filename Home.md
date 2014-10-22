@@ -1,2 +1,6 @@
-Welcome to the Chromium-Course wiki!
-And some change
+## What is it?
+This is a course in creating Chromium Applications.
+
+## Why should I care?
+Because programming is creative and fun. 
+
