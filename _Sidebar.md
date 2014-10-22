@@ -6,3 +6,4 @@
 * [Slide 15 Puzzle](Slide 15 Puzzle)
   + [HTML](Slide 15 Puzzle - HTML)
   + [JavaScript](Slide 15 Puzzle - JavaScript)
+  + [Demo](http://mscsbend.github.io/puzzle/)
