@@ -1,4 +1,5 @@
 # JavaScript
+[[What is it?|#what-is-it]]
 ## What is it?
 _JavaScript_ is a programming language. Even though the name contains _Java_, it has little to do with this programming language.
 
