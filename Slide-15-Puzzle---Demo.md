@@ -1,1 +1,0 @@
-<script type="text/javascript" src="https://github.com/mscsbend/Chromium-Course/wiki/test.js"></script>
