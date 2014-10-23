@@ -33,12 +33,15 @@ Example
 ```
 
 ### Fonts
-The `*` selector points to every element. In the example above we are setting the `font-family` for every element to `sans-serif`.
+In the example above we are setting the `font-family` for every element to `sans-serif`.
 
 ![Sans-serif versus Serif](fonts.png)
 
 ### Selectors
 The selector is the pointer to elements in the HTML page.
 
+The `*` selector points to every element.
+
+By specifying the name of an HTML element, you select every element with that name. For instance, if the selector is `div`, every `div` element in the web page is styled according to the statements you give inside the curly brackets following the selector.
 
 ## Where can I find more information?
