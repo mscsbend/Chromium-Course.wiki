@@ -16,6 +16,24 @@ Since the link element can also be used for other things, we need to tell the br
 
 The href attribute indicate the location of the CSS files. If it is in the same folder as the HTML file, you can just put the file name.
 
+Each styling element in the CSS file starts with a comma-separated list of selectors, followed by a semicolon separated list of statements in curly brackets like this:
+
+```css
+selector[, selector...] {
+  attribute: value;
+  [attribute: value;]
+  ...
+}
+```
+
+Example
+```css
+* {
+  font-family: sans-serif;
+}
+```
+
 ### Selectors
+The selector is the pointer
 
 ## Where can I find more information?
