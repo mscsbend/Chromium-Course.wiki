@@ -44,4 +44,17 @@ The `*` selector points to every element.
 
 By specifying the name of an HTML element, you select every element with that name. For instance, if the selector is `div`, every `div` element in the web page is styled according to the statements you give inside the curly brackets following the selector.
 
+A selector that is prefixed with `#` will point to elements with an `id` attribute value of the selector.
+
+Example
+```html
+<div id="div-1">Content</div>
+```
+
+```css
+#div-1 {
+  height: 10px;
+}
+```
+
 ## Where can I find more information?
