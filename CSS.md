@@ -57,4 +57,26 @@ Example
 }
 ```
 
+A selector that is prefixed with `.` will point to elements with a `class` attribute value of the selector.
+
+Example
+```html
+<div class="smallish">Content</div>
+```
+
+```css
+.smallish {
+  height: 10px;
+}
+```
+
+You can also combine the class selector with other selectors like this:
+```css
+div.smallish {
+  height: 10px;
+}
+```
+
+This is now only selecting the `div` elements that have a class attribute with a value of `smallish`.
+
 ## Where can I find more information?
