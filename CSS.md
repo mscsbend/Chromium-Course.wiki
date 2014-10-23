@@ -1,4 +1,3 @@
-# CSS
 ## What is it?
 **CSS** stands for <b>C</b>ascading <b>S</b>tyle <b>S</b>heet. It specifies the layout, color, fonts, and spacing of the web elements in a web page.
 
@@ -33,7 +32,14 @@ Example
 }
 ```
 
+### Fonts
+The `*` selector points to every element. In the example above we are setting the `font-family` for every element to `sans-serif`.
+
+<p style="font-family: sans-serif">This text is in sans-serif</p>
+<p style="font-family: serif">This text is in serif</p>
+
 ### Selectors
-The selector is the pointer
+The selector is the pointer to elements in the HTML page.
+
 
 ## Where can I find more information?
