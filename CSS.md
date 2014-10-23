@@ -35,7 +35,8 @@ Example
 ### Fonts
 The `*` selector points to every element. In the example above we are setting the `font-family` for every element to `sans-serif`.
 
-![Sans-serif versus Serif](wiki/fonts.png)
+![Sans-serif versus Serif](fonts.png)
+
 ### Selectors
 The selector is the pointer to elements in the HTML page.
 
