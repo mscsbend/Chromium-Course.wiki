@@ -79,4 +79,15 @@ div.smallish {
 
 This is now only selecting the `div` elements that have a class attribute with a value of `smallish`.
 
+If you specify two selectors separated by space, it means that the right selector has to be a descendant, or inside the other.
+
+Example:
+```css
+div a {
+  font-family: sans-serif;
+}
+```
+
+This means that links (a elements) inside a `div` element will be `sans-serif`.
+
 ## Where can I find more information?
