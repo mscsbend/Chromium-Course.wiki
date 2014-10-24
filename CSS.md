@@ -1,7 +1,7 @@
 ## What is it?
 **CSS** stands for <b>C</b>ascading <b>S</b>tyle <b>S</b>heet. It specifies the layout, color, fonts, and spacing of the web elements in a web page.
 
-It was developed by Håkon Wium Lie ([VC](http://people.opera.com/howcome/) while working for [W3C](http://www.w3.org/) in 1994. He is the current Chief Technology Officer of [Opera Software](http://www.opera.com/).
+It was developed by Håkon Wium Lie ([VC](http://people.opera.com/howcome/)) while working for [W3C](http://www.w3.org/) in 1994. He is the current Chief Technology Officer of [Opera Software](http://www.opera.com/).
 
 ## Why should I care?
 **CSS** is also used to style the web pages of a Chrome Application.
