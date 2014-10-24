@@ -6,7 +6,9 @@
 ## What is it?
 _JavaScript_ is a programming language. Even though the name contains _Java_, it has little to do with this programming language.
 
-It was developed by Brendan Eich [https://github.com/BrendanEich](@BrendanEich) and first introduced as JavaScript in December of 1995. Brendan Eich was working for Netscape at the time. Netscape's strategy at the time was that dynamic content in web pages should be delivered as Java Applets, but Brendan Eich felt strongly that a programming language for non-programmers was needed.
+It was developed by Brendan Eich ([@BrendanEich](https://github.com/BrendanEich)) and first introduced as JavaScript in December of 1995. Brendan Eich was working for Netscape at the time. Netscape's strategy at the time was that dynamic content in web pages should be delivered as Java Applets, but Brendan Eich felt strongly that a programming language for non-programmers was needed.
+
+He co-founded the [Mozilla Project](https://www.mozilla.org) and was it's CEO until April of 2014. Mozilla is known for developing the Firefox browser.
 
 ## Why should I care?
 _JavaScript_ is the programming language of a Chrome Application. It is _JavaScript_ that is executed when we use the mouse or the keyboard to interact with our application.
