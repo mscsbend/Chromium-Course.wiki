@@ -61,5 +61,16 @@ Something like this is perfectly legal XML syntax:
 ```
 
 ### Structure of a Web Page
+An HTML5 file must always start with:
+```html
+<!DOCTYPE html>
+```
+This tells the browser that what follows is HTML5.
+
+Next comes the `html` element. It does not need to have any child-elements, so this is a perfectly legal HTML5 document:
+```html
+<!DOCTYPE html>
+<html/>
+```
 
 ##Where can I find more information?
