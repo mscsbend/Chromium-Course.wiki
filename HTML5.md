@@ -110,11 +110,27 @@ Example:
 <h1><a name="top" />The top heading</h1>
 ```
 
-<h1><a name="top" />The top heading</h1>
+The address to go straight to "The top heading" would be:
+```
+http://www.some-domain.com/some-path/some-page.html#top
+```
 
 ### The `a` element
+The `a` element is used to either indicate a _link_ to somewhere, or as the destination of a _link_. In HTML5 lingo that is called an _anchor_.
 
+Use it as an _anchor_ by specifying the `name` attribute. To navigate to an anchor in a page, append the hash-tag (`#`) followed by the value of the `name` attribute to the address of the page. An _anchor_ is usually invisible and so the element will be left empty; without content.
 
+Example:
+```html
+<a name="top" />
+
+To use the `a` element as a link, specify the `href` attribute. The `href` attribute value is the web address of another page, or it could be inside the same page by just specifying the hash-tag followed by the name of an _anchor_ in the page. The content of the `a` element will be the text that the user can click on. A _link_ is usually (but not always) displayed in blue underlined font.
+
+Example:
+```html
+<a href="#top">Go to the top</a>
+<a href="http://github.com">Visit GitHub</a>
+```
 
 ##Where can I find more information?
 [HTML (Hyper Text Markup Language | MDN (mozilla.org)](https://developer.mozilla.org/en-US/docs/Web/HTML)
