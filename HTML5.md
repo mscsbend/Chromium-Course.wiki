@@ -110,7 +110,7 @@ Example:
 <h1><a name="top" />The top heading</h1>
 ```
 
-<a name="top" />The top heading</h1>
+<h1><a name="top" />The top heading</h1>
 
 ### The `a` element
 
