@@ -1,3 +1,9 @@
+* [What is it?](#what-is-it)
+* [Why should I care?](#why-should-i-care)
+  + [Elements](#elements)
+  + [Structure of a Web Page](#structure-of-a-web-page)
+* [Where can I find more information?](#where-can-i-find-more-information)
+
 ##What is it?
 HTML5 is an abbreviation that stands for <b>H</b>yper <b>T</b>ext <b>M</b>arkup <b>L</b>anguage version <b>5</b>.
 
@@ -53,5 +59,7 @@ Something like this is perfectly legal XML syntax:
 ```XML
 <html><body><p>Here is a paragraph</p></body></html>
 ```
+
+### Structure of a Web Page
 
 ##Where can I find more information?
