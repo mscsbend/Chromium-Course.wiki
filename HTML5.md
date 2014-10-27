@@ -2,6 +2,7 @@
 * [Why should I care?](#why-should-i-care)
   + [Elements](#elements)
   + [Structure of a Web Page](#structure-of-a-web-page)
+  + [The h elements](#the-h-elements)
 * [Where can I find more information?](#where-can-i-find-more-information)
 
 ##What is it?
@@ -92,9 +93,20 @@ Example:
 <body>
   <h1>This is the biggest header</h1>
   <h2>This is smaller</h2>
-
+  <p>This is a paragraph</p>
 </body>
 ```
+
+### The `h` elements
+The elements `h1`, `h2`, `h3`, `h4`, `h5`, and `h6` are headings. The higher the number, the smaller the heading.
+
+You will use these elements to mark sections and chapters in your document. Usually you will expect to be able to link directly to one of these elements by appending some hash-tag (`#`) to the end of the web address. And yes, hash-tags were **not** invented by Twitter.
+
+Actually the hash-tag does not point to an `h*` element, but rather to an `a` element, that will usually be placed right before the `h*` element.
+
+### The `a` element
+
+
 
 ##Where can I find more information?
 [HTML (Hyper Text Markup Language | MDN (mozilla.org)](https://developer.mozilla.org/en-US/docs/Web/HTML)
