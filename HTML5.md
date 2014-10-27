@@ -12,7 +12,7 @@ HTML5 is an abbreviation that stands for <b>H</b>yper <b>T</b>ext <b>M</b>arkup 
 
 It is an extension to XML; e<b>X</b>tensible <b>M</b>arkup <b>L</b>anguage.
 
-HTML was invented by Tim Berners-Lee in 1989 while he worked for CERN. The early versions of HTML was based on SGML (Standard Generalized Mark-up Language), and so they were not XML.
+HTML was invented by Tim Berners-Lee ([@timbl](https://github.com/timbl)) in 1989 while he worked for [CERN](http://home.web.cern.ch/). The early versions of HTML was based on SGML (Standard Generalized Mark-up Language), and so they were not XML.
 
 [top](#top)
 
