@@ -103,13 +103,14 @@ The elements `h1`, `h2`, `h3`, `h4`, `h5`, and `h6` are headings. The higher the
 
 You will use these elements to mark sections and chapters in your document. Usually you will expect to be able to link directly to one of these elements by appending some hash-tag (`#`) to the end of the web address. And yes, hash-tags were **not** invented by Twitter.
 
-Actually the hash-tag does not point to an `h*` element, but rather to an `a` element, that will usually be placed right before the `h*` element.
+Actually the hash-tag does not point to an `h*` element, but rather to an `a` element, that will usually be placed right inside the `h*` element.
 
 Example:
 ```html
-<a name="top" />
-<h1>The top heading</h1>
+<h1><a name="top" />The top heading</h1>
 ```
+
+<a name="top" />The top heading</h1>
 
 ### The `a` element
 
