@@ -1,3 +1,4 @@
+<a name="top" />
 * [What is it?](#what-is-it)
 * [Why should I care?](#why-should-i-care)
   + [Elements](#elements)
@@ -11,6 +12,8 @@ HTML5 is an abbreviation that stands for <b>H</b>yper <b>T</b>ext <b>M</b>arkup 
 
 It is an extension to XML; e<b>X</b>tensible <b>M</b>arkup <b>L</b>anguage.
 
+[top](#top)
+
 ##Why should I care?
 HTML5 is what makes up web pages, and since a Chrome application consists of web pages, we need to know how to create HTML5 content.
 
@@ -20,6 +23,8 @@ An XML document is a file, that contains structured information. The structure i
 
     < > / " = & # ;
     
+[top](#top)
+
 ###Elements
 The `<` and `>` characters are used to define *elements*.
 
@@ -62,6 +67,8 @@ Something like this is perfectly legal XML syntax:
 <html><body><p>Here is a paragraph</p></body></html>
 ```
 
+[top](#top)
+
 ### Structure of a Web Page
 An HTML5 file must always start with:
 ```html
@@ -98,6 +105,8 @@ Example:
 </body>
 ```
 
+[top](#top)
+
 ### The `h` elements
 The elements `h1`, `h2`, `h3`, `h4`, `h5`, and `h6` are headings. The higher the number, the smaller the heading.
 
@@ -114,6 +123,8 @@ The address to go straight to "The top heading" would be:
 ```
 http://www.some-domain.com/some-path/some-page.html#top
 ```
+
+[top](#top)
 
 ### The `a` element
 The `a` element is used to either indicate a _link_ to somewhere, or as the destination of a _link_. In HTML5 lingo that is called an _anchor_.
@@ -132,6 +143,8 @@ Example:
 <a href="#top">Go to the top</a>
 <a href="http://github.com">Visit GitHub</a>
 ```
+
+[top](#top)
 
 ##Where can I find more information?
 [HTML (Hyper Text Markup Language | MDN (mozilla.org)](https://developer.mozilla.org/en-US/docs/Web/HTML)
