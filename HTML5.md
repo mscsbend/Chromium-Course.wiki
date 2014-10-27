@@ -85,5 +85,16 @@ Example:
 </head>
 ```
 
+The `body` element is the next child-element of the `html` element. It contains the content of the document.
+
+Example:
+```html
+<body>
+  <h1>This is the biggest header</h1>
+  <h2>This is smaller</h2>
+
+</body>
+```
 
 ##Where can I find more information?
+[HTML (Hyper Text Markup Language | MDN](https://developer.mozilla.org/en-US/docs/Web/HTML)
