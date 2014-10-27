@@ -123,6 +123,7 @@ Use it as an _anchor_ by specifying the `name` attribute. To navigate to an anch
 Example:
 ```html
 <a name="top" />
+```
 
 To use the `a` element as a link, specify the `href` attribute. The `href` attribute value is the web address of another page, or it could be inside the same page by just specifying the hash-tag followed by the name of an _anchor_ in the page. The content of the `a` element will be the text that the user can click on. A _link_ is usually (but not always) displayed in blue underlined font.
 
