@@ -73,4 +73,17 @@ Next comes the `html` element. It does not need to have any child-elements, so t
 <html/>
 ```
 
+The first child-element of the `html` element is the `head` element.
+
+The `head` element contains things like `title`, `meta`, `script`, `style`, `link` etc.
+
+Example:
+```html
+<head>
+  <title>My First Web Page</title>
+  <meta charset="utf-8" />
+</head>
+```
+
+
 ##Where can I find more information?
