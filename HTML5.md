@@ -5,6 +5,7 @@
   + [Structure of a Web Page](#structure-of-a-web-page)
   + [The h elements](#the-h-elements)
   + [The a element](#the-a-element)
+  + [The img element](#the-img-element)
 * [Where can I find more information?](#where-can-i-find-more-information)
 
 ##What is it?
@@ -145,6 +146,20 @@ Example:
 <a href="#top">Go to the top</a>
 <a href="http://github.com">Visit GitHub</a>
 ```
+
+[top](#top)
+
+### The `img` element
+
+The `img` element is used to show images in the web page.
+
+The `src` attribute indicate the location of the image. The location is given as a web address or a so called URL (<b>U</b>niform <b>R</b>esource <b>L</b>ocator).
+
+A URL can be relative, or absolute, and contain a scheme.
+
+Examples:
+> https://github.com/mscsbend/Chromium-Course/wiki/HTML5
+> [CSS](CSS)
 
 [top](#top)
 
