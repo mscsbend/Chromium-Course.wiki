@@ -123,7 +123,7 @@ Examples:
 
 > Relative: [CSS](CSS)
 
-> Relative: [..](..)
+> Relative: [../wiki](../wiki)
 
 Please note that even though one of the URLs above starts with a slash (`/`), it is still a relative URL, but it has an absolute path.
 
