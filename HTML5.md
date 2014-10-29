@@ -257,10 +257,10 @@ Lists can also be nested like this:
 It shows like this in the web page:
 <ol>
   <li>First item in the top level</li>
-  <ul>
+  <ol>
     <li>Second level item</li>
     <li>Another second level item</li>
-  </ul>
+  </ol>
   <li>Second item in the top level</li>
 </ol>
 
