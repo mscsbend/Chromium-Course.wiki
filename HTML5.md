@@ -242,6 +242,28 @@ Here is the HTML for the two examples above:
 </ul>
 ```
 
+Lists can also be nested like this:
+```html
+<ol>
+  <li>First item in the top level</li>
+  <ul>
+    <li>Second level item</li>
+    <li>Another second level item</li>
+  </ul>
+  <li>Second item in the top level</li>
+</ol>
+```
+
+It shows like this in the web page:
+<ol>
+  <li>First item in the top level</li>
+  <ul>
+    <li>Second level item</li>
+    <li>Another second level item</li>
+  </ul>
+  <li>Second item in the top level</li>
+</ol>
+
 [top](#top)
 
 ##Where can I find more information?
