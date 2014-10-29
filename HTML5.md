@@ -203,6 +203,18 @@ Example:
 This result in the following image being inserted in the web page:
 <img src="https://assets-cdn.github.com/images/modules/logos_page/Octocat.png" />
 
+An image can be used as a link instead of text. To make this effect, just add the `img` element in the content of the `a` element like this:
+```html
+<a href="https://github.com">
+  <img src="https://assets-cdn.github.com/images/modules/logos_page/Octocat.png" />
+</a>
+```
+
+<a href="https://github.com">
+  <img src="https://assets-cdn.github.com/images/modules/logos_page/Octocat.png" />
+</a>
+
+
 [top](#top)
 
 ##Where can I find more information?
