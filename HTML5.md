@@ -160,7 +160,7 @@ A URL can be relative, or absolute. Absolute URLs always contains a scheme.
 Examples:
 > Absolute: [https://github.com/mscsbend/Chromium-Course/wiki/HTML5]
 
-> Relative: [/mscsbend/Chromium-Course/wiki/HTML5]
+> Relative: [/mscsbend/Chromium-Course/wiki/HTML5](/mscsbend/Chromium-Course/wiki/HTML5)
 
 > Relative: [CSS](CSS)
 
