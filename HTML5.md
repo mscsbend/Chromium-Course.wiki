@@ -51,7 +51,7 @@ An element with content must first have a *start-tag* that starts with `<` and e
 </html>
 ```
 
-An element can have any number of *child-elements*, which can again have child-elements to any level of nexting you want.
+An element can have any number of *child-elements*, which can again have child-elements to any level of nesting you want.
 
 ```XML
 <html>
