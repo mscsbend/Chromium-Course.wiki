@@ -110,6 +110,44 @@ Example:
 
 [top](#top)
 
+### Web addresses
+A web address or a so called URL (<b>U</b>niform <b>R</b>esource <b>L</b>ocator) is used to indicate the location of a web page, an image, or some other resource.
+
+A URL can be relative, or absolute. Absolute URLs always contains a scheme. A relative URL is relative to a `base` URL.
+
+Examples:
+> Absolute: [https://github.com/mscsbend/Chromium-Course/wiki/HTML5]
+
+> Relative: [/mscsbend/Chromium-Course/wiki/HTML5](/mscsbend/Chromium-Course/wiki/HTML5)
+
+> Relative: [CSS](CSS)
+
+> Relative: [..](..)
+
+Please note that even though one of the URLs above starts with a slash (`/`), it is still a relative URL, but it has an absolute path.
+
+The parts of a URL:
+```
+scheme:scheme-specific-part
+```
+
+The parts of an HTTP URL:
+```
+http://hostname:port/path?query#fragment
+```
+
+The `scheme` can be either `http`, or https. The https scheme indicate that the connection is secured and encrypted.
+
+The `hostname` is the name of the computer that the web resource is located on such as `github.com`.
+
+The `port` is the TCP port number. It basically means the channel the communication goes on. The default value for the `http` scheme is 80, and if that is used, it does not need to be specified. Default for the `https` scheme is 443.
+
+The `path` is the location in the file system of the host computer. Usually it maps to be relative to a so called document root of the web site, but not necessarily.
+
+The `query` is extra parameters that the web resource may need. It may specify how to render the content.
+
+The `fragment` points to an anchor inside the resource.
+
 ### The `h` elements
 The elements `h1`, `h2`, `h3`, `h4`, `h5`, and `h6` are headings. The higher the number, the smaller the heading.
 
@@ -153,19 +191,7 @@ Example:
 
 The `img` element is used to show images in the web page.
 
-The `src` attribute indicate the location of the image. The location is given as a web address or a so called URL (<b>U</b>niform <b>R</b>esource <b>L</b>ocator).
-
-A URL can be relative, or absolute. Absolute URLs always contains a scheme.
-
-Examples:
-> Absolute: [https://github.com/mscsbend/Chromium-Course/wiki/HTML5]
-
-> Relative: [/mscsbend/Chromium-Course/wiki/HTML5](/mscsbend/Chromium-Course/wiki/HTML5)
-
-> Relative: [CSS](CSS)
-
-> Relative: [..](..)
-
+The `src` attribute indicate the location of the image. 
 [top](#top)
 
 ##Where can I find more information?
