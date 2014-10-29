@@ -149,6 +149,8 @@ The `query` is extra parameters that the web resource may need. It may specify h
 
 The `fragment` points to an anchor inside the resource.
 
+[top](#top)
+
 ### The `h` elements
 The elements `h1`, `h2`, `h3`, `h4`, `h5`, and `h6` are headings. The higher the number, the smaller the heading.
 
