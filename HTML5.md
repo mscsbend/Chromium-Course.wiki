@@ -115,7 +115,7 @@ Example:
 ### Web addresses
 A web address or a so called URL (<b>U</b>niform <b>R</b>esource <b>L</b>ocator) is used to indicate the location of a web page, an image, or some other resource.
 
-A URL can be relative, or absolute. Absolute URLs always contain a scheme. A relative URL is relative to a `base` URL.
+A URL can be relative, or absolute. Absolute URLs always contain a scheme. A relative URL is relative to a _base_ URL.
 
 Examples:
 > Absolute: [https://github.com/mscsbend/Chromium-Course/wiki/HTML5](https://github.com/mscsbend/Chromium-Course/wiki/HTML5)
