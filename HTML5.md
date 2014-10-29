@@ -198,10 +198,10 @@ The `src` attribute indicates the location of the image as a URL.
 
 Example:
 ```html
-<img src="https://www.google.com/images/srpr/logo11w.png" />
+<img src="https://assets-cdn.github.com/images/modules/logos_page/Octocat.png" />
 ```
 This result in the following image being inserted in the web page:
-<img src="https://www.google.com/images/srpr/logo11w.png" />
+<img src="https://assets-cdn.github.com/images/modules/logos_page/Octocat.png" />
 
 [top](#top)
 
