@@ -194,7 +194,15 @@ Example:
 
 The `img` element is used to show images in the web page.
 
-The `src` attribute indicate the location of the image. 
+The `src` attribute indicates the location of the image as a URL.
+
+Example:
+```html
+<img src="https://www.google.com/images/srpr/logo11w.png" />
+```
+This result in the following image being inserted in the web page:
+<img src="https://www.google.com/images/srpr/logo11w.png" />
+
 [top](#top)
 
 ##Where can I find more information?
