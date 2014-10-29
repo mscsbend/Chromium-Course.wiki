@@ -155,11 +155,16 @@ The `img` element is used to show images in the web page.
 
 The `src` attribute indicate the location of the image. The location is given as a web address or a so called URL (<b>U</b>niform <b>R</b>esource <b>L</b>ocator).
 
-A URL can be relative, or absolute, and contain a scheme.
+A URL can be relative, or absolute. Absolute URLs always contains a scheme.
 
 Examples:
-> https://github.com/mscsbend/Chromium-Course/wiki/HTML5
-> [CSS](CSS)
+> Absolute: https://github.com/mscsbend/Chromium-Course/wiki/HTML5
+
+> Relative: /mscsbend/Chromium-Course/wiki/HTML5
+
+> Relative: [CSS](CSS)
+
+> Relative: [..](..)
 
 [top](#top)
 
