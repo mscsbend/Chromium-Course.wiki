@@ -7,6 +7,7 @@
   + [The h elements](#the-h-elements)
   + [The a element](#the-a-element)
   + [The img element](#the-img-element)
+  + [Lists](#lists)
 * [Where can I find more information?](#where-can-i-find-more-information)
 
 ##What is it?
@@ -210,10 +211,36 @@ An image can be used as a link instead of text. To make this effect, just add th
 </a>
 ```
 
-<a href="https://github.com">
-  <img src="https://assets-cdn.github.com/images/modules/logos_page/Octocat.png" />
-</a>
+[top](#top)
 
+### Lists
+Lists can be ordered or numbered like this:
+<ol>
+  <li>First item</li>
+  <li>Second item</li>
+</ol>
+
+Or they can be unordered or bulleted like this:
+<ul>
+  <li>Some item</li>
+  <li>Another item</li>
+</ul>
+
+The ordered list is specified using the `ol` element and the unordered list by specifying the `ul` element.
+Each list item is specified with the `li` element.
+
+Here is the HTML for the two examples above:
+```html
+<ol>
+  <li>First item</li>
+  <li>Second item</li>
+</ol>
+
+<ul>
+  <li>Some item</li>
+  <li>Another item</li>
+</ul>
+```
 
 [top](#top)
 
