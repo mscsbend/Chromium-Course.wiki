@@ -3,6 +3,7 @@
 * [Why should I care?](#why-should-i-care)
   + [Elements](#elements)
   + [Structure of a Web Page](#structure-of-a-web-page)
+  + [Web Addresses](#web-addresses)
   + [The h elements](#the-h-elements)
   + [The a element](#the-a-element)
   + [The img element](#the-img-element)
