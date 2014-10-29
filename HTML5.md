@@ -137,7 +137,7 @@ The parts of an HTTP URL:
 http://hostname:port/path?query#fragment
 ```
 
-The `scheme` can be either `http`, or https. The https scheme indicate that the connection is secured and encrypted.
+The `scheme` can be either `http`, or `https`. The `https` scheme indicate that the connection is secured and encrypted.
 
 The `hostname` is the name of the computer that the web resource is located on such as `github.com`.
 
