@@ -291,12 +291,12 @@ Example:
 Renders like this:
 <table>
   <tr>
-    <td style="background-color: #fff;">first row, first cell</td>
-    <td style="background-color: #fff;">first row, second cell</td>
+    <td>first row, first cell</td>
+    <td>first row, second cell</td>
   </tr>
   <tr>
-    <td style="background-color: #fff;">second row, first cell</td>
-    <td style="background-color: #fff;">second row, second cell</td>
+    <td>second row, first cell</td>
+    <td>second row, second cell</td>
   </tr>
 </table>
 
@@ -319,12 +319,12 @@ Example:
 Renders like this:
 <table>
   <tr>
-    <th style="background-color: #fff;">heading row, first cell</th>
-    <th style="background-color: #fff;">heading row, second cell</th>
+    <th>heading row, first cell</th>
+    <th>heading row, second cell</th>
   </tr>
   <tr>
-    <td style="background-color: #fff;">second row, first cell</td>
-    <td style="background-color: #fff;">second row, second cell</td>
+    <td>second row, first cell</td>
+    <td>second row, second cell</td>
   </tr>
 </table>
 
@@ -357,22 +357,22 @@ Example:
 Renders like this:
 <table>
   <tr>
-    <th colspan="2" style="background-color: #fff;">heading row, first cell</th>
-    <th colspan="2" style="background-color: #fff;">heading row, second cell</th>
+    <th colspan="2">heading row, first cell</th>
+    <th colspan="2">heading row, second cell</th>
   </tr>
   <tr>
-    <td rowspan="2" colspan="2" style="background-color: #fff;">second row, first cell</td>
-    <td rowspan="2" style="background-color: #fff;">second row, second cell</td>
-    <td style="background-color: #fff;">second row, third cell</td>
+    <td rowspan="2" colspan="2">second row, first cell</td>
+    <td rowspan="2">second row, second cell</td>
+    <td>second row, third cell</td>
   </tr>
   <tr>
-    <td style="background-color: #fff;">third row, first cell</td>
+    <td>third row, first cell</td>
   </tr>
   <tr>
-    <td style="background-color: #fff;">fourth row, first cell</td>
-    <td style="background-color: #fff;">fourth row, second cell</td>
-    <td style="background-color: #fff;">fourth row, third cell</td>
-    <td style="background-color: #fff;">fourth row, fourth cell</td>
+    <td>fourth row, first cell</td>
+    <td>fourth row, second cell</td>
+    <td>fourth row, third cell</td>
+    <td>fourth row, fourth cell</td>
   </tr>
 </table>
 
