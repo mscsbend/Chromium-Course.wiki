@@ -1,6 +1,7 @@
 <a name="top" />
 * [What is it?](#what-is-it)
 * [Why should I care?](#why-should-i-care)
+* [Details](#details)
   + [Elements](#elements)
   + [Structure of a Web Page](#structure-of-a-web-page)
   + [Web Addresses](#web-addresses)
@@ -30,6 +31,8 @@ An XML document is a file, that contains structured information. The structure i
     < > / " = & # ;
     
 [top](#top)
+
+## Details
 
 ###Elements
 The `<` and `>` characters are used to define *elements*.
