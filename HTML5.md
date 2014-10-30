@@ -274,19 +274,7 @@ Each row in the table is defined using the `tr` element inside the `table` eleme
 
 Inside the `tr` element, each cell is defined using the `td` element.
 
-This table:
-<table>
-  <tr>
-    <td>first row, first cell</td>
-    <td>first row, second cell</td>
-  </tr>
-  <tr>
-    <td>second row, first cell</td>
-    <td>second row, second cell</td>
-  </tr>
-</table>
-
-Is created using this HTML code:
+Example:
 ```html
 <table>
   <tr>
@@ -299,6 +287,46 @@ Is created using this HTML code:
   </tr>
 </table>
 ```
+
+Renders like this:
+<table>
+  <tr>
+    <td>first row, first cell</td>
+    <td>first row, second cell</td>
+  </tr>
+  <tr>
+    <td>second row, first cell</td>
+    <td>second row, second cell</td>
+  </tr>
+</table>
+
+You can define headings using the `th` element.
+
+Example:
+```html
+<table>
+  <tr>
+    <th>heading row, first cell</th>
+    <th>heading row, second cell</th>
+  </tr>
+  <tr>
+    <td>second row, first cell</td>
+    <td>second row, second cell</td>
+  </tr>
+</table>
+```
+
+Renders like this:
+<table>
+  <tr>
+    <th>heading row, first cell</th>
+    <th>heading row, second cell</th>
+  </tr>
+  <tr>
+    <td>second row, first cell</td>
+    <td>second row, second cell</td>
+  </tr>
+</table>
 
 [top](#top)
 
