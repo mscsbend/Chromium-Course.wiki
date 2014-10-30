@@ -267,6 +267,8 @@ It shows like this in the web page:
 [top](#top)
 
 ##Where can I find more information?
+[HTML Tutorial (w3schools.com)](http://www.w3schools.com/html/)
+
 [HTML (Hyper Text Markup Language | MDN (mozilla.org)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 
 [HTML5 (w3.org)](http://www.w3.org/TR/html5/)
