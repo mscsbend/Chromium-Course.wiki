@@ -275,7 +275,7 @@ Tables lets you put web page content into rows and columns. Each table is define
 
 Each row in the table is defined using the `tr` element inside the `table` element.
 
-Inside the `tr` element, each cell is defined using the `td` element.
+Inside the `tr` element, each cell is defined using the `td` element. The content of the `td` element can be text or other HTML elements such as `a`, `img`, etc.
 
 Example:
 ```html
