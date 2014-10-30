@@ -5,9 +5,9 @@
   + [Elements](#elements)
   + [Structure of a Web Page](#structure-of-a-web-page)
   + [Web Addresses](#web-addresses)
-  + [The h elements](#the-h-elements)
-  + [The a element](#the-a-element)
-  + [The img element](#the-img-element)
+  + [Headings](#headings)
+  + [Links](#links)
+  + [Images](#images)
   + [Lists](#lists)
   + [Tables](#tables)
 * [Where can I find more information?](#where-can-i-find-more-information)
@@ -156,7 +156,7 @@ The `fragment` points to an anchor inside the resource.
 
 [top](#top)
 
-### The `h` elements
+### Headings
 The elements `h1`, `h2`, `h3`, `h4`, `h5`, and `h6` are headings. The higher the number, the smaller the heading.
 
 You will use these elements to mark sections and chapters in your document. Usually you will expect to be able to link directly to one of these elements by appending some hash-tag (`#`) to the end of the web address. And yes, hash-tags were **not** invented by Twitter.
@@ -175,7 +175,7 @@ http://www.some-domain.com/some-path/some-page.html#top
 
 [top](#top)
 
-### The `a` element
+### Links
 The `a` element is used to either indicate a _link_ to somewhere, or as the destination of a _link_. In HTML5 lingo that is called an _anchor_.
 
 Use it as an _anchor_ by specifying the `name` attribute. To navigate to an anchor in a page, append the hash-tag (`#`) followed by the value of the `name` attribute to the address of the page. An _anchor_ is usually invisible and so the element will be left empty; without content.
@@ -195,7 +195,7 @@ Example:
 
 [top](#top)
 
-### The `img` element
+### Images
 
 The `img` element is used to show images in the web page.
 
