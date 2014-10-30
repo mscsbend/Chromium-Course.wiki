@@ -366,13 +366,13 @@ Renders like this:
     <td>second row, third cell</td>
   </tr>
   <tr>
-    <td>second row, first cell</td>
+    <td>third row, first cell</td>
   </tr>
   <tr>
-    <td>third row, first cell</td>
-    <td>third row, second cell</td>
-    <td>third row, third cell</td>
-    <td>third row, fourth cell</td>
+    <td>fourth row, first cell</td>
+    <td>fourth row, second cell</td>
+    <td>fourth row, third cell</td>
+    <td>fourth row, fourth cell</td>
   </tr>
 </table>
 
