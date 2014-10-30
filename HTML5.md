@@ -8,6 +8,7 @@
   + [The a element](#the-a-element)
   + [The img element](#the-img-element)
   + [Lists](#lists)
+  + [Tables](#tables)
 * [Where can I find more information?](#where-can-i-find-more-information)
 
 ##What is it?
@@ -263,6 +264,41 @@ It shows like this in the web page:
   </ol>
   <li>Second item in the top level</li>
 </ol>
+
+[top](#top)
+
+### Tables
+Tables lets you put web page content into rows and columns. Each table is defined by a `table` element.
+
+Each row in the table is defined using the `tr` element inside the `table` element.
+
+Inside the `tr` element, each cell is defined using the `td` element.
+
+This table:
+<table>
+  <tr>
+    <td>first row, first cell</td>
+    <td>first row, second cell</td>
+  </tr>
+  <tr>
+    <td>second row, first cell</td>
+    <td>second row, second cell</td>
+  </tr>
+</table>
+
+Is created using this HTML code:
+```html
+<table>
+  <tr>
+    <td>first row, first cell</td>
+    <td>first row, second cell</td>
+  </tr>
+  <tr>
+    <td>second row, first cell</td>
+    <td>second row, second cell</td>
+  </tr>
+</table>
+```
 
 [top](#top)
 
