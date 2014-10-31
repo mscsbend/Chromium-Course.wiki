@@ -2,6 +2,7 @@
 * [What is it?](#what-is-it)
 * [Why should I care?](#why-should-i-care)
   + [Statements](#statements)
+* [Where can I find more information?](#where-can-i-find-more-information)
 
 ## What is it?
 _JavaScript_ is a programming language. Even though the name contains _Java_, it has little to do with this programming language.
