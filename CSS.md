@@ -1,3 +1,9 @@
+* [What is it?](#what-is-it)
+* [Why should I care?](#why-should-i-care)
+  + [Fonts](#fonts)
+  + [Selectors](#selectors)
+* [Where can I find more information?](#where-can-i-find-more-information)
+
 ## What is it?
 **CSS** stands for <b>C</b>ascading <b>S</b>tyle <b>S</b>heet. It specifies the layout, color, fonts, and spacing of the web elements in a web page.
 
