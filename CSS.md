@@ -1,6 +1,7 @@
 <a name="top" />
 * [What is it?](#what-is-it)
 * [Why should I care?](#why-should-i-care)
+* [Details](#details)
   + [Fonts](#fonts)
   + [Selectors](#selectors)
 * [Where can I find more information?](#where-can-i-find-more-information)
@@ -44,6 +45,8 @@ Example
 ```
 
 [top](#top)
+
+## Details
 
 ### Fonts
 In the example above we are setting the `font-family` for every element to `sans-serif`.
