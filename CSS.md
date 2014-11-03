@@ -202,6 +202,17 @@ div {
 
 ![Effects example](css-example-4.png)
 
+You can make shadows using the `text-shadow` attribute. The value is specified as 4 arguments. The first is the horizontal distance of the shadow, the second is the vertical distance of the shadow, the third is the blur distance, and the fourth is the color of the shadow.
+
+Example:
+```css
+div {
+  text-shadow: 0.1em 0.1em 0.1em black;
+}
+```
+
+![Effects example](css-example-5.png)
+
 [top](#top)
 
 ## Where can I find more information?
