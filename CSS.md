@@ -161,6 +161,8 @@ div {
 }
 ```
 
+![Colors example](css-example-1.png)
+
 [top](#top)
 
 ## Where can I find more information?
