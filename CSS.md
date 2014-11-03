@@ -140,13 +140,13 @@ div {
   background-color: #0000FF;
   border-color: #000000;
 }
+```
 
 ![Colors example](css-example-1.png)
 
 The Web site W3Schools.com has a color mixer page that can help you find the numeric values of colors: [http://www.w3schools.com/tags/ref_colormixer.asp](http://www.w3schools.com/tags/ref_colormixer.asp)
 
  
-
 [top](#top)
 
 ## Where can I find more information?
