@@ -133,6 +133,19 @@ Most popular browsers also support these color names: [http://www.w3.org/TR/css3
 
 You can also specify the color as a numeric value. It is specified as a 6-digit hexadecimal value with a pound-sign (`#`) in front. The first two digits indicate the amount of _red_ in the color, the next two digits the amount of _green_, and the last two indicate the amount of _blue_ in the color. Since we add the colors together, and white contains all colors, you would specify white as `#FFFFFF`. The color _red_ would be specified as `#FF0000`, the color _green_ as `#00FF00`, and the color _blue_ as `#0000FF`. This way of specifying a color as the _red_, _green_, and _blue_ components is called _RGB_ (<b>R</b>ed <b>G</b>reen <b>B</b>lue).
 
+Example:
+```css
+div {
+  color: #FFFFFF;
+  background-color: #0000FF;
+  border-color: #000000;
+}
+
+![Colors example](css-example-1.png)
+
+The Web site W3Schools.com has a color mixer page that can help you find the numeric values of colors: [http://www.w3schools.com/tags/ref_colormixer.asp](http://www.w3schools.com/tags/ref_colormixer.asp)
+
+ 
 
 [top](#top)
 
