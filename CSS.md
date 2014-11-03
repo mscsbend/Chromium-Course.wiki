@@ -123,7 +123,7 @@ div {
 }
 ```
 
-
+![Colors example](css-example-1.png)
 
 [top](#top)
 
