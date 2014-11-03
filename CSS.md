@@ -5,6 +5,7 @@
   + [Fonts](#fonts)
   + [Selectors](#selectors)
   + [Colors](#colors)
+  + [Text Effects](#text-effects)
 * [Where can I find more information?](#where-can-i-find-more-information)
 
 ## What is it?
@@ -162,6 +163,22 @@ div {
 ```
 
 ![Colors example](css-example-1.png)
+
+[top](#top)
+
+### Text Effects
+In the previous section we saw that text can have different colors, but using CSS you can also make other effects on the text in you web page.
+
+You can underline text using the `text-decoration` attribute with the `underline` value.
+
+Example:
+```css
+div {
+  text-decoration: underline;
+```
+
+![Colors example](css-example-2.png)
+
 
 [top](#top)
 
