@@ -125,11 +125,14 @@ div {
 
 ![Colors example](css-example-1.png)
 
-The value of a color attribute can be the name of the color. There are about 140 color names that are supported. 
+The value of a color attribute can be specified as the name of the color. There are more than 150 color names that are supported. 
 
 The basic colors that must be supported by all browsers are specified here: [http://www.w3.org/TR/css3-color/#html4](http://www.w3.org/TR/css3-color/#html4)
 
 Most popular browsers also support these color names: [http://www.w3.org/TR/css3-color/#svg-color](http://www.w3.org/TR/css3-color/#svg-color)
+
+You can also specify the color as a numeric value. It is specified as a 6-digit hexadecimal value with a pound-sign (`#`) in front. The first two digits indicate the amount of _red_ in the color, the next two digits the amount of _green_, and the last two indicate the amount of _blue_ in the color. Since we add the colors together, and white contains all colors, you would specify white as `#FFFFFF`. The color _red_ would be specified as `#FF0000`, the color _green_ as `#00FF00`, and the color _blue_ as `#0000FF`. This way of specifying a color as the _red_, _green_, and _blue_ components is called _RGB_ (<b>R</b>ed <b>G</b>reen <b>B</b>lue).
+
 
 [top](#top)
 
