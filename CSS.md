@@ -4,6 +4,7 @@
 * [Details](#details)
   + [Fonts](#fonts)
   + [Selectors](#selectors)
+  + [Colors](#colors)
 * [Where can I find more information?](#where-can-i-find-more-information)
 
 ## What is it?
@@ -107,6 +108,22 @@ div a {
 ```
 
 This means that links (a elements) inside a `div` element will be `sans-serif`.
+
+[top](#top)
+
+### Colors
+You specify the color of text with the `color` attribute, the color of the background is specified with the `background-color` attribute, and the border color with the `border-color` attribute.
+
+Example:
+```css
+div {
+  color: white;
+  background-color: blue;
+  border-color: black;
+}
+```
+
+
 
 [top](#top)
 
