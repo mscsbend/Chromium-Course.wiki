@@ -175,6 +175,7 @@ Example:
 ```css
 div {
   text-decoration: underline;
+}
 ```
 
 ![Colors example](css-example-2.png)
