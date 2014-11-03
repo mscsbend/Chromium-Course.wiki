@@ -146,7 +146,21 @@ div {
 
 The Web site W3Schools.com has a color mixer page that can help you find the numeric values of colors: [http://www.w3schools.com/tags/ref_colormixer.asp](http://www.w3schools.com/tags/ref_colormixer.asp)
 
- 
+Be careful When you choose your colors. Some colors look great together, and some look terrible. Choosing a _color scheme_ that has been created by a designer is a good idea. The Web site [Paletton](http://paletton.com/) is great to put a color scheme together.
+
+Consider also that some people are color blind, and choosing your colors wisely will help them use your application.
+
+Finally if you are not familiar with hexadecimal values, you can also specify the numeric color values as a comma separated list like this: `rgb(255, 255, 255)`.
+
+Example:
+```css
+div {
+  color: rgb(255, 255, 255);
+  background-color: rgb(0, 0, 255);
+  border-color: rgb(0, 0, 0);
+}
+```
+
 [top](#top)
 
 ## Where can I find more information?
