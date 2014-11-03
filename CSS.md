@@ -1,3 +1,4 @@
+<a name="top" />
 * [What is it?](#what-is-it)
 * [Why should I care?](#why-should-i-care)
   + [Fonts](#fonts)
@@ -8,6 +9,8 @@
 **CSS** stands for <b>C</b>ascading <b>S</b>tyle <b>S</b>heet. It specifies the layout, color, fonts, and spacing of the web elements in a web page.
 
 It was developed by Håkon Wium Lie ([VC](http://people.opera.com/howcome/)) while working for [W3C](http://www.w3.org/) in 1994. He is the current Chief Technology Officer of [Opera Software](http://www.opera.com/).
+
+[top](#top)
 
 ## Why should I care?
 **CSS** is also used to style the web pages of a Chrome Application.
@@ -40,10 +43,14 @@ Example
 }
 ```
 
+[top](#top)
+
 ### Fonts
 In the example above we are setting the `font-family` for every element to `sans-serif`.
 
 ![Sans-serif versus Serif](fonts.png)
+
+[top](#top)
 
 ### Selectors
 The selector is the pointer to elements in the HTML page.
@@ -98,4 +105,8 @@ div a {
 
 This means that links (a elements) inside a `div` element will be `sans-serif`.
 
+[top](#top)
+
 ## Where can I find more information?
+
+[top](#top)
