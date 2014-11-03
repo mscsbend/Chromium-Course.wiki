@@ -180,6 +180,18 @@ div {
 
 ![Colors example](css-example-2.png)
 
+You can make it italics using the `font-style` attribute with the `italic` value.
+
+Example:
+```css
+div {
+  font-style: italic;
+}
+```
+
+![Colors example](css-example-3.png)
+
+
 
 [top](#top)
 
