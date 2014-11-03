@@ -125,6 +125,12 @@ div {
 
 ![Colors example](css-example-1.png)
 
+The value of a color attribute can be the name of the color. There are about 140 color names that are supported. 
+
+The basic colors that must be supported by all browsers are specified here: [http://www.w3.org/TR/css3-color/#html4](http://www.w3.org/TR/css3-color/#html4)
+
+Most popular browsers also support these color names: [http://www.w3.org/TR/css3-color/#svg-color](http://www.w3.org/TR/css3-color/#svg-color)
+
 [top](#top)
 
 ## Where can I find more information?
