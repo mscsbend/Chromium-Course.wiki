@@ -178,7 +178,7 @@ div {
 }
 ```
 
-![Colors example](css-example-2.png)
+![Effects example](css-example-2.png)
 
 You can make it italics using the `font-style` attribute with the `italic` value.
 
@@ -189,9 +189,18 @@ div {
 }
 ```
 
-![Colors example](css-example-3.png)
+![Effects example](css-example-3.png)
 
+You can make it bold using the `font-weight` attribute with the `bold` value.
 
+Example:
+```css
+div {
+  font-weight: bold;
+}
+```
+
+![Effects example](css-example-4.png)
 
 [top](#top)
 
