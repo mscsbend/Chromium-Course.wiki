@@ -249,6 +249,10 @@ Use the following attributes to describe the size of the different areas:
     <th><code>border-width</code></th>
     <td>The width of the border. As with the padding, you can specify it as 4 values separated by space indicating <i>top</i>, <i>right</i>, <i>bottom</i>, and <i>left</i> respectively. You can also specify the border width for individual directions by using the attributes <code>border-top-width</code>, <code>border-right-width</code>, <code>border-bottom-width</code>, and <code>border-left-width</code></td>
   </tr>
+  <tr>
+    <th><code>margin</code></th>
+    <td>The width of the margin. As with the padding, you can specify it as 4 values separated by space indicating <i>top</i>, <i>right</i>, <i>bottom</i>, and <i>left</i> respectively. You can also specify the margin for individual directions by using the attributes <code>margin-top</code>, <code>margin-right</code>, <code>margin-bottom</code>, and <code>margin-left</code></td>
+  </tr>
 </table>
 
 [top](#top)
