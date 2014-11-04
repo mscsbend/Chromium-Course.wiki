@@ -6,6 +6,7 @@
   + [Selectors](#selectors)
   + [Colors](#colors)
   + [Text Effects](#text-effects)
+  + [Layout](#layout)
 * [Where can I find more information?](#where-can-i-find-more-information)
 
 ## What is it?
@@ -212,6 +213,17 @@ div {
 ```
 
 ![Effects example](css-example-5.png)
+
+[top](#top)
+
+### Layout
+Each HTML element has the following areas:
+> Content
+> Padding
+> Border
+> Margin
+
+![Layout example](css-example-6.png)
 
 [top](#top)
 
