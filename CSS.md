@@ -225,6 +225,16 @@ Each HTML element has the following areas:
 
 ![Layout example](css-example-6.png)
 
+The content is the innermost box. Around the content is the padding, then the border, and finally the margin. The margin gives space to surrounding elements.
+
+Use the following attributes to describe the size of the different areas:
+|Attribute|Description|
+|---------|-----------|
+|`width`|The width of the content area|
+|`height`|The height of the content area|
+|`padding`|The width of the padding area. Specify as 4 values separated by space. They indicate _top_, _right_, _bottom_, and _left_ respectively. You can also specify the padding individual directions by using the attributes `padding-top`, `padding-right`, `padding-bottom`, and `padding-left`.|
+
+
 [top](#top)
 
 ## Where can I find more information?
