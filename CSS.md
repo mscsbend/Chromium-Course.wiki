@@ -34,8 +34,8 @@ Each styling element in the CSS file starts with a comma-separated list of selec
 
 ```css
 selector[, selector...] {
-  attribute: value;
-  [attribute: value;]
+  property: value;
+  [property: value;]
   ...
 }
 ```
@@ -114,7 +114,7 @@ This means that links (a elements) inside a `div` element will be `sans-serif`.
 [top](#top)
 
 ### Colors
-You specify the color of text with the `color` attribute, the color of the background is specified with the `background-color` attribute, and the border color with the `border-color` attribute.
+You specify the color of text with the `color` property, the color of the background is specified with the `background-color` property, and the border color with the `border-color` property.
 
 Example:
 ```css
@@ -127,7 +127,7 @@ div {
 
 ![Colors example](css-example-1.png)
 
-The value of a color attribute can be specified as the name of the color. There are more than 150 color names that are supported. 
+The value of a color property can be specified as the name of the color. There are more than 150 color names that are supported. 
 
 The basic colors that must be supported by all browsers are specified here: [http://www.w3.org/TR/css3-color/#html4](http://www.w3.org/TR/css3-color/#html4)
 
@@ -170,7 +170,7 @@ div {
 ### Text Effects
 In the previous section we saw that text can have different colors, but using CSS you can also make other effects on the text in you web page.
 
-You can underline text using the `text-decoration` attribute with the `underline` value.
+You can underline text using the `text-decoration` property with the `underline` value.
 
 Example:
 ```css
@@ -181,7 +181,7 @@ div {
 
 ![Effects example](css-example-2.png)
 
-You can make it italics using the `font-style` attribute with the `italic` value.
+You can make it italics using the `font-style` property with the `italic` value.
 
 Example:
 ```css
@@ -192,7 +192,7 @@ div {
 
 ![Effects example](css-example-3.png)
 
-You can make it bold using the `font-weight` attribute with the `bold` value.
+You can make it bold using the `font-weight` property with the `bold` value.
 
 Example:
 ```css
@@ -203,7 +203,7 @@ div {
 
 ![Effects example](css-example-4.png)
 
-You can make shadows using the `text-shadow` attribute. The value is specified as 4 arguments. The first is the horizontal distance of the shadow, the second is the vertical distance of the shadow, the third is the blur distance, and the fourth is the color of the shadow.
+You can make shadows using the `text-shadow` property. The value is specified as 4 arguments. The first is the horizontal distance of the shadow, the second is the vertical distance of the shadow, the third is the blur distance, and the fourth is the color of the shadow.
 
 Example:
 ```css
@@ -227,7 +227,7 @@ Each HTML element has the following areas:
 
 The content is the innermost box. Around the content is the padding, then the border, and finally the margin. The margin gives space to surrounding elements.
 
-Use the following attributes to describe the size of the different areas:
+Use the following properties to describe the size of the different areas:
 <table>
   <tr>
     <th>Attribute</th>
@@ -243,15 +243,15 @@ Use the following attributes to describe the size of the different areas:
   </tr>
   <tr>
     <th><code>padding</code></th>
-    <td>The width of the padding area. Specify as 4 values separated by space. They indicate <i>top</i>, <i>right</i>, <i>bottom</i>, and <i>left</i> respectively. You can also specify the padding for individual directions by using the attributes <code>padding-top</code>, <code>padding-right</code>, <code>padding-bottom</code>, and <code>padding-left</code></td>
+    <td>The width of the padding area. Specify as 4 values separated by space. They indicate <i>top</i>, <i>right</i>, <i>bottom</i>, and <i>left</i> respectively. You can also specify the padding for individual directions by using the properties <code>padding-top</code>, <code>padding-right</code>, <code>padding-bottom</code>, and <code>padding-left</code></td>
   </tr>
   <tr>
     <th><code>border-width</code></th>
-    <td>The width of the border. As with the padding, you can specify it as 4 values separated by space indicating <i>top</i>, <i>right</i>, <i>bottom</i>, and <i>left</i> respectively. You can also specify the border width for individual directions by using the attributes <code>border-top-width</code>, <code>border-right-width</code>, <code>border-bottom-width</code>, and <code>border-left-width</code></td>
+    <td>The width of the border. As with the padding, you can specify it as 4 values separated by space indicating <i>top</i>, <i>right</i>, <i>bottom</i>, and <i>left</i> respectively. You can also specify the border width for individual directions by using the properties <code>border-top-width</code>, <code>border-right-width</code>, <code>border-bottom-width</code>, and <code>border-left-width</code></td>
   </tr>
   <tr>
     <th><code>margin</code></th>
-    <td>The width of the margin. As with the padding, you can specify it as 4 values separated by space indicating <i>top</i>, <i>right</i>, <i>bottom</i>, and <i>left</i> respectively. You can also specify the margin for individual directions by using the attributes <code>margin-top</code>, <code>margin-right</code>, <code>margin-bottom</code>, and <code>margin-left</code></td>
+    <td>The width of the margin. As with the padding, you can specify it as 4 values separated by space indicating <i>top</i>, <i>right</i>, <i>bottom</i>, and <i>left</i> respectively. You can also specify the margin for individual directions by using the properties <code>margin-top</code>, <code>margin-right</code>, <code>margin-bottom</code>, and <code>margin-left</code></td>
   </tr>
 </table>
 
@@ -294,7 +294,7 @@ Render:
 
 Did you notice how the two `div` elements were laid out vertically one after the other? We can change that using CSS.
 
-Using the `float` attribute. It can have the values `left`, `right`, or `none`, where `none` is the default. If we set `float` to `left` it means that the element should float over to the left inside the element it is in. If you float another element left, it will float as far to the left as it can. We already floated one element, so it will be placed to the right of that one.
+Using the `float` property. It can have the values `left`, `right`, or `none`, where `none` is the default. If we set `float` to `left` it means that the element should float over to the left inside the element it is in. If you float another element left, it will float as far to the left as it can. We already floated one element, so it will be placed to the right of that one.
 
 Let's try it.
 
@@ -307,6 +307,10 @@ div {
 
 It now renders like this:  
 ![Layout example](css-example-8.png)
+
+Normally the elements in a web page renders in one layer, but guess what? We can also change that.
+
+The `z-index` property
 
 [top](#top)
 
