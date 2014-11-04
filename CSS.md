@@ -218,10 +218,10 @@ div {
 
 ### Layout
 Each HTML element has the following areas:
-> Content
-> Padding
-> Border
-> Margin
+> Content  
+> Padding  
+> Border  
+> Margin  
 
 ![Layout example](css-example-6.png)
 
