@@ -292,6 +292,22 @@ div {
 Render:  
 ![Layout example](css-example-7.png)
 
+Did you notice how the two `div` elements were laid out vertically one after the other? We can change that using CSS.
+
+Using the `float` attribute. It can have the values `left`, `right`, or `none`, where `none` is the default. If we set `float` to `left` it means that the element should float over to the left inside the element it is in. If you float another element left, it will float as far to the left as it can. We already floated one element, so it will be placed to the right of that one.
+
+Let's try it.
+
+We will add the following to the Styles.css file:  
+```css
+div {
+  float: left;
+}
+```
+
+It now renders like this:  
+![Layout example](css-example-8.png)
+
 [top](#top)
 
 ## Where can I find more information?
