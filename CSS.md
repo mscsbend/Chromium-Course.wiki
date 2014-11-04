@@ -265,8 +265,8 @@ HTML:
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <div>First</div>
-    <div>Second</div>
+    <div id="first">First</div>
+    <div id="second">Second</div>
   </body>
 </html>
 ```
@@ -310,7 +310,26 @@ It now renders like this:
 
 Normally the elements in a web page renders in one layer, but guess what? We can also change that.
 
-The `z-index` property
+The `z-index` property is used to indicate the elements elevation. The higher the number, the higher the elevation. You can imagine that elements with a higher elevation could cover other elements with lower elevation.
+
+Let's try it.
+
+```css
+div#first {
+  z-index: 1;
+  position: absolute;
+  left: 0;
+}
+
+div#second {
+  z-index: 2;
+  position: absolute;
+  left: 50px;
+}
+```
+
+It renders like this:
+![Layout example](css-example-9.png)
 
 [top](#top)
 
