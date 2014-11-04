@@ -243,7 +243,7 @@ Use the following attributes to describe the size of the different areas:
   </tr>
   <tr>
     <th><code>padding</code></th>
-    <td>The width of the padding area. Specify as 4 values separated by space. They indicate _top_, _right_, _bottom_, and _left_ respectively. You can also specify the padding individual directions by using the attributes `padding-top`, `padding-right`, `padding-bottom`, and `padding-left`</td>
+    <td>The width of the padding area. Specify as 4 values separated by space. They indicate <i>top</i>, <i>right</i>, <i>bottom</i>, and <i>left</i> respectively. You can also specify the padding individual directions by using the attributes <code>padding-top</code>, <code>padding-right</code>, <code>padding-bottom</code>, and <code>padding-left</code></td>
   </tr>
   <tr>
     <th></th>
