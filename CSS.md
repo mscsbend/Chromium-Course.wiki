@@ -243,11 +243,11 @@ Use the following attributes to describe the size of the different areas:
   </tr>
   <tr>
     <th><code>padding</code></th>
-    <td>The width of the padding area. Specify as 4 values separated by space. They indicate <i>top</i>, <i>right</i>, <i>bottom</i>, and <i>left</i> respectively. You can also specify the padding individual directions by using the attributes <code>padding-top</code>, <code>padding-right</code>, <code>padding-bottom</code>, and <code>padding-left</code></td>
+    <td>The width of the padding area. Specify as 4 values separated by space. They indicate <i>top</i>, <i>right</i>, <i>bottom</i>, and <i>left</i> respectively. You can also specify the padding for individual directions by using the attributes <code>padding-top</code>, <code>padding-right</code>, <code>padding-bottom</code>, and <code>padding-left</code></td>
   </tr>
   <tr>
-    <th></th>
-    <td></td>
+    <th><code>border-width</code></th>
+    <td>The width of the border. As with the padding, you can specify it as 4 values separated by space indicating <i>top</i>, <i>right</i>, <i>bottom</i>, and <i>left</i> respectively. You can also specify the border width for individual directions by using the attributes <code>border-top-width</code>, <code>border-right-width</code>, <code>border-bottom-width</code>, and <code>border-left-width</code></td>
   </tr>
 </table>
 
