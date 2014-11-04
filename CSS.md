@@ -7,6 +7,7 @@
   + [Colors](#colors)
   + [Text Effects](#text-effects)
   + [Layout](#layout)
+  + [Units](#units)
 * [Where can I find more information?](#where-can-i-find-more-information)
 
 ## What is it?
@@ -292,9 +293,7 @@ div {
 Render:  
 ![Layout example](css-example-7.png)
 
-Did you notice how the two `div` elements were laid out vertically one after the other? We can change that using CSS.
-
-Using the `float` property. It can have the values `left`, `right`, or `none`, where `none` is the default. If we set `float` to `left` it means that the element should float over to the left inside the element it is in. If you float another element left, it will float as far to the left as it can. We already floated one element, so it will be placed to the right of that one.
+Did you notice how the two `div` elements were laid out vertically one after the other? We can change that using the `float` property. It can have the values `left`, `right`, or `none`, where `none` is the default. If we set `float` to `left` it means that the element should float over to the left inside the element it is in. If you float another element left, it will float as far to the left as it can. We already floated one element, so it will be placed to the right of that one.
 
 Let's try it.
 
@@ -332,6 +331,43 @@ It renders like this:
 ![Layout example](css-example-9.png)
 
 [top](#top)
+
+### Units
+Have you noticed that I have put `px` after each size? It means that I have given the size in _pixels_. A _pixel_ is a tiny dot on your screen. Usually there will be 72 such _pixels_ in one inch. We say that the _pixel density_ of the screen is 72 PPI (<b>P</b>ixels <b>P</b>er <b>I</b>nch). Some people use DPI (<b>D</b>ots <b>P</b>er <b>I</b>nch) for the same thing. Some displays have higher PPI to be able to create a clearer picture in a smaller area. Therefore if you specify your layout using `px`, it will look smaller on some devices, and bigger on others.
+
+Fortunately there are other ways to specify sizes than `px`. You can use `in` or `%`. 
+
+The `in` unit indicate size in inches. In this way you are guaranteed that the size will be the same no matter what display the web page is being shown on.
+
+One risk here is that the page will be too big then to fit on some devices, and too small to look good on other devices.
+
+The `%` unit to the rescue! This unit is used to indicate a size as a percentage of the parent element's size. So if you want one element that fills the whole screen, you can give it a `width` and a `height` property with the value `100%`.
+
+Let's try it!
+
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Examples</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div id="whole">Fills whole page</div>
+  </body>
+</html>
+```
+
+```css
+div#whole {
+  width:  100%;
+  height: 100%;
+}
+```
+
+![Units example](units-example-1.png)
+
+Oops! What happened?
 
 ## Where can I find more information?
 
