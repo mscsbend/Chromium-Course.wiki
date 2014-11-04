@@ -328,7 +328,7 @@ div#second {
 }
 ```
 
-It renders like this:
+It renders like this:  
 ![Layout example](css-example-9.png)
 
 [top](#top)
