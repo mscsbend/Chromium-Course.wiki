@@ -255,7 +255,8 @@ Use the following attributes to describe the size of the different areas:
   </tr>
 </table>
 
-Example:
+Example:  
+HTML:  
 ```html
 <!DOCTYPE html>
 <html>
@@ -270,6 +271,7 @@ Example:
 </html>
 ```
 
+Styles.css:  
 ```css
 div {
   color: white;
@@ -287,6 +289,7 @@ div {
 }
 ```
 
+Render:  
 ![Layout example](css-example-7.png)
 
 [top](#top)
