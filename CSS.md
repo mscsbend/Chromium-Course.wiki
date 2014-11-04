@@ -255,6 +255,40 @@ Use the following attributes to describe the size of the different areas:
   </tr>
 </table>
 
+Example:
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Examples</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div>First</div>
+    <div>Second</div>
+  </body>
+</html>
+```
+
+```css
+div {
+  color: white;
+  background-color: blue;
+  border-color: black;
+  border-style: solid;
+}
+
+div {
+  width: 100px;
+  height: 100px;
+  padding: 10px;
+  border-width: 5px;
+  margin: 20px;
+}
+```
+
+![Layout example](css-example-7.png)
+
 [top](#top)
 
 ## Where can I find more information?
