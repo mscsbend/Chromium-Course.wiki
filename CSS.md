@@ -369,6 +369,15 @@ div#whole {
 
 Oops! What happened?
 
+Well the `height: 100%` means 100% of the height of the parent. Since the parent is the `body` element that doesn't have any height defined it will have `auto` by default, which means to fit to content.
+
+The solution is to set `height: 100%` on every parent element like this:
+```css
+html, body {
+  height: 100%;
+}
+```
+
 ## Where can I find more information?
 
 [top](#top)
