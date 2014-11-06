@@ -382,22 +382,7 @@ html, body {
 
 It is better, but still not what we want. If our content is 100% of the parent, and adding the margin, border, and padding the total area of our element is going to be bigger than the parent, and the scroll-bars appear.
 
-
-
 Final solution:
-```html
-<!DOCTYPE html>
-<html>
-  <head>
-    <title>Examples</title>
-    <link rel="stylesheet" href="styles.css">
-  </head>
-  <body>
-    <div id="whole">Fills whole page</div>
-  </body>
-</html>
-```
-
 ```css
 * {
   padding: 0;
@@ -432,6 +417,11 @@ div#whole {
   box-sizing: border-box;
 }
 ```
+
+![Layout example](units-example-4.png)
+
+[top](#top)
+
 ## Where can I find more information?
 
 [top](#top)
