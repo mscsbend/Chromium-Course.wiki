@@ -378,6 +378,56 @@ html, body {
 }
 ```
 
+
+
+Final solution:
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Examples</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div id="whole">Fills whole page</div>
+  </body>
+</html>
+```
+
+```css
+* {
+  padding: 0;
+  border-width: 0;
+  margin: 0;
+}
+
+div {
+  color: white;
+  background-color: blue;
+  border-color: black;
+  border-style: solid;
+}
+
+html {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  height: 100%;
+  width: 100%;
+  padding: 1%;
+  box-sizing: border-box;
+  background-color: black;
+}
+
+div#whole {
+  width:  100%;
+  height: 100%;
+  padding: 5%;
+  box-sizing: border-box;
+}
+```
 ## Where can I find more information?
 
 [top](#top)
