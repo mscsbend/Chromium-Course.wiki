@@ -420,9 +420,34 @@ div#whole {
 
 There are a couple of tricks here. First we are using the `*` selector to select every element in the page and set `padding`, `border-width`, and `margin` to `0`.
 
-The next thing to note is that the `body` element has a new property `box-sizing` that we haven't talked about before. The property describes how the size of a _box_ is to be calculated. The default value is `content-box`. It means that `width` and `height` only indicate the content. The `border-box` value that we specified means that the `width` and `height` now are taken to include `padding` and `border`.
+```css
+* {
+  padding: 0;
+  border-width: 0;
+  margin: 0;
+}
+```
 
-The final trick is that the border now scales with the size of the window. Since we cannot specify a `border-width` in percent - I didn't tell you this before, but now you know - we specify the `padding` of the parent element instead, and set the `background-color` of the parent to the desired border color.
+The next thing to note is that the `div#whole` element has a new property `box-sizing` that we haven't talked about before. The property describes how the size of a _box_ is to be calculated. The default value is `content-box`. It means that `width` and `height` only indicate the content. The `border-box` value that we specified means that the `width` and `height` now are taken to include `padding` and `border`.
+
+```css
+div#whole {
+  width:  100%;
+  height: 100%;
+  padding: 5%;
+  box-sizing: border-box;
+}
+```
+
+The final trick is that the border now scales with the size of the window. Since we cannot specify a `border-width` in percent - I didn't tell you this before, but now you know - we specify the `padding` of the parent element instead, and set the `background-color` of the parent to the desired border color; `black`.
+
+```css
+body {
+  padding: 1%;
+  box-sizing: border-box;
+  background-color: black;
+}
+```
 
 [top](#top)
 
