@@ -378,6 +378,10 @@ html, body {
 }
 ```
 
+![Layout example](units-example-3.png)
+
+It is better, but still not what we want. If our content is 100% of the parent, and adding the margin, border, and padding the total area of our element is going to be bigger than the parent, and the scroll-bars appear.
+
 
 
 Final solution:
