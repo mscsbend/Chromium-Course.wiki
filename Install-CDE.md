@@ -5,7 +5,7 @@ Open up a Chrome browser, and go to this address: [https://chrome.google.com/web
 
 This is the _Chrome Web Store_. This is also the place where you, after finishing this class, will be able to put your own application for others to find, install, and enjoy.
 
-Type _chrome dev editor_ into the search box and press <Enter>
+Type _chrome dev editor_ into the search box and press \<Enter\>
 ![Search for Chrome Dev Editor](install-cde-2.png)
 
 Now if necessary, filter the search results to be only _Apps_, _By Google_, and _Free_.
