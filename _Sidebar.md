@@ -1,4 +1,5 @@
 [Home](Home)
+* [Install CDE](Install CDE)
 * [HTML5](HTML5)
 * [CSS](CSS)
 * [JavaScript](JavaScript)
