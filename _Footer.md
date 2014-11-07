@@ -1,1 +1,1 @@
-[Install CDE](Install CDE)
+[Home](Home)
