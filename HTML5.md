@@ -293,16 +293,10 @@ Example:
 ```
 
 Renders like this:
-<table>
-  <tr>
-    <td>first row, first cell</td>
-    <td>first row, second cell</td>
-  </tr>
-  <tr>
-    <td>second row, first cell</td>
-    <td>second row, second cell</td>
-  </tr>
-</table>
+![Table](html-example-1.png)
+
+I have added a bit of styling so it is easier to see where the cells are -- more about that in the next chapter.
+![Table](html-example-2.png)
 
 You can define headings using the `th` element.
 
