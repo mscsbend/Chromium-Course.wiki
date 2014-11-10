@@ -380,7 +380,20 @@ With the `value` attribute, you can fill in the `input` element like this:
 
 ![Form with value](html-example-6.png)
 
-The `placeholder` attribute is used to give the user information about what to enter
+The `placeholder` attribute is used to give the user information about what to enter. This information is cleared as soon as the user starts entering data.
+
+```html
+    <form>
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" 
+        placeholder="Enter your name" /><br/><br/>
+      <label for="age">Age</label>
+      <input id="age" name="age" type="text" 
+        placeholder="How old are you?" />
+    </form>
+```
+
+![Form with placeholder](html-example-7.png)
 
 [top](#top)
 
