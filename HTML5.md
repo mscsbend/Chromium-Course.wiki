@@ -314,7 +314,7 @@ Example:
 </table>
 ```
 
-Renders like this:
+Renders like this:  
 ![Table with headings](html-example-3.png)
 
 Cells can be joined either horizontally using the `colspan` attribute or vertically using the `rowspan` attribute.
@@ -343,27 +343,8 @@ Example:
 </table>
 ```
 
-Renders like this:
-<table>
-  <tr>
-    <th colspan="2">heading row, first cell</th>
-    <th colspan="2">heading row, second cell</th>
-  </tr>
-  <tr>
-    <td rowspan="2" colspan="2">second row, first cell</td>
-    <td rowspan="2">second row, second cell</td>
-    <td>second row, third cell</td>
-  </tr>
-  <tr>
-    <td>third row, first cell</td>
-  </tr>
-  <tr>
-    <td>fourth row, first cell</td>
-    <td>fourth row, second cell</td>
-    <td>fourth row, third cell</td>
-    <td>fourth row, fourth cell</td>
-  </tr>
-</table>
+Renders like this:  
+![Table with colspan and rowspan](html-example-4.png)
 
 [top](#top)
 
