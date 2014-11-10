@@ -428,6 +428,10 @@ If there are only two options, using a _checkbox_ is the best solution. The `typ
 
 ![Form with checkbox](html-example-9.png)
 
+Notice how there is a `checked` attribute in the `input` element. If it is there, the checkbox is _checked_, otherwise it is _unchecked_.
+
+
+
 [top](#top)
 
 ##Where can I find more information?
