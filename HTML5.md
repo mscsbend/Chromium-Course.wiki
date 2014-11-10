@@ -430,7 +430,13 @@ If there are only two options, using a _checkbox_ is the best solution. The `typ
 
 Notice how there is a `checked` attribute in the `input` element. If it is there, the checkbox is _checked_, otherwise it is _unchecked_.
 
+Usually there will be a _button_ on the form to submit the information when you are done filling it out. This is an `input` element with the `type` attribute value of `submit`.
 
+```html
+      <input type="submit" value="Submit" />
+```
+
+![Form with submit](html-example-10.png) 
 
 [top](#top)
 
