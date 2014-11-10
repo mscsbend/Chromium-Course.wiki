@@ -419,6 +419,15 @@ You can show a drop-down list of _options_ with the `select` element.
 
 Inside the `select` element, each `option` element specifies the potential `value` of the `select` element in the `value` attribute.
 
+If there are only two options, using a _checkbox_ is the best solution. The `type` attribute value of `checkbox` in the `input` element is used for this.
+
+```html
+      <label for="married">Married</label>
+      <input id="married" name="married" type="checkbox" checked />
+```
+
+![Form with checkbox](html-example-9.png)
+
 [top](#top)
 
 ##Where can I find more information?
