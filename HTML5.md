@@ -349,6 +349,21 @@ Renders like this:
 [top](#top)
 
 ### Forms
+Forms are used to have the user give some information to be sent to a server, or to be used by the page.  
+The `input` element is used to input most of the data in a form. The `type` attribute indicate how the data is to be entered. If the `type` attribute has the value `text`, the input element is used to enter a simple text in one line.
+
+Example:  
+```html
+    <form>
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" />
+    </form>
+```
+
+![Form](html-example-5.png)
+
+
+
 [top](#top)
 
 ##Where can I find more information?
