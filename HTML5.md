@@ -438,6 +438,9 @@ Usually there will be a _button_ on the form to submit the information when you 
 
 ![Form with submit](html-example-10.png) 
 
+There are other elements you can put on forms, and you can explore these on your own here:  
+[http://www.w3schools.com/html/html_forms.asp](http://www.w3schools.com/html/html_forms.asp)
+
 [top](#top)
 
 ##Where can I find more information?
