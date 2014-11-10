@@ -293,10 +293,10 @@ Example:
 ```
 
 Renders like this:  
-![Table](html-example-1.png)
-
-I have added a bit of styling so it is easier to see where the cells are - more about that in the next chapter.  
 ![Table](html-example-2.png)
+
+If we add a bit of styling it is easier to see where the cells are - more about that in the next chapter.  
+![Table](html-example-1.png)
 
 You can define headings using the `th` element.
 
@@ -315,16 +315,7 @@ Example:
 ```
 
 Renders like this:
-<table>
-  <tr>
-    <th>heading row, first cell</th>
-    <th>heading row, second cell</th>
-  </tr>
-  <tr>
-    <td>second row, first cell</td>
-    <td>second row, second cell</td>
-  </tr>
-</table>
+![Table with headings](html-example-3.png)
 
 Cells can be joined either horizontally using the `colspan` attribute or vertically using the `rowspan` attribute.
 
