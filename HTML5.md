@@ -349,20 +349,38 @@ Renders like this:
 [top](#top)
 
 ### Forms
-Forms are used to have the user give some information to be sent to a server, or to be used by the page.  
-The `input` element is used to input most of the data in a form. The `type` attribute indicate how the data is to be entered. If the `type` attribute has the value `text`, the input element is used to enter a simple text in one line.
+Forms are used to let the user enter information to be sent to a server, or to be used by the page.  
+The `input` element is used to input most of the data in a form. The `type` attribute indicates how the data is to be entered. If the `type` attribute has the value `text`, the input element is used to enter a simple text in one line.
 
 Example:  
 ```html
     <form>
       <label for="name">Name</label>
-      <input id="name" name="name" type="text" />
+      <input id="name" name="name" type="text" /><br/><br/>
+      <label for="age">Age</label>
+      <input id="age" name="age" type="text" />
     </form>
 ```
 
 ![Form](html-example-5.png)
 
+The `label` element shows what information is expected to be entered. The `for` attribute points to the `id` attribute of an `input` element, so we can see what it is a label _for_.
 
+The `name` attribute is used by the server when the form is received. It is what identifies the input.
+
+With the `value` attribute, you can fill in the `input` element like this:
+```html
+    <form>
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" value="Palle Cogburn" /><br/><br/>
+      <label for="age">Age</label>
+      <input id="age" name="age" type="text" value="47" />
+    </form>
+```
+
+![Form with value](html-example-6.png)
+
+The `placeholder` attribute is used to give the user information about what to enter
 
 [top](#top)
 
