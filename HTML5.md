@@ -292,10 +292,10 @@ Example:
 </table>
 ```
 
-Renders like this:
+Renders like this:  
 ![Table](html-example-1.png)
 
-I have added a bit of styling so it is easier to see where the cells are -- more about that in the next chapter.
+I have added a bit of styling so it is easier to see where the cells are - more about that in the next chapter.  
 ![Table](html-example-2.png)
 
 You can define headings using the `th` element.
