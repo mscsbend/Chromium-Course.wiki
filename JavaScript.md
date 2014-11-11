@@ -1,7 +1,11 @@
-# JavaScript
+<a name="top" />
 * [What is it?](#what-is-it)
 * [Why should I care?](#why-should-i-care)
+* [Details](#details)
   + [Statements](#statements)
+  + [Functions](#functions)
+  + [Objects](#objects)
+  + [Loading from an HTML5 Page](loading-from-an-html5-page)
 * [Where can I find more information?](#where-can-i-find-more-information)
 
 ## What is it?
@@ -11,8 +15,14 @@ It was developed by Brendan Eich ([@BrendanEich](https://github.com/BrendanEich)
 
 He co-founded the [Mozilla Project](https://www.mozilla.org) and was it's CEO until April of 2014. Mozilla is known for developing the Firefox browser.
 
+[top](#top)
+
 ## Why should I care?
 _JavaScript_ is the programming language of a Chrome Application. It is _JavaScript_ that is executed when we use the mouse or the keyboard to interact with our application.
+
+[top](#top)
+
+## Details
 
 ### Statements
 _Statements_ describe things to do. Each statement is ended with a semi-colon (`;`). Multiple statements can be combined into a set of curly brackets `{}` called a block statement. A block statement is not ended with a semi-colon.
