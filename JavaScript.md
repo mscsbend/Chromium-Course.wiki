@@ -5,7 +5,7 @@
   + [Statements](#statements)
   + [Functions](#functions)
   + [Objects](#objects)
-  + [Loading from an HTML5 Page](loading-from-an-html5-page)
+  + [Loading from an HTML5 Page](#loading-from-an-html5-page)
 * [Where can I find more information?](#where-can-i-find-more-information)
 
 ## What is it?
