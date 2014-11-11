@@ -160,6 +160,9 @@ Then to call the `speak` function on the person object, you will write this:
 person.speak();
 ```
 
+Did you notice that I wrote `this.name` in the `speak` function? In _this_ case, `this` references the current _object_, so what is actually printed to the `console` looks like this:  
+![Hello](javascript-example-1.png)
+
 ### Loading from an HTML5 page
 A _JavaScript_ file is loaded from an HTML5 page using the `script` element.
 
