@@ -119,7 +119,7 @@ The `console` is a global object that can output information to the browser's lo
 To see the log, use the Chrome browser developer tools.
 
 ### Functions
-Functions is a way of grouping statements together and giving the group a name. This is convenient if you want to execute the same statements from different areas of you application.
+Functions is a way of grouping statements together and giving the group a name. This is convenient if you want to execute the same statements from different areas of your application.
 
 A function can be created in two different ways. Either as an expression or a declaration.
 
@@ -138,10 +138,30 @@ function log(argument) {
 ```
 
 ### Objects
-An _object_ in _JavaScript_ 
+An _object_ in _JavaScript_ is a set of functions and set of variables grouped together with a name. We say that the functions defines the _behavior_, and the variables define the _state_ of the object.
+
+One special thing in _JavaScript_ that is different from many other languages is that a _function_ is also an _object_. This means that you do cool stuff like passing a _function_ as an _argument_ to a _function_.
+
+To create an object, you can just define it literally like this:  
+```javascript
+var person = {};
+```
+
+You can then add _variables_ and _functions_ to your _object_ like this:  
+```javascript
+person.name = "Palle Cogburn";
+person.speak = function() {
+  console.log("Hello");
+}
+```
+
+Then to call the `speak` function on the person object, you will write this:  
+```javascript
+person.speak();
+```
 
 ### Loading from an HTML5 page
-A _JavaScript_ file is loaded from an HTML5 page using the _script_ element.
+A _JavaScript_ file is loaded from an HTML5 page using the `script` element.
 
 ```HTML
 <html>
@@ -153,9 +173,9 @@ A _JavaScript_ file is loaded from an HTML5 page using the _script_ element.
 </html>
 ```
 
-The _type_ attribute indicates the type of script. It is necessary to specify this because browsers support other script languages. Internet Explorer for example has its own types; JScript, and VBScript.
+The `type` attribute indicates the type of script. It is necessary to specify this because browsers support other script languages. Internet Explorer for example has its own types; JScript, and VBScript.
 
-The _src_ attribute gives the name of the file that contains the _JavaScript_ source code. 
+The `src` attribute gives the name of the file that contains the _JavaScript_ source code. 
 
 ## Where can I find more information?
 > [Mozilla JavaScript Reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference)
