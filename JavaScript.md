@@ -2,10 +2,10 @@
 * [What is it?](#what-is-it)
 * [Why should I care?](#why-should-i-care)
 * [Details](#details)
+  + [Loading from an HTML5 Page](#loading-from-an-html5-page)
   + [Statements](#statements)
   + [Functions](#functions)
   + [Objects](#objects)
-  + [Loading from an HTML5 Page](#loading-from-an-html5-page)
 * [Where can I find more information?](#where-can-i-find-more-information)
 
 ## What is it?
@@ -23,6 +23,23 @@ _JavaScript_ is the programming language of a Chrome Application. It is _JavaScr
 [top](#top)
 
 ## Details
+
+### Loading from an HTML5 page
+A _JavaScript_ file is loaded from an HTML5 page using the `script` element.
+
+```HTML
+<html>
+  <head>
+    <script type="text/javascript" src="background.js">Your browser does not support JavaScript</script>
+  </head>
+  <body>
+  </body>
+</html>
+```
+
+The `type` attribute indicates the type of script. It is necessary to specify this because browsers support other script languages. Internet Explorer for example has its own types; JScript, and VBScript.
+
+The `src` attribute gives the name of the file that contains the _JavaScript_ source code. 
 
 ### Statements
 _Statements_ describe things to do. Each statement is ended with a semi-colon (`;`). Multiple statements can be combined into a set of curly brackets `{}` called a block statement. A block statement is not ended with a semi-colon.
@@ -162,23 +179,6 @@ person.speak();
 
 Did you notice that I wrote `this.name` in the `speak` function? In _this_ case, `this` references the current _object_, so what is actually printed to the `console` looks like this:  
 ![Hello](javascript-example-1.png)
-
-### Loading from an HTML5 page
-A _JavaScript_ file is loaded from an HTML5 page using the `script` element.
-
-```HTML
-<html>
-  <head>
-    <script type="text/javascript" src="background.js">Your browser does not support JavaScript</script>
-  </head>
-  <body>
-  </body>
-</html>
-```
-
-The `type` attribute indicates the type of script. It is necessary to specify this because browsers support other script languages. Internet Explorer for example has its own types; JScript, and VBScript.
-
-The `src` attribute gives the name of the file that contains the _JavaScript_ source code. 
 
 ## Where can I find more information?
 > [Mozilla JavaScript Reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference)
