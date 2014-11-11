@@ -151,7 +151,7 @@ You can then add _variables_ and _functions_ to your _object_ like this:
 ```javascript
 person.name = "Palle Cogburn";
 person.speak = function() {
-  console.log("Hello");
+  console.log("Hello, my name is " + this.name);
 }
 ```
 
