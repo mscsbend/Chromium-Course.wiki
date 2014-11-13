@@ -6,6 +6,7 @@
   + [Statements](#statements)
   + [Functions](#functions)
   + [Objects](#objects)
+  + [Inheritance](#inheritance)
 * [Where can I find more information?](#where-can-i-find-more-information)
 
 ## What is it?
@@ -220,7 +221,77 @@ person2.speak();
 The result would have been:  
 ![Hello twice from the same person](javascript-example-3.png)
 
+It is also possible to use the keyword `new` in front of a function call that returns an object like this:  
+```javascript
+var Person = function(name) {
+  var that = {
+    name: name,
+    speak: function() {
+      console.log("Hello, my name is " + that.name);
+    }
+  };
+  return that;
+}
+var person1 = new Person("Palle Cogburn");
+var person2 = new Person("Dylan Cogburn");
+person1.speak();
+person2.speak();
+```
 
+By convention the function name now starts with an upper-case letter.
+
+Amazingly when we use the `new` keyword, we could have written the code like this:  
+```javascript
+var Person = function(name) {
+  this.name = name;
+  this.speak = function() {
+      console.log("Hello, my name is " + this.name);
+  }
+}
+var person1 = new Person("Palle Cogburn");
+var person2 = new Person("Dylan Cogburn");
+person1.speak();
+person2.speak();
+```
+
+That works fine! The value of `this` is now the object being created, and not the global object. As I said, it is dangerous and confusing to use `this`. Just don't do it, it is not necessary. You need to know about this though in order to read and understand other peoples code.
+
+[top](#top)
+
+### Inheritance
+Inheritance is used when you have an object, and you want to change it just a little. You will be creating a new object that has all the behavior and state of an existing one, but maybe one of the methods should do something different. The _functions_ of an _object_ are called _methods_.
+
+Let's imagine that we want to create an object for a famous person. A famous person does also have a `speak` method, but they will speak more boastfully. Here is how you could do it:  
+
+```javascript
+var person = function(name) {
+  var that = {
+    name: name,
+    speak: function() {
+      console.log("Hello, my name is " + that.name);
+    }
+  }
+  return that;
+}
+var famousPerson = function(name) {
+  var that = person(name);
+  var baseSpeak = that.speak;
+  that.speak = function() {
+    baseSpeak();
+    console.log("I am famous!");
+  }
+  return that;
+}
+var person1 = person("Palle Cogburn");
+var person2 = famousPerson("Dylan Cogburn");
+person1.speak();
+person2.speak();
+```
+
+The result looks like this:  
+![Hello from a famous person](javascript-example-4.png)
+
+[top](#top)
 
 ## Where can I find more information?
 > [Mozilla JavaScript Reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference)
