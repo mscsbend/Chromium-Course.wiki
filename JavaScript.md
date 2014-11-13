@@ -291,6 +291,19 @@ person2.speak();
 The result looks like this:  
 ![Hello from a famous person](javascript-example-4.png)
 
+Notice how `baseSpeak` is assigned the `that.speak` value. This effectively means that it is a copy of that function. When `baseSpeak` is called inside the `speak` method of `that`, it calls this copy. You might think it could have been written like this instead:
+```javascript
+  that.speak = function() {
+    that.speak();
+    console.log("I am famous!");
+  }
+```
+
+The result would have been this:  
+![Error calling speak](javascript-example-5.png)
+
+It is because it is actually calling itself instead of the `base` object. Since it can never get out, it throws an error.
+
 [top](#top)
 
 ## Where can I find more information?
