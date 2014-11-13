@@ -332,7 +332,7 @@ You can avoid this by putting your code inside an _anonymous function declaratio
 ```javascript
 (function() {
   // You code goes here
-})
+}())
 ```
 
 Since the function doesn't have a name, there is no other code that can get to it.
