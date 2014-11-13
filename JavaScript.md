@@ -180,5 +180,25 @@ person.speak();
 Did you notice that I wrote `this.name` in the `speak` function? In _this_ case, `this` references the current _object_, so what is actually printed to the `console` looks like this:  
 ![Hello](javascript-example-1.png)
 
+What if you want to create two people? You can create a function that returns an object like this:  
+```javascript
+var person = function(name) {
+  var that = {
+    name: name,
+    speak: function() {
+      console.log("Hello, my name is " + that.name);
+    }
+  };
+  return that;
+}
+var person1 = person("Palle Cogburn");
+var person2 = person("Dylan Cogburn");
+person1.speak();
+person2.speak();
+```
+
+The following is now printed to the console:  
+![Two people saying hello](javascript-example-2.png)
+
 ## Where can I find more information?
 > [Mozilla JavaScript Reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference)
