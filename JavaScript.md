@@ -7,6 +7,7 @@
   + [Functions](#functions)
   + [Objects](#objects)
   + [Inheritance](#inheritance)
+  + [Name Collision](#name-collision)
 * [Where can I find more information?](#where-can-i-find-more-information)
 
 ## What is it?
@@ -307,6 +308,34 @@ The result would have been this:
 It is because it is actually calling itself instead of the `base` object. Since it can never get out, it throws an error.
 
 The type of inheritance described here is called _functional inheritance_. There are other types of inheritance you can do in JavaScript, but they are generally more confusing and dangerous.
+
+[top](#top)
+
+### Name Collision
+Your JavaScript code might just be a part of all the code running on one web page. It is therefore likely that you would have named some of your functions the same as something else. This will not work, because a declaration is only allowed once.
+
+```javascript
+var something = 1;
+
+var something = function() {
+  console.log("Something");
+}
+
+var result = something + 1;
+console.log(result);
+``` 
+
+Imagine that one script file will set `something` to the value `1`. Another script file will define `something` as a function and the first file comes along and adds `1` to `something` and prints out the result. The output will be this, which is not what was expected:  
+![Name collision](javascript-example-6.png)
+
+You can avoid this by putting your code inside an _anonymous function declaration_ like this:
+```javascript
+(function() {
+  // You code goes here
+})
+```
+
+Since the function doesn't have a name, there is no other code that can get to it.
 
 [top](#top)
 
