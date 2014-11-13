@@ -306,6 +306,8 @@ The result would have been this:
 
 It is because it is actually calling itself instead of the `base` object. Since it can never get out, it throws an error.
 
+The type of inheritance described here is called _functional inheritance_. There are other types of inheritance you can do in JavaScript, but they are generally more confusing and dangerous.
+
 [top](#top)
 
 ## Where can I find more information?
