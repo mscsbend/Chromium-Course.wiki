@@ -275,9 +275,11 @@ var person = function(name) {
 }
 var famousPerson = function(name) {
   var that = person(name);
-  var baseSpeak = that.speak;
+  var base = {
+    speak: that.speak
+  }
   that.speak = function() {
-    baseSpeak();
+    base.speak();
     console.log("I am famous!");
   }
   return that;
@@ -291,7 +293,7 @@ person2.speak();
 The result looks like this:  
 ![Hello from a famous person](javascript-example-4.png)
 
-Notice how `baseSpeak` is assigned the `that.speak` value. This effectively means that it is a copy of that function. When `baseSpeak` is called inside the `speak` method of `that`, it calls this copy. You might think it could have been written like this instead:
+Notice how `base.speak` is assigned the `that.speak` value. This effectively means that it is a copy of that function. When `base.speak` is called inside the `speak` method of `that`, it calls this copy. You might think it could have been written like this instead:
 ```javascript
   that.speak = function() {
     that.speak();
