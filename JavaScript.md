@@ -133,7 +133,7 @@ Outputs:
 
 The `console` is a global object that can output information to the browser's log.
 
-To see the log, use the Chrome browser developer tools.
+To see the log, use the JavaScript Console in Chrome browser developer tools. You open the console by pressing \<Ctrl+Shift+J\>.
 
 ### Functions
 Functions is a way of grouping statements together and giving the group a name. This is convenient if you want to execute the same statements from different areas of your application.
@@ -199,6 +199,28 @@ person2.speak();
 
 The following is now printed to the console:  
 ![Two people saying hello](javascript-example-2.png)
+
+Notice how I used `that` instead of `this`. In some cases `this` refers to the global scope. That makes it dangerous and it should be used with caution, or not at all.
+
+If I had written the code like this:  
+```javascript
+var person = function(name) {
+  this.name = name;
+  this.speak = function() {
+    console.log("Hello, my name is " + this.name);
+  }
+  return this;
+}
+var person1 = person("Palle Cogburn");
+var person2 = person("Dylan Cogburn");
+person1.speak();
+person2.speak();
+```
+
+The result would have been:  
+![Hello twice from the same person](javascript-example-3.png)
+
+
 
 ## Where can I find more information?
 > [Mozilla JavaScript Reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference)
