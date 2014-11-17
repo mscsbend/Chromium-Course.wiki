@@ -300,6 +300,22 @@ console.log(students.length);
 ```
 ![Students length](javascript-example-7.png)
 
+When I said before that the _size_ of the _Array_ was not necessarily the same as the number of _objects_ in the _Array_ it is because the indexes that have not been assigned now contains `undefined` which is _not_ an object.
+
+Since `undefined` is one of the _values_ that are considered `false`, you can write code such as this:  
+```javascript
+var students = ["Peter", "John"];
+students[5] = "Matthew";
+for(var i=0; i<students.length; i++) {
+  var student = students[i];
+  if(student) {
+    console.log(student);
+  }
+}
+```
+![Check for undefined](javascript-example-8.png)
+
+
 [top](#top)
 
 ### Inheritance
