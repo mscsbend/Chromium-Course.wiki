@@ -15,8 +15,7 @@
 * [Where can I find more information?](#where-can-i-find-more-information)
 
 ##What is it?
-> They lean on the web, but it gives way;  
-> they cling to it, but it does not hold.  
+> They lean on the web, but it gives way; they cling to it, but it does not hold.  
 > [Job 8:15 NIV](https://www.biblegateway.com/passage/?search=Job+8:15&version=NIV)
 
 HTML5 is an abbreviation that stands for <b>H</b>yper <b>T</b>ext <b>M</b>arkup <b>L</b>anguage version <b>5</b>.
