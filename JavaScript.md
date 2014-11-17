@@ -6,6 +6,7 @@
   + [Statements](#statements)
   + [Functions](#functions)
   + [Objects](#objects)
+  + [Built-in Objects](#built-in-objects)
   + [Inheritance](#inheritance)
   + [Name Collision](#name-collision)
 * [Where can I find more information?](#where-can-i-find-more-information)
@@ -259,6 +260,10 @@ person2.speak();
 ```
 
 That works fine! The value of `this` is now the object being created, and not the global object. As I said, it is dangerous and confusing to use `this`. Just don't do it, it is not necessary. You need to know about this though in order to read and understand other peoples code.
+
+[top](#top)
+
+### Built-in Objects
 
 [top](#top)
 
