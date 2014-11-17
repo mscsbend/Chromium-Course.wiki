@@ -315,6 +315,13 @@ for(var i=0; i<students.length; i++) {
 ```
 ![Check for undefined](javascript-example-8.png)
 
+Did you notice in the _months_ array earlier, I assigned `undefined` to the first index. Indexes into an _Array_ start with `0`. This _Array_ is convenient to convert between month number and name like this:  
+```javascript
+for(var i=1; i<months.length; i++) {
+  console.log(i + ": " + months[i]);
+}
+```
+![Month numbers](javascript-example-9.png)
 
 [top](#top)
 
