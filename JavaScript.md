@@ -264,6 +264,41 @@ That works fine! The value of `this` is now the object being created, and not th
 [top](#top)
 
 ### Built-in Objects
+Some objects are built into the language and belong to the _global_ scope. One of these is _Array_.
+
+An _Array_ object can be constructed literally like this:  
+```javascript
+var months = [undefined
+, "January", "February", "March"
+, "April", "May", "June"
+, "July", "August", "September"
+, "October", "November", "December"];
+```
+
+You can also use the `new` keyword like this:  
+```javascript
+var months = new Array(undefined
+, "January", "February", "March"
+, "April", "May", "June"
+, "July", "August", "September"
+, "October", "November", "December");
+```
+
+An _Array_ has a `length` property that contains the _size_ of the _Array_, which is not necessarily the number of objects in the _Array_.
+
+You can assign a value to a particular _index_ in the _Array_ like this:  
+```javascript
+months[12] = "December; the month of Christmas";
+```
+
+If you assign a value to an _index_ that is higher than the currently highest index, the _Array_ `length` increases and the _Array_ is expanded to include all the elements up to the new highest _index_.  
+```javascript
+var students = ["Peter", "John"];
+console.log(students.length);
+students[5] = "Matthew";
+console.log(students.length);
+```
+![Students length](javascript-example-7.png)
 
 [top](#top)
 
