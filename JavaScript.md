@@ -11,6 +11,9 @@
 * [Where can I find more information?](#where-can-i-find-more-information)
 
 ## What is it?
+> He sent dispatches to all parts of the kingdom, to each province in its own script and to each people in their own language, proclaiming that every man should be ruler over his own household, using his native tongue.
+> [Esther 1:22 NIV](https://www.biblegateway.com/passage/?search=Esther+1%3A22&version=NIV)
+
 _JavaScript_ is a programming language. Even though the name contains _Java_, it has little to do with this programming language.
 
 It was developed by Brendan Eich ([@BrendanEich](https://github.com/BrendanEich), [Blog](https://brendaneich.com/)) and first introduced as JavaScript in December of 1995. Brendan Eich was working for Netscape at the time. Netscape's strategy had been that dynamic content in web pages should be delivered as Java Applets, but Brendan Eich felt strongly that a programming language for non-programmers was needed.
