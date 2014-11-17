@@ -11,6 +11,9 @@
 * [Where can I find more information?](#where-can-i-find-more-information)
 
 ## What is it?
+> They hammered out thin sheets of gold and cut strands to be worked into the blue, purple and scarlet yarn and fine linen—the work of skilled hands.
+> [Exodus 39:3 NIV](https://www.biblegateway.com/passage/?search=Exodus+39:3&version=NIV)
+
 **CSS** stands for <b>C</b>ascading <b>S</b>tyle <b>S</b>heet. It specifies the layout, color, fonts, and spacing of the web elements in a web page.
 
 It was developed by Håkon Wium Lie ([VC](http://people.opera.com/howcome/)) while working for [W3C](http://www.w3.org/) in 1994. He is the current Chief Technology Officer of [Opera Software](http://www.opera.com/).
