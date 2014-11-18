@@ -349,6 +349,21 @@ console.log(pentateuchArray[3]);
 ```
 ![Split string](javascript-example-12.png)
 
+You can create a _String_ literally as a number of characters enclosed in either a set of double-quotes or single-quotes like this:  
+```javascript
+var name = "Palle Cogburn";
+var job = 'Software Developer';
+```
+
+Special characters in a _String_ can be encoded by setting a back-slash in front like this:  
+```javascript
+var danish = "P\u00E5 en \u00F8 gror \u04D5rter";
+var english = "Peas grow on an island";
+console.log("\""+danish+"\" \nmeans \""+english+"\"");
+```
+
+![Special characters](javascript-example-13.png)
+
 [top](#top)
 
 ### Inheritance
