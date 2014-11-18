@@ -361,10 +361,11 @@ var danish = "P\u00E5 en \u00F8 gror \u04D5rter";
 var english = "Peas grow on an island";
 console.log("\""+danish+"\" \nmeans \""+english+"\"");
 ```
-
 ![Special characters](javascript-example-13.png)
 
 In this way you can write characters like double-quotes with `\"`, line-breaks with `\n`, and even characters that are not part of the English alphabet with `\u`. The 4 characters following `\u` are the _unicode_ hexadecimal number. You can find all the defined characters [here](http://www.unicode.org/charts).
+
+These sequences of characters starting with a back-slash are called _escape sequences_.
 
 Like an _Array_ a _String_ object has a `length` property. It indicates the number of characters in the _String_. Note that this excludes escaped sequences like `\u00F8`:
 ```javascript
