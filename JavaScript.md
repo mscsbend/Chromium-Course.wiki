@@ -323,6 +323,21 @@ for(var i=1; i<months.length; i++) {
 ```
 ![Month numbers](javascript-example-9.png)
 
+When you create an _Array_, if there is only one argument and that is a _Number_, it indicates the _size_ of the _Array_, and not the first element, but only if you use the `new` keyword to construct it like this:  
+```javascript
+var months = new Array(12);
+console.log(months.length);
+```
+![Array initialized with size](javascript-example-10.png)
+
+An _Array_ also has methods. One of these methods is `join`. It can be used to take all values in the array and put them together like this:  
+```javascript
+var pentateuch = ["Genesis", "Exodus", "Leviticus", "Numbers", "Deuteronomy"];
+console.log(pentateuch.join("\n"));
+```
+![Joined array](javascript-example-11.png)
+
+
 [top](#top)
 
 ### Inheritance
