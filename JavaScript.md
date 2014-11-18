@@ -364,6 +364,8 @@ console.log("\""+danish+"\" \nmeans \""+english+"\"");
 
 ![Special characters](javascript-example-13.png)
 
+In this way you can write characters like double-quotes with `\"`, line-breaks with `\n`, and even characters that are not part of the English alphabet with `\u`. The 4 characters following `\u` are the _unicode_ hexadecimal number. You can find all the defined characters [here](http://www.unicode.org/charts).
+
 [top](#top)
 
 ### Inheritance
