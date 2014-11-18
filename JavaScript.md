@@ -366,6 +366,15 @@ console.log("\""+danish+"\" \nmeans \""+english+"\"");
 
 In this way you can write characters like double-quotes with `\"`, line-breaks with `\n`, and even characters that are not part of the English alphabet with `\u`. The 4 characters following `\u` are the _unicode_ hexadecimal number. You can find all the defined characters [here](http://www.unicode.org/charts).
 
+Like an _Array_ a _String_ object has a `length` property. It indicates the number of characters in the _String_. Note that this excludes escaped sequences like `\u00F8`:
+```javascript
+var danish = "P\u00E5 en \u00F8 gror \u04D5rter";
+console.log(danish.length);
+```
+![String length](javascript-example-14.png)
+
+You can find the full description of the _String_ object [here](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String).
+
 [top](#top)
 
 ### Inheritance
