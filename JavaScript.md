@@ -337,6 +337,9 @@ console.log(pentateuch.join("\n"));
 ```
 ![Joined array](javascript-example-11.png)
 
+Other interesting methods of the _Array_ object are: `pop`, `push`, `shift`, `concat`, `contains`.
+You can find the full description of the _Array_ object [here](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array).
+
 To create an array from a _String_, you can use the `split` method of the _String_ object like this:  
 ```javascript
 var pentateuch = "Genesis, Exodus, Leviticus, Numbers, Deuteronomy";
