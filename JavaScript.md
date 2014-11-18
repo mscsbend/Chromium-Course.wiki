@@ -337,6 +337,14 @@ console.log(pentateuch.join("\n"));
 ```
 ![Joined array](javascript-example-11.png)
 
+To create an array from a _String_, you can use the `split` method of the _String_ object like this:  
+```javascript
+var pentateuch = "Genesis, Exodus, Leviticus, Numbers, Deuteronomy";
+var pentateuchArray = pentateuch.split(", ");
+console.log(pentateuchArray[0]);
+console.log(pentateuchArray[3]);
+```
+![Split string](javascript-example-12.png)
 
 [top](#top)
 
