@@ -13,6 +13,7 @@
   + [Tables](#tables)
   + [Forms](#forms)
 * [Where can I find more information?](#where-can-i-find-more-information)
+* [Challenges](#challenges)
 
 ##What is it?
 > They lean on the web, but it gives way; they cling to it, but it does not hold.  
@@ -453,3 +454,6 @@ There are other elements you can put on forms, and you can explore these on your
 [HTML (Hyper Text Markup Language | MDN (mozilla.org)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 
 [HTML5 (w3.org)](http://www.w3.org/TR/html5/)
+
+##Challenges
+1 Create a web page with a table of some of your friends. The table could contain _first name_, _last name_, _birthday_, _phone number_, etc.
