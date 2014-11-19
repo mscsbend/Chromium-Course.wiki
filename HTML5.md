@@ -449,10 +449,8 @@ There are other elements you can put on forms, and you can explore these on your
 [top](#top)
 
 ##Where can I find more information?
-[HTML Tutorial (w3schools.com)](http://www.w3schools.com/html/)
-
-[HTML (Hyper Text Markup Language | MDN (mozilla.org)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-
+[HTML Tutorial (w3schools.com)](http://www.w3schools.com/html/)  
+[HTML (Hyper Text Markup Language | MDN (mozilla.org)](https://developer.mozilla.org/en-US/docs/Web/HTML)  
 [HTML5 (w3.org)](http://www.w3.org/TR/html5/)
 
 ##Challenges
