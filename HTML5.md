@@ -456,4 +456,6 @@ There are other elements you can put on forms, and you can explore these on your
 [HTML5 (w3.org)](http://www.w3.org/TR/html5/)
 
 ##Challenges
-1 Create a web page with a table of some of your friends. The table could contain _first name_, _last name_, _birthday_, _phone number_, etc.
+1. Create a web page with a table of some of your friends. The table could contain _first name_, _last name_, _birthday_, _phone number_, etc.
+2. Create a web page with pictures, as a photo album.
+3. Create a web page with a form that has different types of input. An example could be a form where you fill in your personal information.
