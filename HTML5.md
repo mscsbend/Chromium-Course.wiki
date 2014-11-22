@@ -467,7 +467,7 @@ When you type in some text to search for; "mscsbend" in the example, and then pr
 ![Search result from Google](html-example-12.png)
 
 Notice that the `input` element with the `name` attribute equal to `q` now appears in the URL query part with the value you entered.
-> [https://www.google.com/search?q=mscsbend&gws_rd=ssl]
+> (https://www.google.com/search?q=mscsbend&gws_rd=ssl)
 
 There are other elements you can put on forms, and you can explore these on your own here:  
 [http://www.w3schools.com/html/html_forms.asp](http://www.w3schools.com/html/html_forms.asp)
