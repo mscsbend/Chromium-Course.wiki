@@ -443,6 +443,7 @@ Usually there will be a _button_ on the form to submit the information when you 
 
 ![Form with submit](html-example-10.png) 
 
+<a name="search" />
 The `action` attribute on the `form` element is used to tell the browser the _web address_ where the form data should be sent to when the `submit` button is clicked.
  
 Here is a web page where you can search on Google:  
@@ -463,7 +464,7 @@ Here is a web page where you can search on Google:
 
 ![Search web page](html-example-11.png)
 
-When you type in some text to search for; "mscsbend" in the example, and then press the _\<Enter\>_ key or click the button, you will see the result from Google in the browser, try it!
+When you type in some text to search for; "mscsbend" in the example, and then press the _\<Enter\>_ key or click the button, you will see the result from Google in the browser. Try it!
 ![Search result from Google](html-example-12.png)
 
 Notice that the `input` element with the `name` attribute equal to `q` now appears in the URL query part with the value you entered.
