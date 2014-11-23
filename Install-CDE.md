@@ -1,6 +1,10 @@
 _<b>C</b>hrome <b>D</b>ev <b>E</b>ditor_ is a Chrome App itself, it is from Google, and it can be used to easily create, edit, and run a number of Chrome App variations.
 
-Open up a Chrome browser, and go to this address: [https://chrome.google.com/webstore/category/apps](https://chrome.google.com/webstore/category/apps)
+First make sure that you have the Chrome Browser installed, and that it is the default browser. If you don't have it, install it from here: (http://www.google.com/chrome/browser)  
+Click the _Download Chrome_ button.  
+![Download button](install-cde-0.png)
+
+Open up the Chrome browser, and go to this address: [https://chrome.google.com/webstore/category/apps](https://chrome.google.com/webstore/category/apps)
 ![Chrome Web Store](install-cde-1.png)
 
 This is the _Chrome Web Store_. This is also the place where you, after finishing this class, will be able to put your own application for others to find, install, and enjoy.
@@ -13,10 +17,11 @@ Now if necessary, filter the search results to be only _Apps_, _By Google_, and 
 
 You should now see _Chrome Dev Editor_ at the top of the search results.
 
-Click on the _+ FREE_ button to the right.
+Click on the _+ FREE_ button to the right.  
 ![Click the +FREE button to install](install-cde-3-a.png)
 
-You will be prompted for accepting that the app gets certain permissions. It is OK, just go ahead and accept.
+You will be prompted for accepting that the app gets certain permissions. It is OK, just go ahead and accept. This application is from Google, and if you didn't trust Google, you should probably not even have Chrome installed.
+![Accept the permissions](install-cde-3-b.png)
 
 That's it! You have now installed _Chrome Dev Editor_. To start it, you can click on the _Launch App_ button from the _Chrome Web Store_.
 ![Launch From Webstore](install-cde-4.png)
