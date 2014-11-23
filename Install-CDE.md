@@ -42,7 +42,7 @@ Go ahead and create your first project. Click on the red plus icon in the bottom
 Since this is the first time you run the _Chrome Dev Editor_, you must specify the location on your local disk where you want your _stuff_ stored.  
 ![Projects location](install-cde-8.png)
 
-Click on the _CHOOSE FOLDER_ link.
+Click on the _CHOOSE FOLDER_ link.  
 ![Choose folder](install-cde-9.png)
 
 By default it will be your user profile, but you can choose any location you want, and make a new folder there if you like. I recommend my students to choose a location on a USB flash drive, because in that way they can bring their projects home and work on them there.
