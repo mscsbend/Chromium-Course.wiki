@@ -13,7 +13,8 @@ Now if necessary, filter the search results to be only _Apps_, _By Google_, and 
 
 You should now see _Chrome Dev Editor_ at the top of the search results.
 
-Click on the _+ FREE_ button to the right. I have already installed it so it gives me an icon that I can click on to rate it instead.
+Click on the _+ FREE_ button to the right.
+![Click the +FREE button to install](install-cde-3-a.png)
 
 You will be prompted for accepting that the app gets certain permissions. It is OK, just go ahead and accept.
 
@@ -24,3 +25,5 @@ You can also launch it from the _Chrome App Launcher_.
 ![Launch From App Launcher](install-cde-5.png)
 
 Notice that the _Chrome Dev Editor_ itself is a _Chrome App_, and it is a good example of what is possible to do in a _Chrome App_. It is a bit like a chicken-and-egg problem. If the tool to create Chrome Apps _is_ a Chrome App, then what tool was used to create that? It turns out that you can create Chrome Apps pretty much using a simple text editor like Notepad or something, but it is just more painful.
+
+The first time you run the _Chrome Dev Editor_ you must specify the 
