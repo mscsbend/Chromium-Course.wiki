@@ -49,3 +49,9 @@ By default it will be your user profile, but you can choose any location you wan
 
 Give your first project a name such as _MyFirstProject_, and choose _JavaScript web app_ as _Project type_
 ![Project name and type](install-cde-10.png)
+
+Notice how three files are created for you:  
+![MyFirstProject](install-cde-11.png)
+
+Make sure the _index.html_ file is selected, and then click the _run_ button; the triangle in the top left area. A Chrome browser tab will be created, and run your project:  
+![MyFirstProject run](install-cde-12.png)
