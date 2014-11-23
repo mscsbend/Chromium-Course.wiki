@@ -20,8 +20,11 @@ You should now see _Chrome Dev Editor_ at the top of the search results.
 Click on the _+ FREE_ button to the right.  
 ![Click the +FREE button to install](install-cde-3-a.png)
 
-You will be prompted for accepting that the app gets certain permissions. It is OK, just go ahead and accept. This application is from Google, and if you didn't trust Google, you should probably not even have Chrome installed.
+You will be prompted for accepting that the app gets certain permissions. It is OK, just go ahead and accept by clicking the _Add_ button. This application is from Google, and if you didn't trust Google, you should probably not even have Chrome installed.
 ![Accept the permissions](install-cde-3-b.png)
+
+The icon will look like this for a minute while it is being installed:  
+![Installing](install-cde-6.png)
 
 That's it! You have now installed _Chrome Dev Editor_. To start it, you can click on the _Launch App_ button from the _Chrome Web Store_.
 ![Launch From Webstore](install-cde-4.png)
@@ -31,4 +34,4 @@ You can also launch it from the _Chrome App Launcher_.
 
 Notice that the _Chrome Dev Editor_ itself is a _Chrome App_, and it is a good example of what is possible to do in a _Chrome App_. It is a bit like a chicken-and-egg problem. If the tool to create Chrome Apps _is_ a Chrome App, then what tool was used to create that? It turns out that you can create Chrome Apps pretty much using a simple text editor like Notepad or something, but it is just more painful.
 
-The first time you run the _Chrome Dev Editor_ you must specify the 
+The first time you run the _Chrome Dev Editor_ you must specify the location on your local disk where you want you _stuff_ stored.  
