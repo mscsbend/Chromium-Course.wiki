@@ -47,4 +47,5 @@ Click on the _CHOOSE FOLDER_ link.
 
 By default it will be your user profile, but you can choose any location you want, and make a new folder there if you like. I recommend my students to choose a location on a USB flash drive, because in that way they can bring their projects home and work on them there.
 
-
+Give your first project a name such as _MyFirstProject_, and choose _JavaScript web app_ as _Project type_
+![Project name and type](install-cde-10.png)
