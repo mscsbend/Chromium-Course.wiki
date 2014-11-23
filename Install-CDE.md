@@ -32,6 +32,14 @@ That's it! You have now installed _Chrome Dev Editor_. To start it, you can clic
 You can also launch it from the _Chrome App Launcher_.
 ![Launch From App Launcher](install-cde-5.png)
 
+It is a new icon that has been pinned to your task bar.
+
 Notice that the _Chrome Dev Editor_ itself is a _Chrome App_, and it is a good example of what is possible to do in a _Chrome App_. It is a bit like a chicken-and-egg problem. If the tool to create Chrome Apps _is_ a Chrome App, then what tool was used to create that? It turns out that you can create Chrome Apps pretty much using a simple text editor like Notepad or something, but it is just more painful.
 
-The first time you run the _Chrome Dev Editor_ you must specify the location on your local disk where you want you _stuff_ stored.  
+Go ahead and create your first project. Click on the red plus icon in the bottom left area:  
+![New project](install-cde-7.png)
+
+Since this is the first time you run the _Chrome Dev Editor_, you must specify the location on your local disk where you want your _stuff_ stored.  
+![Projects location](install-cde-8.png)
+
+Click on the _CHOOSE FOLDER_ link.
