@@ -51,6 +51,13 @@ Notice that there is a `div` element with the `id` attribute set to \"greeting\"
 When you run this example, you will see that the _content_ of the `div` element which was empty to begin with now contains _Hello, world!_:  
 ![Hello, world\!](dom-1.png)
 
+Right-click on the `div` element, and select _Inspect element_ from the menu:  
+![Inspect element](dom-2.png)
+
+Notice that the actual content of the `div` element is different from the content of the `index.html` file:  
+![Inspect element](dom-3.png)
+
+
 [top](#top)
 ## Where can I find more information?
 [top](#top)
