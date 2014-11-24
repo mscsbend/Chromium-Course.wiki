@@ -12,7 +12,7 @@
 * [Where can I find more information?](#where-can-i-find-more-information)
 
 ## What is it?
-> He sent dispatches to all parts of the kingdom, to each province in its own _script_ and to each people in their own language, proclaiming that every man should be ruler over his own household, using his native tongue.
+> He sent dispatches to all parts of the kingdom, to each province in its own _script_ and to each people in their own _language_, proclaiming that every man should be ruler over his own household, using his native tongue.
 > [Esther 1:22 NIV](https://www.biblegateway.com/passage/?search=Esther+1%3A22&version=NIV)
 
 _JavaScript_ is a programming language. Even though the name contains _Java_, it has little to do with this programming language.
