@@ -68,6 +68,21 @@ To find all elements that match rather than only the first one, use the `querySe
 
 [top](#top)
 ### Add elements
+To add elements, you first need to create them in the `document` with the `createElement` method. The argument to the `createElement` method is the name of the element.  
+To create text content, use the `createTextNode` method of `document`. Use the `appendChild` method of the _element_ to add something as the last _node_ in the list of _child nodes_.
+
+Here is an example that will put a `p` element in the `body` element:  
+```javascript
+(function(){
+  var p = document.createElement("p");
+  var text = document.createTextNode("Here is some text");
+  p.appendChild(text);
+  var body = document.querySelector("body");
+  body.appendChild(p);
+}());
+```
+
+![Creating a paragraph](dom-4.png)
 
 [top](#top)
 ## Where can I find more information?
