@@ -84,6 +84,17 @@ Here is an example that will put a `p` element in the `body` element:
 
 ![Creating a paragraph](dom-4.png)
 
+You could also have set the `innerText` property of the `p` element instead, like this:  
+```javascript
+(function(){
+  var p = document.createElement("p");
+  p.innerText = "Here is some text";
+  var body = document.querySelector("body");
+  body.appendChild(p);
+}());
+```
+
+
 [top](#top)
 ## Where can I find more information?
 [top](#top)
