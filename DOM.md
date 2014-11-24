@@ -4,6 +4,7 @@
 * [Details](#details)
   + [Select Elements](#select-elements)
   + [Add elements](#add-elements)
+  + [Reacting to events](#reacting-to-events)
 * [Where can I find more information?](#where-can-i-find-more-information)
 
 ## What is it?
@@ -124,6 +125,9 @@ Notice how the code first checks to see if there are any children using the `has
   }
 }());
 ```
+
+[top](#top)
+### Reacting to events
 
 [top](#top)
 ## Where can I find more information?
