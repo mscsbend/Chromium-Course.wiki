@@ -94,6 +94,36 @@ You could also have set the `innerText` property of the `p` element instead, lik
 }());
 ```
 
+Perhaps you don't want to append the new element, but rather put it as the first child. You can do that by first locating the first child using the `firstChild` property of the element, and then use the `insertBefore` method like this:  
+```javascript
+(function(){
+  var p = document.createElement("p");
+  p.innerText = "Here is some text";
+  var body = document.querySelector("body");
+  if(body.hasChildNodes()) {
+    var first = body.firstChild;
+    body.insertBefore(p, first);
+  } else {
+    body.appendChild(p);
+  }
+}());
+```
+![Creating a paragraph as the first body child](dom-5.png)
+
+Notice how the code first checks to see if there are any children using the `hasChildNodes`. We could also have written it this way:  
+```javascript
+(function(){
+  var p = document.createElement("p");
+  p.innerText = "Here is some text";
+  var body = document.querySelector("body");
+  var first = body.firstChild;
+  if(first) {
+    body.insertBefore(p, first);
+  } else {
+    body.appendChild(p);
+  }
+}());
+```
 
 [top](#top)
 ## Where can I find more information?
