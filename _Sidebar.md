@@ -1,5 +1,6 @@
 [Home](Home)
-* [Install CDE](Install CDE)
+* [Install CDE](Install CDE)  
+### The basics  
 * [HTML5](HTML5)
 * [CSS](CSS)
 * [JavaScript](JavaScript)
@@ -10,3 +11,5 @@
   + [Demo](http://mscsbend.github.io/puzzle/)
 * [Package Chrome Application](Package Chrome Application)
 * [Chrome Storage API](Chrome Storage API)
+* [Improving the puzzle]
+  + 
