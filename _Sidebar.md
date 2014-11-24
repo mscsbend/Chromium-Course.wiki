@@ -1,4 +1,4 @@
-[Introduction](Home)  
+[Introduction](Introduction)  
 [Install CDE](Install CDE)  
 ### Part 1 - The basics  
 [HTML5](HTML5)  
