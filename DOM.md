@@ -1,6 +1,8 @@
 <a name="top" />
 * [What is it?](#what-is-it)
 * [Why should I care?](#why-should-i-care)
+* [Details](#details)
+  + [Select Elements](#select-elements)
 * [Where can I find more information?](#where-can-i-find-more-information)
 
 ## What is it?
@@ -11,6 +13,44 @@
 
 [top](#top)
 ## Why should I care?
+This model of the HTML document makes it possible to react to user actions like mouse clicks, and key strokes. We can change the model based on decisions the program makes, and change element content, attribute values, and CSS styles.  
+[top](#top)
+## Details
+### Select Elements
+To find a specific element in the document, use the `querySelector` method. This method exists on the `Element` object, which means that you can call it on any _element_ in the document or on the `document` object itself.
+
+When you create a new _JavaScript wep app_ in _CDE_ there is an example of this in the `main.js` file:  
+```javascript
+var element = document.querySelector("#greeting");
+element.innerText = "Hello, world!";
+```
+
+It calls the `querySelector` method on `document` with the argument \"#greeting\". This will return the first _element_ that is a _child element_ of `document` with an `id` attribute with the value `greeting`. Next the `innerText` property of this element is set to the value \"Hello, world!\".
+
+The `index.html` file looks like this:  
+```html
+<!DOCTYPE html>
+
+<html>
+<head>
+  <title>MyFirstProject</title>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div id="greeting"></div>
+
+  <script src="main.js"></script> 
+</body>
+</html>
+```
+
+Notice that there is a `div` element with the `id` attribute set to \"greeting\".
+
+When you run this example, you will see that the _content_ of the `div` element which was empty to begin with now contains _Hello, world!_:  
+![Hello, world\!](dom-1.png)
+
 [top](#top)
 ## Where can I find more information?
 [top](#top)
