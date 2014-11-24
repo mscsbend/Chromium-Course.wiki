@@ -46,7 +46,7 @@ The `index.html` file looks like this:
 </html>
 ```
 
-Notice that there is a `div` element with the `id` attribute set to \"greeting\".
+Notice that there is a `div` element with the `id` attribute set to "greeting".
 
 When you run this example, you will see that the _content_ of the `div` element which was empty to begin with now contains _Hello, world!_:  
 ![Hello, world\!](dom-1.png)
@@ -57,6 +57,10 @@ Right-click on the `div` element, and select _Inspect element_ from the menu:
 Notice that the actual content of the `div` element is different from the content of the `index.html` file:  
 ![Inspect element](dom-3.png)
 
+The argument to the `querySelector` method is a _CSS Selector_, so anything that can be a _CSS Selector_ can be used as argument. Here are some examples:  
+> Element with `id` attribute value of "name": `"#name"`  
+> Element with `class` attribute value of "hidden": `".hidden"`  
+> An `input` element with `type` attribute value of "text": `"input[type='text']"`  
 
 [top](#top)
 ## Where can I find more information?
