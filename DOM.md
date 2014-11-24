@@ -3,6 +3,7 @@
 * [Why should I care?](#why-should-i-care)
 * [Details](#details)
   + [Select Elements](#select-elements)
+  + [Add elements](#add-elements)
 * [Where can I find more information?](#where-can-i-find-more-information)
 
 ## What is it?
@@ -60,7 +61,13 @@ Notice that the actual content of the `div` element is different from the conten
 The argument to the `querySelector` method is a _CSS Selector_, so anything that can be a _CSS Selector_ can be used as argument. Here are some examples:  
 > Element with `id` attribute value of "name": `"#name"`  
 > Element with `class` attribute value of "hidden": `".hidden"`  
-> An `input` element with `type` attribute value of "text": `"input[type='text']"`  
+> An `input` element with `type` attribute value of "text": `"input[type='text']"` 
+> An element that is a child of a `div` element: `"div *"` 
+
+To find all elements that match rather than only the first one, use the `querySelectorAll` method. It returns a collection of matching elements.
+
+[top](#top)
+### Add elements
 
 [top](#top)
 ## Where can I find more information?
