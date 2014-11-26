@@ -5,6 +5,7 @@
   + [Select Elements](#select-elements)
   + [Add elements](#add-elements)
   + [Reacting to events](#reacting-to-events)
+  + [Slow operations](#slow-operations)
 * [Where can I find more information?](#where-can-i-find-more-information)
 
 ## What is it?
@@ -128,6 +129,34 @@ Notice how the code first checks to see if there are any children using the `has
 
 [top](#top)
 ### Reacting to events
+
+[top](#top)
+### Slow operations
+Sometimes you might want to do something that takes a long time, and you want to give the user the option to regret starting the operation by clicking a _Cancel_ button.
+
+Take a look at the following HTML document:  
+```html
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <title>Progress</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="main.js"></script>
+  </head>
+
+  <body>
+    <div id="result">0</div>
+    <form>
+      <input id="calculate" type="button" value="+ 5" />
+    </form>
+  </body>
+</html>
+```
+
+It will look like this in the browser:  
+![The +5 calculation]()
+
 
 [top](#top)
 ## Where can I find more information?
