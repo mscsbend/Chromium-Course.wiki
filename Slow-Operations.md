@@ -30,7 +30,7 @@
       spec.element.parentNode.appendChild(container);
     }
 
-    spec.operation.execute.progress = function(percentage) {
+    spec.operation.argument.progress = function(percentage) {
       bar.style.width = percentage + "%";
       if(percentage >= 100) {
         cleanup();
@@ -46,8 +46,8 @@
     var report = function(executed) {
       spec.state.totalExecuted += executed;
       if(!(spec.state.totalExecuted % Math.floor(steps/1000))) {
-        if(shuffle.progress) {
-          shuffle.progress(spec.state.totalExecuted*100/steps);
+        if(spec.progress) {
+          spec.progress(spec.state.totalExecuted*100/steps);
           setTimeout(shuffle, 0, spec);
           return true;
         }
