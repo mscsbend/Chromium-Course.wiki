@@ -1,3 +1,5 @@
+> Rewrite this to use the HTML5 `progress` element and the `ProgressEvent` interface.  
+
 ```javascript
 (function(){
   var progressBar = function(spec) {
