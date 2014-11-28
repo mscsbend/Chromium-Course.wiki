@@ -129,6 +129,43 @@ Notice how the code first checks to see if there are any children using the `has
 
 [top](#top)
 ### Reacting to events
+Call the `addEventListener` method on any element object. When the event occurs, the function you specify as argument will be called, like this:  
+```javascript
+(function(){
+  window.addEventListener("load", function() {
+    var p = document.createElement("p");
+    var text = document.createTextNode("Here is some text");
+    p.appendChild(text);
+    var body = document.querySelector("body");
+    body.appendChild(p);
+  });
+}());
+```
+
+In this example, we added a function to be called when the _Window_ object is done loading the _document_. The `addEventListener` method can be called multiple times, and every function that is added will be called in turn when the event occurs, so we could have done this:  
+```javascript
+(function(){
+  var load = function() {
+    var p = document.createElement("p");
+    var text = document.createTextNode("Here is some text");
+    p.appendChild(text);
+    var body = document.querySelector("body");
+    body.appendChild(p);
+  }
+  var loadMore = function() {
+    var p = document.createElement("p");
+    var text = document.createTextNode("Here is some more text");
+    p.appendChild(text);
+    var body = document.querySelector("body");
+    body.appendChild(p);
+  }
+  window.addEventListener("load", load);
+  window.addEventListener("load", loadMore);
+}());
+```
+
+The resulting page will look like this in the browser:  
+![Multiple event listeners](dom-6.png)
 
 [top](#top)
 ### Slow operations
