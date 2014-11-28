@@ -48,9 +48,9 @@
       if(!(spec.state.totalExecuted % Math.floor(steps/1000))) {
         if(spec.progress) {
           spec.progress(spec.state.totalExecuted*100/steps);
-          setTimeout(shuffle, 0, spec);
-          return true;
         }
+        setTimeout(shuffle, 0, spec);
+        return true;
       }
       return false;
     }
