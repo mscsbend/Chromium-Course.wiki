@@ -1,7 +1,8 @@
 > Using the `ProgressEvent` interface.  
 > Change to use the HTML5 `progress` element
 
-> shuffler.js  
+> shuffler.js
+
 ```javascript
 // Namespace
 if(!NSMscsbend) {
@@ -107,7 +108,8 @@ NSMscsbend.shuffler = function(spec) {
 };
 ```
 
-> progress.js  
+> progress.js
+
 ```javascript
 // Namespace
 if(!NSMscsbend) {
@@ -164,7 +166,8 @@ NSMscsbend.progressBar = function(spec) {
 };
 ```
 
-> main.js  
+> main.js
+
 ```javascript
 (function(){
 
