@@ -1,82 +1,59 @@
-> Rewrite this to use the HTML5 `progress` element and the `ProgressEvent` interface.  
+> Using the `ProgressEvent` interface.  
+> Change to use the HTML5 `progress` element
 
+> shuffler.js  
 ```javascript
-(function(){
-  var progressBar = function(spec) {
-    var cleanup = function() {
-      container.remove();
-      spec.element.disabled = false;
+// Namespace
+if(!NSMscsbend) {
+  var NSMscsbend = {};
+}
+
+NSMscsbend.shuffler = function(spec) {
+  var that = {
+    spec: spec
+  };
+
+  var state = {
+    running: false,
+    totalExecuted: 0,
+    sequence: [],
+    sequenceIndex: 0,
+    swapIndex: 0
+  };
+
+  var steps = spec.size + spec.swaps * 10;
+
+  var pick = function() {
+    var result = Math.floor(Math.random() * that.spec.size);
+    return result;
+  };
+
+  var report = function(executed) {
+    state.totalExecuted += executed;
+    if(!(state.totalExecuted % Math.floor(steps/1000))) {
+      var event = new ProgressEvent("progress",
+      {
+        lengthComputable: true,
+        loaded: state.totalExecuted,
+        total: steps
+      });
+      that.onprogress(event);
+      return true;
     }
+    return false;
+  };
 
-    spec.element.disabled = true;
-    var container = document.createElement("div");
-    container.style.width = "100%";
-    var bar = document.createElement("div");
-    bar.style.backgroundColor = "blue";
-    bar.style.width = "0%";
-    bar.innerHTML = "&nbsp;";
-    container.appendChild(bar);
-    var button = document.createElement("input");
-    button.style.width = "8em";
-    button.setAttribute("type", "button");
-    button.setAttribute("value", "Cancel");
-    button.addEventListener("click", function(event) {
-      cleanup();
-      spec.operation.argument.cancel = true;
-    });
-    container.appendChild(button);
-    var sibling;
-    if(sibling = spec.element.nextElementSibling) {
-      document.insertBefore(container, sibling);
-    } else {
-      spec.element.parentNode.appendChild(container);
-    }
+  that.execute = function() {
+    state.running = true;
 
-    spec.operation.argument.progress = function(percentage) {
-      bar.style.width = percentage + "%";
-      if(percentage >= 100) {
-        cleanup();
-      }
-    }
-
-    spec.operation.execute(spec.operation.argument);
-  }
-
-  var shuffle = function(spec) {
-    if(spec.cancel) return;
-    var steps = spec.size + spec.swaps * 10;
-    var report = function(executed) {
-      spec.state.totalExecuted += executed;
-      if(!(spec.state.totalExecuted % Math.floor(steps/1000))) {
-        if(spec.progress) {
-          spec.progress(spec.state.totalExecuted*100/steps);
-        }
-        setTimeout(shuffle, 0, spec);
-        return true;
-      }
-      return false;
-    }
-
-    var pick = function(size) {
-      var result = Math.floor(Math.random() * size);
-      return result;
-    }
-
-    if(!spec.state) {
-      spec.state = {
-        totalExecuted: 0,
-        sequence: [],
-        sequenceIndex: 0,
-        swapIndex: 0
-      };
-    }
-    var state = spec.state;
-
-    while(state.sequenceIndex < spec.size) {
+    while(state.sequenceIndex < that.spec.size) {
       state.sequence.push(state.sequenceIndex);
       state.sequenceIndex++;
       if(!(state.sequenceIndex % 10)) {
-        if(report(10)) return;
+        if(report(10)) {
+          state.timer = window.setTimeout(that.execute, 0);
+          return;
+        }
       }
     }
 
@@ -89,10 +66,107 @@
       state.sequence[firstIndex] = second;
       state.sequence[secondIndex] = first;
       state.swapIndex++;
-      if(report(10)) return;
+      if(report(10)) {
+        state.timer = window.setTimeout(that.execute, 0);
+        return;
+      }
     }
-    spec.complete(spec);
+    that.spec.complete(state);
+  };
+
+  that.cancel = function() {
+    if(!state.running) return;
+    state.running = false;
+    if(state.timer) {
+      window.clearTimeout(state.timer);
+    }
+  };
+
+  var listeners = [];
+
+  that.addEventListener = function(type, listener) {
+    listeners.push({type: type, listener: listener});
+  };
+
+  that.removeEventListener = function(type, listener) {
+    var remaining = listeners.filter(function(element) {
+      return element.type === type && element.listener === listener;
+    });
+    return remaining;
+  };
+
+  that.onprogress = function(event) {
+    listeners.forEach(function(element, index, array) {
+      if(element.type === "progress") {
+        element.listener(event);
+      }
+    });
+  };
+
+  return that;
+};
+```
+
+> progress.js  
+```javascript
+// Namespace
+if(!NSMscsbend) {
+  var NSMscsbend = {};
+}
+
+NSMscsbend.progressBar = function(spec) {
+  var that = {};
+
+  var cleanup = function() {
+    container.remove();
+    spec.element.disabled = false;
+  };
+
+  spec.element.disabled = true;
+  var container = document.createElement("div");
+  container.style.width = "100%";
+  var bar = document.createElement("div");
+  bar.style.backgroundColor = "blue";
+  bar.style.width = "0%";
+  bar.innerHTML = "&nbsp;";
+  container.appendChild(bar);
+  var button = document.createElement("input");
+  button.style.width = "8em";
+  button.setAttribute("type", "button");
+  button.setAttribute("value", "Cancel");
+  button.addEventListener("click", function(event) {
+    cleanup();
+    oncancel();
+  });
+  container.appendChild(button);
+  var sibling;
+  if(sibling = spec.element.nextElementSibling) {
+    document.insertBefore(container, sibling);
+  } else {
+    spec.element.parentNode.appendChild(container);
   }
+
+  that.onprogress = function(event) {
+    var percentage = event.loaded * 100 / event.total;
+    bar.style.width = percentage + "%";
+    if(percentage >= 100) {
+      cleanup();
+    }
+  };
+
+  var oncancel = function() {
+    if(spec.cancel) {
+      spec.cancel();
+    }
+  };
+
+  return that;
+};
+```
+
+> main.js  
+```javascript
+(function(){
 
   window.addEventListener("load", function(event) {
     var button = document.querySelector("#calculate");
@@ -101,19 +175,20 @@
       var argument = {
         size: 10000,
         swaps: 100000,
-        complete: function(spec) {
-          resultElement.innerText = spec.state.sequence.slice(0, 10).join() + "...";
+        complete: function(state) {
+          resultElement.innerText = state.sequence.slice(0, 10).join() + "...";
         }
       };
-      var operation = {
-        execute: shuffle,
-        argument: argument
-      };
-      progressBar({
+      var shuffler = NSMscsbend.shuffler(argument);
+
+      var progressBar = NSMscsbend.progressBar({
         element: button,
-        result: resultElement,
-        operation: operation
+        cancel: shuffler.cancel
       });
+
+      shuffler.addEventListener("progress", progressBar.onprogress);
+
+      shuffler.execute();
     });
   });
 
