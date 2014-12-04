@@ -293,6 +293,13 @@ Now the `drawImage` method of the `context` object takes the image we want to dr
 The image address is specified in the `src` property of the `Image` object. The image looks like this:  
 ![The card suits](dom-8.png)
 
+The last thing we need to do in the `card` function is to set the `element` property to the `canvas` and return the `that` object:  
+```javascript
+  that.element = canvas;
+  return that;
+};
+```
+
 [top](#top)
 ### Slow operations
 Sometimes you might want to do something that takes a long time, and you want to give the user the option to regret starting the operation by clicking a _Cancel_ button.
