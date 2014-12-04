@@ -246,6 +246,16 @@ Next we will determine what color to use for drawing the card number:
 
 If the `suit` property is either _S_ for spade, or _C_ for club, we choose _black_ as the color, otherwise _red_.
 
+We draw the card number like this:  
+```javascript
+  var context = canvas.getContext("2d");
+  context.font = "50px Arial";
+  context.fillStyle = color;
+  context.fillText(spec.id, 5, 50);
+```
+
+The `getContext` method of the `Canvas` object returns a `CanvasRenderingContext2D` object when we give the value "2d" as argument. We set the font by assigning "50p Arial" to the `font` property of the `context` object. The `fillStyle` property is set to the color we chose before; _black_ or _red_, and finally we draw the card number using the `fillText` method of the `context` object. The first argument is the text to draw, then the X-offset; 5 and the Y-offset; 50, so the text will be drawn 5 pixels from the left border, and 50 pixels from the top border.
+
 
 
 [top](#top)
