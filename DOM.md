@@ -173,6 +173,64 @@ The resulting page will look like this in the browser:
 The `canvas` element can be used to draw text and images. We will use it in this example to draw a playing card. The web page will look like this:  
 ![Playing card](dom-7.png)
 
+The HTML for the page is here:  
+```html
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <title>Cards</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="main.js"></script>
+  </head>
+
+  <body>
+  </body>
+</html>
+```
+
+In the `styles.css` file, we define how we want the `canvas` elements to look:  
+```css
+canvas {
+  border-color: black;
+  border-style: solid;
+  border-width: thin;
+}
+```
+
+In the `main.js`, we first define a namespace to hold our code:  
+```javascript
+if(!NSMscsbend) {
+  var NSMscsbend = {};
+}
+```
+
+We will only be using one global variable `NSMscsbend`. The code simply says that if it is not already defined, we will create an empty object.
+
+Next we will defined an event listener for the `load` event:  
+```javascript
+(function() {
+  window.addEventListener("load", function() {
+    var card = NSMscsbend.card({id: "A", suit: "S"});
+    var body = document.querySelector("body");
+    body.appendChild(card.element);
+  });
+}());
+```
+
+We call the `card` function in `NSMscsbend` with an argument that is an object with two properties `id`, and `suit`. The `id` property will be the card number such as _A_ for an ace, 2 through 10, _J_ for a jack, _Q_ for a queen, and _K_ for a king. The `suit` property will be _S_ for spade, _H_ for heart, _D_ for diamond, and _C_ for club.
+
+The `card` function will return a `canvas` element that shows the playing card. We then find the `body` element using the `querySelector` method on the `Document` object, and finally we append the `canvas` element as the last element in the `body` element using the `appendChild` method of `Element`.
+
+In the `card` function, we first create the `canvas` element like this:  
+```javascript
+NSMscsbend.card = function(spec) {
+  var that = {};
+  var canvas = document.createElement("canvas");
+  canvas.width = "150";
+  canvas.height = "250";
+```
 
 [top](#top)
 ### Slow operations
