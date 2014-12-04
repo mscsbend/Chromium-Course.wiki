@@ -232,6 +232,22 @@ NSMscsbend.card = function(spec) {
   canvas.height = "250";
 ```
 
+The `that` object is created as an empty object first. We then use the `createElement` method to create a new `canvas` element. We set the `width`, and `height` of the `canvas` element in pixels.
+
+Next we will determine what color to use for drawing the card number:  
+```javascript
+  var color;
+  if(spec.suit === "S" || spec.suit === "C") {
+    color = "black";
+  } else {
+    color = "red";
+  }
+```
+
+If the `suit` property is either _S_ for spade, or _C_ for club, we choose _black_ as the color, otherwise _red_.
+
+
+
 [top](#top)
 ### Slow operations
 Sometimes you might want to do something that takes a long time, and you want to give the user the option to regret starting the operation by clicking a _Cancel_ button.
