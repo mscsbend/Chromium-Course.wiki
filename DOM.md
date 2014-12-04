@@ -256,7 +256,42 @@ We draw the card number like this:
 
 The `getContext` method of the `Canvas` object returns a `CanvasRenderingContext2D` object when we give the value "2d" as argument. We set the font by assigning "50p Arial" to the `font` property of the `context` object. The `fillStyle` property is set to the color we chose before; _black_ or _red_, and finally we draw the card number using the `fillText` method of the `context` object. The first argument is the text to draw, then the X-offset; 5 and the Y-offset; 50, so the text will be drawn 5 pixels from the left border, and 50 pixels from the top border.
 
+Now we want to draw the _suit_ of the card:  
+```javascript
+  var image = new Image();
+  image.onload = function() {
+    var x, y, w, h = 100;
+    if(spec.suit === "S") {
+      x = 0;
+      y = 0;
+      w = 80;
+    } else if(spec.suit === "H") {
+      x = 100;
+      y = 0;
+      w = 100;
+    } else if(spec.suit === "D") {
+      x = 0;
+      y = 100;
+      w = 80;
+    } else if(spec.suit === "C") {
+      x = 100;
+      y = 100;
+      w = 100;
+    }
+    var metrics = context.measureText(spec.id);
+    context.drawImage(image, x, y, w, h, metrics.width + 5, 5, 50, 50);
+  };
+  image.src = "http://upload.wikimedia.org/wikipedia/commons/6/63/French_suits.svg";
+```
 
+First we create an `Image` object with the `new` keyword. Once the image has been loaded, the `onload` function is called, so we define that function to draw an image onto the context with the `drawImage` method.
+
+Before we get to that, let's take a look at the `measureText` method of the `context` object. We call it with the text we drew before `spec.id`, and the `width` property of the returned value is the width of that text in pixels on the `canvas`. We do this to find out where to draw the suit symbol.
+
+Now the `drawImage` method of the `context` object takes the image we want to draw as the first argument. The next 4 arguments indicate the part of the image we want to draw as `x`, and `y` of the top left corner, and then the width `w`, and height `h`. The last 4 arguments indicate where in the `canvas` we want this part of the image to be drawn. We place it 5 pixels to the right of the card number `metrics.width + 5`, and 5 pixels from the top, 50 pixels wide, and 50 pixels high.
+
+The image address is specified in the `src` property of the `Image` object. The image looks like this:  
+![The card suits](dom-8.png)
 
 [top](#top)
 ### Slow operations
