@@ -5,6 +5,7 @@
   + [Select Elements](#select-elements)
   + [Add elements](#add-elements)
   + [Reacting to events](#reacting-to-events)
+  + [The canvas element](#the-canvas-element)
   + [Slow operations](#slow-operations)
 * [Where can I find more information?](#where-can-i-find-more-information)
 
@@ -166,6 +167,12 @@ In this example, we added a function to be called when the _Window_ object is do
 
 The resulting page will look like this in the browser:  
 ![Multiple event listeners](dom-6.png)
+
+[top](#top)
+### The canvas element
+The `canvas` element can be used to draw text and images. We will use it in this example to draw a playing card. The web page will look like this:  
+![Playing card](dom-7.png)
+
 
 [top](#top)
 ### Slow operations
