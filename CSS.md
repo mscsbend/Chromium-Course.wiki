@@ -174,6 +174,20 @@ What if we wanted to color every other row in a table differently. This is a ver
 This is what it will look like in the browser:  
 ![Different color in every other row](css-example-10.png)
 
+Here is the HTML:  
+```html
+    <table>
+      <tr>
+        <td>First row first cell</td>
+        <td>First row second cell</td>
+      </tr>
+      <tr>
+        <td>Second row first cell</td>
+        <td>Second row second cell</td>
+      </tr>
+    </table>
+```
+
 Here is the CSS:  
 ```css
 * {
@@ -196,6 +210,7 @@ tr:nth-child(2n+1) {
   color: #ffffff;
 }
 ```
+
 
 First we use the `*` selector to select every element in the web page, and set the `font-family` to `sans-serif`.  
 ```css
