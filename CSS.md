@@ -559,5 +559,8 @@ body {
 [top](#top)
 
 ## Where can I find more information?
+[CSS Tutorial (w3schools.com)](http://www.w3schools.com/css/)  
+[CSS | MDN (mozilla.org)](https://developer.mozilla.org/en-US/docs/Web/CSS)  
+[Cascading Style Sheets (w3.org)](http://www.w3.org/Style/CSS/Overview.en.html)
 
 [top](#top)
