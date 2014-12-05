@@ -169,6 +169,44 @@ div {
 
 ![Colors example](css-example-1.png)
 
+What if we wanted to color every other row in a table differently. This is a very usual effect, and of course this is possible to do with CSS.
+
+This is what it will look like in the browser:  
+![Different color in every other row](css-example-10.png)
+
+Here is the CSS:  
+```css
+* {
+  font-family: sans-serif;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+td {
+  padding: 0.5em;
+  border-width: thin;
+  border-style: solid;
+  border-color: #888888;
+}
+
+tr:nth-child(even) {
+  background-color: #888888;
+  color: #ffffff;
+}
+```
+
+First we use the `*` selector to select every element in the web page, and set the `font-family` to `sans-serif`. Next we use the `table` selector to select every `table` element, and set the `border-collapse` property to `collapse`. This just means that if two elements are next to each other, and they both have a border, only one border will be shown. If we eliminate that it will look like this:  
+![Table without border-collapse](css-example-11.png)
+
+The `td` selector is used to set `padding` and `border-*` properties for every cell. The `padding` property value has the effect of adding some space between the border and the content of the cell. The value `0.5em` means _half a character size_, so if the font size changes, so does this value. The `border-*` properties gives us a border that is a `solid` `thin` line, with a gray color.
+
+Now comes the interesting part; the `:nth-child` selector.
+
+You can read more about this selector here:  
+(https://developer.mozilla.org/en-US/docs/Web/CSS/:nth-child)
+
 [top](#top)
 
 ### Text Effects
