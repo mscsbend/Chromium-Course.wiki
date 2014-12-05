@@ -191,21 +191,86 @@ td {
   border-color: #888888;
 }
 
-tr:nth-child(even) {
+tr:nth-child(2n+1) {
   background-color: #888888;
   color: #ffffff;
 }
 ```
 
-First we use the `*` selector to select every element in the web page, and set the `font-family` to `sans-serif`. Next we use the `table` selector to select every `table` element, and set the `border-collapse` property to `collapse`. This just means that if two elements are next to each other, and they both have a border, only one border will be shown. If we eliminate that it will look like this:  
+First we use the `*` selector to select every element in the web page, and set the `font-family` to `sans-serif`.  
+```css
+* {
+  font-family: sans-serif;
+}
+```
+
+Next we use the `table` selector to select every `table` element, and set the `border-collapse` property to `collapse`. This just means that if two elements are next to each other, and they both have a border, only one border will be shown.  
+```css
+table {
+  border-collapse: collapse;
+}
+```
+
+Without it the table will look like this:  
 ![Table without border-collapse](css-example-11.png)
 
-The `td` selector is used to set `padding` and `border-*` properties for every cell. The `padding` property value has the effect of adding some space between the border and the content of the cell. The value `0.5em` means _half a character size_, so if the font size changes, so does this value. The `border-*` properties gives us a border that is a `solid` `thin` line, with a gray color.
+The `td` selector is used to set `padding` and `border-*` properties for every cell.  
+```css
+td {
+  padding: 0.5em;
+  border-width: thin;
+  border-style: solid;
+  border-color: #888888;
+}
+```
 
-Now comes the interesting part; the `:nth-child` selector.
+The `padding` property value has the effect of adding some space between the border and the content of the cell. The value `0.5em` means _half a character size_, so if the font size changes, so does this value. The `border-*` properties gives us a border that is a `solid` `thin` line, with a gray color.
+
+Now comes the interesting part; the `:nth-child` selector.  
+```css
+tr:nth-child(2n+1) {
+  background-color: #888888;
+  color: #ffffff;
+}
+```
+
+The argument in parentheses; `2n+1` indicates _index_ into the _sibling_ elements in the parent element. The first child has index `1`. So for any value of `n`; _0, 1, 2, ..._ we multiply by `2` and add `1`. The result becomes `1, 3, 5, ...`, so all the _odd_ numbers. The syntax is `an+b`. We could also have specified just `2n`, and then it would have been all the _even_ indexes. Since this is kind of complicated and hard to remember, you can also just give the argument `odd` or `even`.
+
+Suppose we want to change just one particular element? That is also possible by not including the `n` in the argument. So if we wanted all the _odd_ rows to be gray, but the very first row to be blue, we can do it like this:  
+```css
+tr:nth-child(1) {
+  background-color: blue;
+  color: #ffffff;
+}
+
+tr:nth-child(odd) {
+  background-color: #888888;
+  color: #ffffff;
+}
+``` 
+
+![Bad example](css-example-10.png)
+
+Why did that not work? Oh yeah, CSS means _Cascading_ style sheets. So if something comes later it effectively _add_ to the effects already done in a _cascading_ fashion. We first set the style for index `1`, and then for all the `odd` indexes, and since `1` _is_ an _odd_ number it removes the first effect for the first row.
+
+What we need to do is reverse the order like this:  
+```css
+tr:nth-child(odd) {
+  background-color: #888888;
+  color: #ffffff;
+}
+
+tr:nth-child(1) {
+  background-color: blue;
+  color: #ffffff;
+}
+```
+
+Now we got the desired effect:  
+![Correct order](css-example-12.png)
 
 You can read more about this selector here:  
-(https://developer.mozilla.org/en-US/docs/Web/CSS/:nth-child)
+[https://developer.mozilla.org/en-US/docs/Web/CSS/:nth-child]
 
 [top](#top)
 
