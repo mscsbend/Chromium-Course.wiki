@@ -251,7 +251,7 @@ tr:nth-child(odd) {
 
 ![Bad example](css-example-10.png)
 
-Why did that not work? Oh yeah, CSS means _Cascading_ style sheets. So if something comes later it effectively _add_ to the effects already done in a _cascading_ fashion. We first set the style for index `1`, and then for all the `odd` indexes, and since `1` _is_ an _odd_ number it removes the first effect for the first row.
+Why did that not work? Oh yeah, CSS means _Cascading_ Style Sheets. So if something comes later it effectively _adds_ to the effects already done in a _cascading_ fashion. We first set the style for index `1`, and then for all the `odd` indexes, and since `1` _is_ an odd number, it overrides the first effect for the first row.
 
 What we need to do is reverse the order like this:  
 ```css
