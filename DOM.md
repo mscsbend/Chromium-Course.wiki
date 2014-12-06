@@ -229,6 +229,49 @@ We then execute the `execute` function. If it returns `true`; the test succeeded
 
 Finally we set the `innerHTML` of the `resultElement` to the `result`. That's it!
 
+#### A practical test example
+Let's pretend that we don't know for sure how the `substr` method of a `String` object works. Well, we can test it!
+
+Replace the content of the _tinyTestCases.js_ file with the following:  
+```javascript
+(function() {
+  window.addEventListener("load", function(event) {
+    NSTinyTest.test({
+      execute: function substrTest() {
+        var text = "dog";
+        var last = text.substr(-1);
+        return last === "d";
+      },
+      message: "I thought it would have been d, but it was " + "dog".substr(-1)
+    });
+  });
+}());
+```
+
+Running the test gives this result:  
+![Failed dog test](dom-12.png)
+
+Ah! We made a mistake when we wrote the test. `substr(-1)` will give us the last character of the string, not the first.
+
+Let's correct the test:  
+```javascript
+(function() {
+  window.addEventListener("load", function(event) {
+    NSTinyTest.test({
+      execute: function substrTest() {
+        var text = "dog";
+        var last = text.substr(-1);
+        return last === "g";
+      },
+      message: "I thought it would have been g, but it was " + "dog".substr(-1)
+    });
+  });
+}());
+```
+
+Now the test succeeds is as expected:  
+![Successful test](dom-13.png)
+
 [top](#top)
 ### Reacting to events
 Call the `addEventListener` method on any element object. When the event occurs, the function you specify as argument will be called, like this:  
