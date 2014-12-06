@@ -304,7 +304,7 @@ The last thing we need to do in the `card` function is to set the `element` prop
 ### Slow operations
 Sometimes you might want to do something that takes a long time, and you want to give the user the option to regret starting the operation by clicking a _Cancel_ button.
 
-Take a look at the following HTML document:  
+Let's use the following HTML document as an example:  
 ```html
 <!DOCTYPE html>
 
@@ -312,21 +312,77 @@ Take a look at the following HTML document:
   <head>
     <title>Progress</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="deck.js"></script>
+    <script src="shuffler.js"></script>
+    <script src="progress.js"></script>
     <script src="main.js"></script>
   </head>
 
   <body>
-    <div id="result">0</div>
+    <div id="result"></div>
     <form>
-      <input id="calculate" type="button" value="+ 5" />
+      <input id="shuffle" type="button" value="Shuffle" />
     </form>
   </body>
 </html>
 ```
 
 It will look like this in the browser:  
-![The +5 calculation]()
+![The Shuffler](dom-9.png)
 
+Not very interesting yet. The idea for the example is that when the _Shuffle_ button is pressed, a deck of cards will be shuffled while a progress bar is shown with a _Cancel_ button. It will take several seconds to shuffle the deck. As you can see from the `script` elements in the HTML, we will break this up into 4 different pieces, that can be used individually; the _deck_, the _shuffler_, the _progress_, and the _main_.
+
+Here is first the _deck_:  
+```javascript
+// Namespace
+if(!NSMscsbend) {
+  var NSMscsbend = {};
+}
+
+NSMscsbend.deck = function(spec) {
+  var that = {
+    sequence: [
+      "AS", "2S", "3S", "4S", "5S", "6S", "7S", "8S", "9S", "10S", "JS", "QS", "KS",
+      "AH", "2H", "3H", "4H", "5H", "6H", "7H", "8H", "9H", "10H", "JH", "QH", "KH",
+      "AD", "2D", "3D", "4D", "5D", "6D", "7D", "8D", "9D", "10D", "JD", "QD", "KD",
+      "AC", "2C", "3C", "4C", "5C", "6C", "7C", "8C", "9C", "10C", "JC", "QC", "KC",
+    ]
+  };
+  that.parse = function(value) {
+    var result = {};
+    result.id = value.substr(0, value.length-1);
+    result.suit = value.substr(-1);
+    return result;
+  };
+  that.get = function(index) {
+    return that.parse(that.sequence[index]);
+  };
+  return that;
+};
+```
+
+We first define the _NSMscsbend_ namespace. We then define a `deck` function, that returns an object with one property; `sequence`, which is the deck of 52 cards. Each card is represented as a `String`, where the first character(s) is the id of the card as `A`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `J`, `Q`, or `K`. The last character is the _suit_ as `S` for _spade_, `H` for _heart_, `D` for _diamond_, and `C` for _club_ just like the previous example.
+
+The `parse` method of the `deck` object uses the `substr` method of the `String` object to split the card into the same object with an `id` and a `suit` property, as used in the previous example.  
+```javascript
+  that.parse = function(value) {
+    var result = {};
+    result.id = value.substr(0, value.length-1);
+    result.suit = value.substr(-1);
+    return result;
+  };
+```
+
+The method will return a part of the `String` is it called on. The first argument to `substr` is the index starting at `0` for the first character, so to get the `id`, we start with `0`. The next argument is optional, and indicates the number of characters to include, so for `id` we specify `value.length-1` because the last character is the `suit`. To get the `suit`, we use the argument `-1`. This means that we will start with the last character. We omit the second argument, so it is assumed that we meant to include all characters, but there only is one left.
+
+The `get` method will return a specific card in the `deck` as a `card` object.
+```javascript
+  that.get = function(index) {
+    return that.parse(that.sequence[index]);
+  };
+```
+
+It gets the `String` value at the indicated `index` in `sequence` and uses that as the argument to the `parse` method.
 
 [top](#top)
 ## Where can I find more information?
