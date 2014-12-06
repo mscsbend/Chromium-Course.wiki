@@ -363,7 +363,7 @@ NSMscsbend.deck = function(spec) {
 
 We first define the _NSMscsbend_ namespace. We then define a `deck` function, that returns an object with one property; `sequence`, which is the deck of 52 cards. Each card is represented as a `String`, where the first character(s) is the id of the card as `A`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `J`, `Q`, or `K`. The last character is the _suit_ as `S` for _spade_, `H` for _heart_, `D` for _diamond_, and `C` for _club_ just like the previous example.
 
-The `parse` method of the `deck` object uses the `substr` method of the `String` object to split the card into the same object with an `id` and a `suit` property, as used in the previous example.  
+The `parse` method of the `deck` object uses the `substr` method of the `String` object to split the card into an `id` and a `suit` value and return them as one _card_ object, as in the previous example.  
 ```javascript
   that.parse = function(value) {
     var result = {};
