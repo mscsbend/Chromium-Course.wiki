@@ -211,6 +211,23 @@ Let's take a closer look at what happens in the `NSTinyTest.test` function.
 
 We find the `body` element using the `querySelector` method on object `document`. We then create a new `div` element, we set the text color to `white` by setting the `color` property of the `style` property of the new `div` element. Then we add that new element to the `body` using the `appendChild` method.
 
+```javascript
+  var result = "Executed " + spec.execute.name + "<br/>";
+  if(spec.execute()) {
+    result += "Succeeded";
+    resultElement.style.backgroundColor = "green";
+  } else {
+    result += "Failed: "+spec.message;
+    resultElement.style.backgroundColor = "red";
+  }
+  resultElement.innerHTML = result;
+```
+
+Now we set the `result` variable to a text such as `Executed oopsTest <br/>`, where `oopsTest` is the name of the function we specified in the `execute` property. Since functions are really also objects, they too can have properties. Once such property is the `name`.
+
+We then execute the `execute` function. If it returns `true`; the test succeeded, we set the `backgroundColor` of the `resultElement` to `green`. If it returns `false`; the test failed, and we set the `backgroundColor` to `red`, and we also add to the result text something similar to `Failed: Oops!` depending on the `message` property.
+
+Finally we set the `innerHTML` of the `resultElement` to the `result`. That's it!
 
 [top](#top)
 ### Reacting to events
