@@ -332,7 +332,129 @@ It will look like this in the browser:
 
 Not very interesting yet. The idea for the example is that when the _Shuffle_ button is pressed, a deck of cards will be shuffled while a progress bar is shown with a _Cancel_ button. It will take several seconds to shuffle the deck. As you can see from the `script` elements in the HTML, we will break this up into 4 different pieces, that can be used individually; the _deck_, the _shuffler_, the _progress_, and the _main_.
 
-Here is first the _deck_:  
+#### The main
+This is the file that ties the other pieces together.  
+```javascript
+(function(){
+
+  window.addEventListener("load", function(event) {
+    var button = document.querySelector("#shuffle");
+    var resultElement = document.querySelector("#result");
+    var deck = NSMscsbend.deck();
+    button.addEventListener("click", function(event) {
+      var argument = {
+        sequence: deck.sequence,
+        swaps: 1000000,
+        complete: function(sequence) {
+          resultElement.innerText = sequence.join();
+        }
+      };
+      var shuffler = NSMscsbend.shuffler(argument);
+
+      var progressBar = NSMscsbend.progressBar({
+        element: button,
+        cancel: shuffler.cancel
+      });
+
+      shuffler.addEventListener("progress", progressBar.onprogress);
+
+      shuffler.execute();
+    });
+  });
+
+}());
+```
+
+Everything in this file is inside an _invocation_ statement. We mentioned that at the end of the JavaScript chapter. It is a way to isolate a function, so that no other code can call it.  
+```javascript
+(function(){
+  // The code goes here
+}());
+```
+
+We add an event handler for the `load` event on the `Window` object that gets fired when the `document` is fully loaded.  
+```javascript
+  window.addEventListener("load", function(event) {
+```
+
+In this event handler, we locate the `#shuffle` element and the `#result` element. Remember from the CSS chapter that this matches the elements that have an `id` attribute with the value `shuffle`, and `result`.  
+```javascript
+    var button = document.querySelector("#shuffle");
+    var resultElement = document.querySelector("#result");
+```
+
+We use the `querySelector` method on the `document` object to find the elements.
+
+We then create the `deck` by calling the `deck` function in the `NSMscsbend` namespace.  
+```javascript
+    var deck = NSMscsbend.deck();
+```
+
+Now we add an event handler for the `click` event of the `#shuffle` button.  
+```javascript
+    button.addEventListener("click", function(event) {
+```
+
+The event is fired when we click the button.
+
+Here is the content of that event handler:  
+```javascript
+      var argument = {
+        sequence: deck.sequence,
+        swaps: 1000000,
+        complete: function(sequence) {
+          resultElement.innerText = sequence.join();
+        }
+      };
+      var shuffler = NSMscsbend.shuffler(argument);
+
+      var progressBar = NSMscsbend.progressBar({
+        element: button,
+        cancel: shuffler.cancel
+      });
+
+      shuffler.addEventListener("progress", progressBar.onprogress);
+
+      shuffler.execute();
+```
+
+The `argument` object is the argument to the `shuffler` function. The `shuffler` will _shuffle_ the `sequence` `swaps` times and call the `complete` function when it is done. The `complete` function takes the `sequence` as argument, so we can do something with the now shuffled sequence.
+
+We just write the `sequence` into the `#result` element.  
+```javascript
+          resultElement.innerText = sequence.join();
+```
+
+You can experiment with doing something more interesting.
+
+The `progressBar` is created by calling the `progressBar` function in the `NSMscsbend` namespace. The argument is an object with an `element` and a `cancel` property.  
+```javascript
+      var progressBar = NSMscsbend.progressBar({
+        element: button,
+        cancel: shuffler.cancel
+      });
+```
+
+The `element` is the element in the HTML document that it will show up after. We set it to `button`, so it will show up right under the `#shuffle` button. It looks like this when it runs:  
+![Progress bar](dom-10.png)
+
+The `cancel` property is the function to call when the _Cancel_ button is clicked. We set that to the `cancel` method on the `shuffler` to tell it to cancel the shuffling. Otherwise it would keep going until it is finished.
+
+Now we will add an event listener to the `shuffler` object.
+```javascript
+      shuffler.addEventListener("progress", progressBar.onprogress);
+```
+
+The `progress` event is fired whenever the shuffler has made significant progress that it wants to tell us about. We set the `onprogress` method of the `progressBar` object as the handler for the event.
+
+The last step is to start shuffling.  
+```javascript
+      shuffler.execute();
+```
+
+We do that by calling the `execute` method on the `shuffler` object.
+
+#### The deck
 ```javascript
 // Namespace
 if(!NSMscsbend) {
@@ -373,7 +495,7 @@ The `parse` method of the `deck` object uses the `substr` method of the `String`
   };
 ```
 
-The method will return a part of the `String` is it called on. The first argument to `substr` is the index starting at `0` for the first character, so to get the `id`, we start with `0`. The next argument is optional, and indicates the number of characters to include, so for `id` we specify `value.length-1` because the last character is the `suit`. To get the `suit`, we use the argument `-1`. This means that we will start with the last character. We omit the second argument, so it is assumed that we meant to include all characters, but there only is one left.
+The method will return a part of the `String` is it called on. The first argument to `substr` is the index starting at `0` for the first character, so to get the `id`, we start with `0`. The next argument is optional, and indicates the number of characters to include, so for `id` we specify `value.length-1` because the last character is the `suit`. To get the `suit`, we use the argument `-1`. This means that we will start with the last character. We omit the second argument, so it is assumed that we meant to include all characters, but there in only one left.
 
 The `get` method will return a specific card in the `deck` as a `card` object.
 ```javascript
@@ -383,6 +505,8 @@ The `get` method will return a specific card in the `deck` as a `card` object.
 ```
 
 It gets the `String` value at the indicated `index` in `sequence` and uses that as the argument to the `parse` method.
+
+#### The 
 
 [top](#top)
 ## Where can I find more information?
