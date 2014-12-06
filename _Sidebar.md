@@ -5,7 +5,6 @@
 [CSS](CSS)  
 [JavaScript](JavaScript)  
 [DOM](DOM)  
-[Slow Operations](Slow Operations)  
 ### Part 2 - The project  
 [Slide 15 Puzzle](Slide 15 Puzzle)  
 [Adding Randomizer](Adding Randomizer)  
