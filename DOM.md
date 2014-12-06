@@ -4,6 +4,7 @@
 * [Details](#details)
   + [Select Elements](#select-elements)
   + [Add elements](#add-elements)
+  + [Testing](#testing)
   + [Reacting to events](#reacting-to-events)
   + [The canvas element](#the-canvas-element)
   + [Slow operations](#slow-operations)
@@ -127,6 +128,89 @@ Notice how the code first checks to see if there are any children using the `has
   }
 }());
 ```
+
+[top](#top)
+
+### Testing
+When you are writing a big application, something can go wrong. Maybe you made a mistake, and now something doesn't work right. You can now of course try to find your mistake using the Chrome Developer Tools that your start by pressing `<Ctrl+Shift+I`> in Chrome, but it is much better if we can make sure that each little piece of the application is working as we expect as we are writing it. This approach is called TDD (Test Driven Development).
+
+There are many free or commercial frameworks available that will make it easier for you to write tests, but to get you started, let's write our very own tiny test framework.
+
+Create a new _JavaScript Web App_ in _Chrome Dev Editor_, and add the following files:  
+#### tinyTest.html
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <script src="tinyTest.js"></script>
+    <script src="tinyTestCases.js"></script>
+  </head>
+  <body>
+
+  </body>
+</html>
+```
+
+#### tinyTest.js
+```javascript
+if(!NSTinyTest) {
+  var NSTinyTest = {};
+}
+
+NSTinyTest.test = function(spec) {
+  var bodyElement = document.querySelector("body");
+  var resultElement = document.createElement("div");
+  resultElement.style.color = "white";
+  bodyElement.appendChild(resultElement);
+  var result = "Executed " + spec.execute.name + "<br/>";
+  if(spec.execute()) {
+    result += "Succeeded";
+    resultElement.style.backgroundColor = "green";
+  } else {
+    result += "Failed: "+spec.message;
+    resultElement.style.backgroundColor = "red";
+  }
+  resultElement.innerHTML = result;
+};
+```
+
+#### tinyTestCases.js
+```javascript
+(function() {
+  window.addEventListener("load", function(event) {
+    NSTinyTest.test({
+      execute: function oopsTest() {
+        return false;
+      },
+      message: "Oops!"
+    });
+    NSTinyTest.test({
+      execute: function successfulTest() {
+        return true;
+      },
+      message: "Should have succeeded?"
+    });
+  });
+}());
+```
+
+#### Writing tests
+Now running the `tinyTest.html` file will result in this:  
+![Test result](dom-11.png)
+
+Now to write your own tests, you can just add them in the `tinyTestCases.js` file. Every call to `NSTinyTest.test` will execute one test. The argument is an object with two properties; `execute` and `message`. The `execute` property must be a function to execute that returns `false` if the test fails, and `true` if the test succeeds. The `message` property is a `String` to show if the test fails.
+
+#### How it works
+Let's take a closer look at what happens in the `NSTinyTest.test` function.  
+```javascript
+  var bodyElement = document.querySelector("body");
+  var resultElement = document.createElement("div");
+  resultElement.style.color = "white";
+  bodyElement.appendChild(resultElement);
+```
+
+We find the `body` element using the `querySelector` method on object `document`. We then create a new `div` element, we set the text color to `white` by setting the `color` property of the `style` property of the new `div` element. Then we add that new element to the `body` using the `appendChild` method.
+
 
 [top](#top)
 ### Reacting to events
