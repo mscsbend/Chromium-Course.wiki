@@ -265,14 +265,7 @@ Lists can also be nested like this:
 ```
 
 It shows like this in the web page:
-<ol>
-  <li>First item in the top level</li>
-  <ol>
-    <li>Second level item</li>
-    <li>Another second level item</li>
-  </ol>
-  <li>Second item in the top level</li>
-</ol>
+![Nested lists](html-example-13.png)
 
 [top](#top)
 
