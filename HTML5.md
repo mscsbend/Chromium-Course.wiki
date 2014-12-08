@@ -28,7 +28,7 @@ HTML was invented by Tim Berners-Lee ([@timbl](https://github.com/timbl)) in 198
 [top](#top)
 
 ##Why should I care?
-HTML5 is what makes up web pages, and since a Chrome application consists of web pages, we need to know how to create HTML5 content.
+HTML5 is what makes up web pages, and since a _Web Application_ consists of web pages, we need to know how to create HTML5 content.
 
 Let's look at XML syntax first.
 
@@ -165,7 +165,7 @@ The `fragment` points to an anchor inside the resource.
 ### Headings
 The elements `h1`, `h2`, `h3`, `h4`, `h5`, and `h6` are headings. The higher the number, the smaller the heading.
 
-You will use these elements to mark sections and chapters in your document. Usually you will expect to be able to link directly to one of these elements by appending some hash-tag (`#`) to the end of the web address. And yes, hash-tags were **not** invented by Twitter.
+You will use these elements to mark sections and chapters in your document. Usually you will expect to be able to link directly to one of these elements by appending some hash-tag (`#`) to the end of the web address. And yes, hash-tags were **not** invented by Twitter. In HTML lingo a _hash-tag_ is called a _pound-sign_.
 
 Actually the hash-tag does not point to an `h*` element, but rather to an `a` element, that will usually be placed right inside the `h*` element.
 
