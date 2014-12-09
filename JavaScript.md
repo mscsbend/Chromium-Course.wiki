@@ -10,6 +10,7 @@
   + [Inheritance](#inheritance)
   + [Name Collision](#name-collision)
   + [Assignments](#assignments)
+  + [Equality](#equality)
 * [Where can I find more information?](#where-can-i-find-more-information)
 
 ## What is it?
@@ -502,9 +503,9 @@ Now look at this code:
 
 Now the console output becomes `2`. Why?
 
-Well, when we assign `a` to `b`, `b` becomes another _name_ for `a`, so when we assign `2` to `b.value` it is just another way of saying that `a.value` is `2`. Both `a` and `b` are just alternative _names_ or _references_ to the object that initialized as `{value: 1}`.
+Well, when we assign `a` to `b`, `b` becomes another _name_ for `a`, so when we assign `2` to `b.value` it is just another way of saying that `a.value` is `2`. Both `a` and `b` are just alternative _names_ or _references_ to the object that was initialized as `{value: 1}`.
 
-Even experienced programmer will try to tell you that there is a difference between assigning primitive values such as `1` or object values such as `{value: 1}`, but there isn't. Assignment in JavaScript is always by _reference_.
+Even experienced programmer will try to tell you that there is a difference between assigning primitive values such as `1` and assigning object values such as `{value: 1}`, but there isn't. Assignments in JavaScript are always by _reference_.
 
 If we actually wanted `b` to be referencing another object that `a`, but with the same state and behavior, we can use the `create` method of `Object` like this:  
 ```javascript
@@ -517,6 +518,102 @@ If we actually wanted `b` to be referencing another object that `a`, but with th
 ```
 
 Now the console output becomes `1`.
+
+[top](#top)
+
+### Equality
+Sometimes you need to find out if two variables have the same value, or I should say whether they both _reference_ something that has the same value. Look at this code:  
+```javascript
+(function(){
+  var a = {value: 1};
+  var b = a;
+  b.value = 2;
+  if(a === b) {
+    console.log("a and b are equal");
+  } else {
+    console.log("a and b are different");
+  }
+}());
+```
+
+We can use `===` to find out if two variables both _reference_ something that is equal. Now we need to be careful, because there really is a difference here between _value_ types and _reference_ types.
+
+Look at this code:  
+```javascript
+(function(){
+  var a = 1;
+  var b = 1;
+  if(a === b) {
+    console.log("a and b are equal");
+  } else {
+    console.log("a and b are different");
+  }
+}());
+```
+
+The console output is `a and b are equal`. But we just learned that `a` and `b` in this case are _referencing_ two different things. They just _happen_ to have the same value.
+
+This is because numbers, strings, and booleans are considered _value_ types when they are compared for equality. They are still _assigned_ by reference. 
+
+Let's now compare two objects for equality:  
+```javascript
+(function(){
+  var a = {value: 1};
+  var b = {value: 1};
+  if(a === b) {
+    console.log("a and b are equal");
+  } else {
+    console.log("a and b are different");
+  }
+}());
+```
+
+The console output now says `a and b are different`.
+
+This is quite confusing, and it can lead to errors in your code, if you don't understand this. _Make sure you get this_. Make up your own examples, and test them out.
+
+The explanation is that `a` and `b` are _references_ to two _different_ objects that happen to have the same state and behavior. Objects _other than_ numbers, strings, and booleans are compared by _reference_, not _value_. Since `a` and `b` are _referencing_ two different objects, they are considered to be not equal.
+
+But what if you really wanted to know if the objects have the same state and behavior? Well, you would have to examine them more closely. Look at this example:  
+```javascript
+(function(){
+  var a = {value: 1};
+  var b = {value: 1};
+  for(var property in a) {
+    if(a[property] === b[property]) {
+      console.log("a." + property + " and b." + property + " are equal");
+    } else {
+      console.log("a." + property + " and b." + property + " are different");
+    }
+  }
+}());
+```
+
+The console output will now be `a.value and b.value are equal`.
+
+Now since properties of objects can be object also, this is not enough to compare any object. Look at this example:  
+```javascript
+(function(){
+  var a = {value: 1, other: {value: 1}};
+  var b = {value: 1, other: {value: 1}};
+  for(var property in a) {
+    if(a[property] === b[property]) {
+      console.log("a." + property + " and b." + property + " are equal");
+    } else {
+      console.log("a." + property + " and b." + property + " are different");
+    }
+  }
+}());
+```
+
+The variables `a` and `b` still look like they have exactly the same state, but the console output says:  
+`a.value and b.value are equal`
+`a.other and b.other are different`
+
+We can use something called _recursion_ to solve this problem. Look at this:  
+```javascript
+
+```
 
 [top](#top)
 
