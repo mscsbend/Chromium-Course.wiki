@@ -9,6 +9,7 @@
   + [Built-in Objects](#built-in-objects)
   + [Inheritance](#inheritance)
   + [Name Collision](#name-collision)
+  + [Assignments](#assignments)
 * [Where can I find more information?](#where-can-i-find-more-information)
 
 ## What is it?
@@ -455,6 +456,67 @@ You can avoid this by putting your code inside an _anonymous function declaratio
 ```
 
 Since the function doesn't have a name, there is no other code that can get to it.
+
+[top](#top)
+
+### Assignments
+Look at the following code:  
+```javascript
+(function(){
+  var a = 1;
+  var b = a;
+  b = 2;
+  console.log(a);
+}());
+```
+
+First the variable `a` is assigned the value `1`, then the variable `b` is assigned the value of `a`. We then assign the value `2` to `b`, and output `a`.
+
+The console output is `1`.
+
+Now look at this code:  
+```javascript
+(function(){
+  var a = "1";
+  var b = a;
+  b = "2";
+  console.log(a);
+}());
+```
+
+First variable `a` gets assigned the `String` of `1`, the variable `b` gets assigned the value of `a`. We then assign the value `2` to `b`, and output `a`.
+
+The console output is still `1`.
+
+When you assign a value to a variable, you are really just giving the value a name, or a _reference_. When we assign the value of `a` to `b`, we are really just saying that `b` is another _name_ for `a`. When we then assign the value `2` to variable `b`, we are just saying that now `b` is the _name_ for `2`.
+
+Now look at this code:  
+```javascript
+(function(){
+  var a = {value: 1};
+  var b = a;
+  b.value = 2;
+  console.log(a.value);
+}());
+```
+
+Now the console output becomes `2`. Why?
+
+Well, when we assign `a` to `b`, `b` becomes another _name_ for `a`, so when we assign `2` to `b.value` it is just another way of saying that `a.value` is `2`. Both `a` and `b` are just alternative _names_ or _references_ to the object that initialized as `{value: 1}`.
+
+Even experienced programmer will try to tell you that there is a difference between assigning primitive values such as `1` or object values such as `{value: 1}`, but there isn't. Assignment in JavaScript is always by _reference_.
+
+If we actually wanted `b` to be referencing another object that `a`, but with the same state and behavior, we can use the `create` method of `Object` like this:  
+```javascript
+(function(){
+  var a = {value: 1};
+  var b = Object.create(a);
+  b.value = 2;
+  console.log(a.value);
+}());
+```
+
+Now the console output becomes `1`.
 
 [top](#top)
 
