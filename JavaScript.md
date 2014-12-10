@@ -607,13 +607,67 @@ Now since properties of objects can be object also, this is not enough to compar
 ```
 
 The variables `a` and `b` still look like they have exactly the same state, but the console output says:  
-`a.value and b.value are equal`
+`a.value and b.value are equal`  
 `a.other and b.other are different`
 
-We can use something called _recursion_ to solve this problem. Look at this:  
+We can use something called _recursion_ to solve this problem. Look at this example:  
 ```javascript
+if(!NSMscsbend) {
+  var NSMscsbend = {};
+}
 
+NSMscsbend.equals = function(one, other) {
+  var equals = function(one, other) {
+    console.log("Comparing types");
+    if(typeof(one) !== typeof(other)) {
+      return false;
+    }
+    console.log("Comparing properties");
+    var property;
+    for(property in one) {
+      console.log("Comparing " + property + " " + one[property] + 
+        " with " + other[property]);
+      if(other[property] === undefined) {
+        console.log("Missing " + property);
+        return false;
+      }
+      if(typeof(one[property]) !== typeof(other[property])) {
+        return false;
+      }
+      if(typeof(one[property]) === "function") {
+        console.log("We are only comparing state, not behavior");
+        continue;
+      }
+      if(typeof(one[property]) === "object") {
+        if(!equals(one[property], other[property]) || 
+          !equals(other[property], one[property])) {
+            return false;
+        }
+        continue;
+      }
+      if(one[property] !== other[property]) {
+        return false;
+      }
+    }
+    return true;
+  }
+  return equals(one, other) && equals(other, one);
+};
+
+(function(){
+  var a = {value: 1, other: {value: 2}, something: function(){}};
+  var b = {value: 1, other: {value: 2}, something: function(){}};
+  if(NSMscsbend.equals(a, b)) {
+    console.log("a and b are equal");
+  } else {
+    console.log("a and b are different");
+  }
+}());
 ```
+
+Notice how there is an `equals` function inside the `NSMscsbend.equals` function. When we come across a property that is an object, we have to compare those two objects considering all their properties, so we call back into the same function.
+
+When you come across a need to compare two objects for equality, please consider if that is really what you need, or if your code can be written in a simpler way, it usually can. When testing your code it can be useful to know if two objects have the same state. We will look more at testing in the next chapter. 
 
 [top](#top)
 
