@@ -667,7 +667,7 @@ NSMscsbend.equals = function(one, other) {
 
 Notice how there is an `equals` function inside the `NSMscsbend.equals` function. When we come across a property that is an object, we have to compare those two objects considering all their properties, so we call back into the same function.
 
-When you come across a need to compare two objects for equality, please consider if that is really what you need, or if your code can be written in a simpler way, it usually can. When testing your code it can be useful to know if two objects have the same state. We will look more at testing in the next chapter. 
+If you need to compare two objects for equality, please consider if that is really what you need, or if your code can be written in a simpler way, it usually can. When testing your code it can be useful to know if two objects have the same state. We will look more at testing in the next chapter. 
 
 [top](#top)
 
