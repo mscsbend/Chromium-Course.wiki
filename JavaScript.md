@@ -4,6 +4,7 @@
 * [Details](#details)
   + [Loading from an HTML5 Page](#loading-from-an-html5-page)
   + [Statements](#statements)
+  + [Operators](#operators)
   + [Functions](#functions)
   + [Objects](#objects)
   + [Built-in Objects](#built-in-objects)
@@ -142,6 +143,41 @@ Outputs:
 The `console` is a global object that can output information to the browser's log.
 
 To see the log, use the JavaScript Console in Chrome browser developer tools. You open the console by pressing \<Ctrl+Shift+J\>.
+
+### Operators
+The **assignment operator** `=` is used to give a name to something. The name will be on the left side, and the thing to name will be on the right side. We have already seen the assignment operator used in the _variable statement_.
+
+You can prefix the assignment operator with either another operator such as `+` as a shorthand:  
+```javascript
+var a = 1;
+a += 5;
+console.log(a);
+```
+
+The console output will be 6. `a += 5` is short for `a = a + 5`.
+
+Arithmetic operators are plus (`+`), minus (`-`), multiply (`*`), divide (`/`), and remainder (`%`). You should be familiar with the first 4, but maybe not with remainder, so we will give that one a little more attention.
+
+The remainder operator is used to find what is left after division. If you divide `9` by `2`, the result is `4` with a remainder of `1`. That is why we say the result is `4` and `1/2`. The remainder becomes the _numerator_ and the number we originally divided with; `2` becomes the _denominator_ of the remaining fraction.
+
+Example:  
+```javascript
+var a = 9;
+var remainder = 9 % 2;
+console.log(remainder);
+```
+
+The console output becomes `1`.
+
+This is very convenient to find out if a number is an _even_ or an _odd_ number for instance. Example:  
+```javascript
+var a = 9;
+if(a % 2) {
+  console.log(a + " is an odd number");
+} else {
+  console.log(a + " is an even number");
+}
+```
 
 ### Functions
 Functions is a way of grouping statements together and giving the group a name. This is convenient if you want to execute the same statements from different areas of your application.
