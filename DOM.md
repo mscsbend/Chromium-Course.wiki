@@ -8,6 +8,8 @@
   + [Reacting to events](#reacting-to-events)
   + [The canvas element](#the-canvas-element)
   + [Slow operations](#slow-operations)
+  + [Audio](#audio)
+  + [Animation](#animation)
 * [Where can I find more information?](#where-can-i-find-more-information)
 
 ## What is it?
@@ -812,6 +814,68 @@ NSMscsbend.progressBar = function(spec) {
   return that;
 };
 ```  
+
+[top](#top)
+
+### Audio
+
+[top](#top)
+### Animation
+Example:  
+```html
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <title>Ringing Bell</title>
+    <script src="main.js"></script>
+  </head>
+
+  <body>
+    <canvas id="bell" height="500" width="500" />
+  </body>
+</html>
+```
+
+```javascript
+(function(){
+  window.addEventListener("load", function() {
+    var bell = document.querySelector("#bell");
+    var context = bell.getContext("2d");
+    var image = new Image();
+    image.addEventListener("load", function() {
+      context.drawImage(image, 0, 0);
+    });
+    image.src = "https://cdn0.iconfinder.com/data/icons/IS_Christmas/512/bells.png";
+    var sound = new Audio("http://www.freesound.org/data/previews/30/30157_129090-lq.mp3");
+    bell.addEventListener("click", function() {
+      var start = new Date().getTime();
+      sound.play();
+      window.requestAnimationFrame(function() {
+        var renderFrame = function() {
+          var now = new Date().getTime();
+          context.clearRect(0, 0, context.canvas.width, context.canvas.height);
+          context.save();
+          var rotation = Math.sin((now - start) / 100) * (Math.PI/4);
+          context.translate(context.canvas.width/2, context.canvas.height/2);
+          context.rotate(rotation);
+          context.translate(-context.canvas.width/2, -context.canvas.height/2);
+          context.drawImage(image, 0, 0);
+          context.restore();
+          var now = new Date().getTime();
+          if(now - start < 4000) {
+            window.requestAnimationFrame(renderFrame);
+          } else {
+            context.clearRect(0, 0, context.canvas.width, context.canvas.height);
+            context.drawImage(image, 0, 0);
+          }
+        };
+        renderFrame();
+      });
+    });
+  });
+}());
+```
 
 [top](#top)
 ## Where can I find more information?
