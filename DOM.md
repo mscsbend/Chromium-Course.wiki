@@ -872,11 +872,8 @@ Example:
           context.drawImage(image, 0, 0);
           context.restore();
           var now = new Date().getTime();
-          if(now - start < 4000) {
+          if(now - start < sound.duration * 1000) {
             window.requestAnimationFrame(renderFrame);
-          } else {
-            context.clearRect(0, 0, context.canvas.width, context.canvas.height);
-            context.drawImage(image, 0, 0);
           }
         };
         renderFrame();
