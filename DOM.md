@@ -822,19 +822,28 @@ NSMscsbend.progressBar = function(spec) {
 [top](#top)
 ### Animation
 Example:  
+![Ringing Bell](dom-14.png)
+
 ```html
 <!DOCTYPE html>
 
 <html>
   <head>
     <title>Ringing Bell</title>
+    <link rel="stylesheet" href="styles.css">
     <script src="main.js"></script>
   </head>
 
   <body>
-    <canvas id="bell" height="500" width="500" />
+    <canvas id="bell" height="512" width="512" />
   </body>
 </html>
+```
+
+```css
+#bell {
+  cursor: pointer;
+}
 ```
 
 ```javascript
