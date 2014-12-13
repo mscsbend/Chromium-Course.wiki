@@ -6,7 +6,7 @@
 [JavaScript](JavaScript)  
 [DOM](DOM)  
 ### Part 2 - Projects  
-[A Ringing Bell](A Ringing Bell)
+[A Ringing Bell](A Ringing Bell)  
 [Slide 15 Puzzle](Slide 15 Puzzle)  
 ### Part 3 - Getting it out there
 [Package Chrome Application](Package Chrome Application)  
