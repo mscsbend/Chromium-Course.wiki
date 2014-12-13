@@ -5,14 +5,9 @@
 [CSS](CSS)  
 [JavaScript](JavaScript)  
 [DOM](DOM)  
-### Part 2 - The project  
+### Part 2 - Projects  
+[A Ringing Bell](A Ringing Bell)
 [Slide 15 Puzzle](Slide 15 Puzzle)  
-[Adding Randomizer](Adding Randomizer)  
-[Adding Splash Screens](Adding Splash Screens)  
-[Adding Status Bar](Adding Status Bar)  
-[Adding Animations](Adding Animations)  
-[Adding Sound](Adding Sound)  
-[Chrome Storage API](Chrome Storage API)  
 ### Part 3 - Getting it out there
 [Package Chrome Application](Package Chrome Application)  
 [Uploading Your Application](Uploading Your Application)  
