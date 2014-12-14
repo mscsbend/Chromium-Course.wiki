@@ -4,7 +4,7 @@
 * [Details](#details)
   + [Select Elements](#select-elements)
   + [Add elements](#add-elements)
-  + [Changing Style](#changing style)
+  + [Changing Style](#changing-style)
   + [Testing](#testing)
   + [Reacting to events](#reacting-to-events)
   + [The canvas element](#the-canvas-element)
