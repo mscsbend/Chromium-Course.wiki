@@ -4,6 +4,7 @@
 * [Details](#details)
   + [Select Elements](#select-elements)
   + [Add elements](#add-elements)
+  + [Changing Style](#changing style)
   + [Testing](#testing)
   + [Reacting to events](#reacting-to-events)
   + [The canvas element](#the-canvas-element)
@@ -131,6 +132,9 @@ Notice how the code first checks to see if there are any children using the `has
 
 [top](#top)
 
+###Changing Style
+
+[top](#top)
 ### Testing
 When you are writing a big application, something can go wrong. Maybe you made a mistake, and now something doesn't work right. You can now of course try to find your mistake using the Chrome Developer Tools that your start by pressing `<Ctrl+Shift+I`> in Chrome, but it is much better if we can make sure that each little piece of the application is working as we expect as we are writing it. This approach is called TDD (Test Driven Development).
 
