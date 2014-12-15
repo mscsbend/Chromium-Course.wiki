@@ -139,6 +139,8 @@ Since it is not convenient to have a dash (`-`) in a property name in JavaScript
 
 The format _camelCase_ means that each word starts with an upper-case character except for the first one.
 
+The CSS property `background-color` becomes the style property `backgroundColor`, and `border-left-width` becomes `borderLeftWidth` and so on.
+
 If I wanted to change the `background-color` of an element, I would do this:  
 ```javascript
 var element = document.querySelector("#some-element");
