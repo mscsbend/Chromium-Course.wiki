@@ -6,9 +6,9 @@
   + [Add elements](#add-elements)
   + [Changing Style](#changing-style)
   + [Reacting to events](#reacting-to-events) _Add click example here_
+  + [The canvas element](#the-canvas-element)
   + [Custom Tags](#custom-tags)
   + [Testing](#testing)
-  + [The canvas element](#the-canvas-element)
   + [Slow operations](#slow-operations)
 * [Where can I find more information?](#where-can-i-find-more-information)
 
@@ -189,6 +189,138 @@ In this example, we added a function to be called when the _Window_ object is do
 
 The resulting page will look like this in the browser:  
 ![Multiple event listeners](dom-6.png)
+
+[top](#top)
+### The canvas element
+The `canvas` element can be used to draw text and images. We will use it in this example to draw a playing card. The web page will look like this:  
+![Playing card](dom-7.png)
+
+The HTML for the page is here:  
+```html
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <title>Cards</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="main.js"></script>
+  </head>
+
+  <body>
+  </body>
+</html>
+```
+
+In the `styles.css` file, we define how we want the `canvas` elements to look:  
+```css
+canvas {
+  border-color: black;
+  border-style: solid;
+  border-width: thin;
+}
+```
+
+In the `main.js`, we first define a namespace to hold our code:  
+```javascript
+if(!NSMscsbend) {
+  var NSMscsbend = {};
+}
+```
+
+We will only be using one global variable `NSMscsbend`. The code simply says that if it is not already defined, we will create an empty object.
+
+Next we will defined an event listener for the `load` event:  
+```javascript
+(function() {
+  window.addEventListener("load", function() {
+    var card = NSMscsbend.card({id: "A", suit: "S"});
+    var body = document.querySelector("body");
+    body.appendChild(card.element);
+  });
+}());
+```
+
+We call the `card` function in `NSMscsbend` with an argument that is an object with two properties `id`, and `suit`. The `id` property will be the card number such as _A_ for an ace, 2 through 10, _J_ for a jack, _Q_ for a queen, and _K_ for a king. The `suit` property will be _S_ for spade, _H_ for heart, _D_ for diamond, and _C_ for club.
+
+The `card` function will return a `canvas` element that shows the playing card. We then find the `body` element using the `querySelector` method on the `Document` object, and finally we append the `canvas` element as the last element in the `body` element using the `appendChild` method of `Element`.
+
+In the `card` function, we first create the `canvas` element like this:  
+```javascript
+NSMscsbend.card = function(spec) {
+  var that = {};
+  var canvas = document.createElement("canvas");
+  canvas.width = "150";
+  canvas.height = "250";
+```
+
+The `that` object is created as an empty object first. We then use the `createElement` method to create a new `canvas` element. We set the `width`, and `height` of the `canvas` element in pixels.
+
+Next we will determine what color to use for drawing the card number:  
+```javascript
+  var color;
+  if(spec.suit === "S" || spec.suit === "C") {
+    color = "black";
+  } else {
+    color = "red";
+  }
+```
+
+If the `suit` property is either _S_ for spade, or _C_ for club, we choose _black_ as the color, otherwise _red_.
+
+We draw the card number like this:  
+```javascript
+  var context = canvas.getContext("2d");
+  context.font = "50px Arial";
+  context.fillStyle = color;
+  context.fillText(spec.id, 5, 50);
+```
+
+The `getContext` method of the `Canvas` object returns a `CanvasRenderingContext2D` object when we give the value "2d" as argument. We set the font by assigning "50p Arial" to the `font` property of the `context` object. The `fillStyle` property is set to the color we chose before; _black_ or _red_, and finally we draw the card number using the `fillText` method of the `context` object. The first argument is the text to draw, then the X-offset; 5 and the Y-offset; 50, so the text will be drawn 5 pixels from the left border, and 50 pixels from the top border.
+
+Now we want to draw the _suit_ of the card:  
+```javascript
+  var image = new Image();
+  image.onload = function() {
+    var x, y, w, h = 100;
+    if(spec.suit === "S") {
+      x = 0;
+      y = 0;
+      w = 80;
+    } else if(spec.suit === "H") {
+      x = 100;
+      y = 0;
+      w = 100;
+    } else if(spec.suit === "D") {
+      x = 0;
+      y = 100;
+      w = 80;
+    } else if(spec.suit === "C") {
+      x = 100;
+      y = 100;
+      w = 100;
+    }
+    var metrics = context.measureText(spec.id);
+    context.drawImage(image, x, y, w, h, metrics.width + 5, 5, 50, 50);
+  };
+  image.src = "http://upload.wikimedia.org/wikipedia/commons/6/63/French_suits.svg";
+```
+
+First we create an `Image` object with the `new` keyword. Once the image has been loaded, the `onload` function is called, so we define that function to draw an image onto the context with the `drawImage` method.
+
+Before we get to that, let's take a look at the `measureText` method of the `context` object. We call it with the text we drew before `spec.id`, and the `width` property of the returned value is the width of that text in pixels on the `canvas`. We do this to find out where to draw the suit symbol.
+
+Now the `drawImage` method of the `context` object takes the image we want to draw as the first argument. The next 4 arguments indicate the part of the image we want to draw as `x`, and `y` of the top left corner, and then the width `w`, and height `h`. The last 4 arguments indicate where in the `canvas` we want this part of the image to be drawn. We place it 5 pixels to the right of the card number `metrics.width + 5`, and 5 pixels from the top, 50 pixels wide, and 50 pixels high.
+
+The image address is specified in the `src` property of the `Image` object. The image looks like this:  
+![The card suits](dom-8.png)
+
+The last thing we need to do in the `card` function is to set the `element` property to the `canvas` and return the `that` object:  
+```javascript
+  that.element = canvas;
+  return that;
+};
+```
 
 [top](#top)
 ### Custom Tags
@@ -408,138 +540,6 @@ Now the test succeeds is as expected:
 
 [top](#top)
 
-### The canvas element
-The `canvas` element can be used to draw text and images. We will use it in this example to draw a playing card. The web page will look like this:  
-![Playing card](dom-7.png)
-
-The HTML for the page is here:  
-```html
-<!DOCTYPE html>
-
-<html>
-  <head>
-    <title>Cards</title>
-
-    <link rel="stylesheet" href="styles.css">
-    <script src="main.js"></script>
-  </head>
-
-  <body>
-  </body>
-</html>
-```
-
-In the `styles.css` file, we define how we want the `canvas` elements to look:  
-```css
-canvas {
-  border-color: black;
-  border-style: solid;
-  border-width: thin;
-}
-```
-
-In the `main.js`, we first define a namespace to hold our code:  
-```javascript
-if(!NSMscsbend) {
-  var NSMscsbend = {};
-}
-```
-
-We will only be using one global variable `NSMscsbend`. The code simply says that if it is not already defined, we will create an empty object.
-
-Next we will defined an event listener for the `load` event:  
-```javascript
-(function() {
-  window.addEventListener("load", function() {
-    var card = NSMscsbend.card({id: "A", suit: "S"});
-    var body = document.querySelector("body");
-    body.appendChild(card.element);
-  });
-}());
-```
-
-We call the `card` function in `NSMscsbend` with an argument that is an object with two properties `id`, and `suit`. The `id` property will be the card number such as _A_ for an ace, 2 through 10, _J_ for a jack, _Q_ for a queen, and _K_ for a king. The `suit` property will be _S_ for spade, _H_ for heart, _D_ for diamond, and _C_ for club.
-
-The `card` function will return a `canvas` element that shows the playing card. We then find the `body` element using the `querySelector` method on the `Document` object, and finally we append the `canvas` element as the last element in the `body` element using the `appendChild` method of `Element`.
-
-In the `card` function, we first create the `canvas` element like this:  
-```javascript
-NSMscsbend.card = function(spec) {
-  var that = {};
-  var canvas = document.createElement("canvas");
-  canvas.width = "150";
-  canvas.height = "250";
-```
-
-The `that` object is created as an empty object first. We then use the `createElement` method to create a new `canvas` element. We set the `width`, and `height` of the `canvas` element in pixels.
-
-Next we will determine what color to use for drawing the card number:  
-```javascript
-  var color;
-  if(spec.suit === "S" || spec.suit === "C") {
-    color = "black";
-  } else {
-    color = "red";
-  }
-```
-
-If the `suit` property is either _S_ for spade, or _C_ for club, we choose _black_ as the color, otherwise _red_.
-
-We draw the card number like this:  
-```javascript
-  var context = canvas.getContext("2d");
-  context.font = "50px Arial";
-  context.fillStyle = color;
-  context.fillText(spec.id, 5, 50);
-```
-
-The `getContext` method of the `Canvas` object returns a `CanvasRenderingContext2D` object when we give the value "2d" as argument. We set the font by assigning "50p Arial" to the `font` property of the `context` object. The `fillStyle` property is set to the color we chose before; _black_ or _red_, and finally we draw the card number using the `fillText` method of the `context` object. The first argument is the text to draw, then the X-offset; 5 and the Y-offset; 50, so the text will be drawn 5 pixels from the left border, and 50 pixels from the top border.
-
-Now we want to draw the _suit_ of the card:  
-```javascript
-  var image = new Image();
-  image.onload = function() {
-    var x, y, w, h = 100;
-    if(spec.suit === "S") {
-      x = 0;
-      y = 0;
-      w = 80;
-    } else if(spec.suit === "H") {
-      x = 100;
-      y = 0;
-      w = 100;
-    } else if(spec.suit === "D") {
-      x = 0;
-      y = 100;
-      w = 80;
-    } else if(spec.suit === "C") {
-      x = 100;
-      y = 100;
-      w = 100;
-    }
-    var metrics = context.measureText(spec.id);
-    context.drawImage(image, x, y, w, h, metrics.width + 5, 5, 50, 50);
-  };
-  image.src = "http://upload.wikimedia.org/wikipedia/commons/6/63/French_suits.svg";
-```
-
-First we create an `Image` object with the `new` keyword. Once the image has been loaded, the `onload` function is called, so we define that function to draw an image onto the context with the `drawImage` method.
-
-Before we get to that, let's take a look at the `measureText` method of the `context` object. We call it with the text we drew before `spec.id`, and the `width` property of the returned value is the width of that text in pixels on the `canvas`. We do this to find out where to draw the suit symbol.
-
-Now the `drawImage` method of the `context` object takes the image we want to draw as the first argument. The next 4 arguments indicate the part of the image we want to draw as `x`, and `y` of the top left corner, and then the width `w`, and height `h`. The last 4 arguments indicate where in the `canvas` we want this part of the image to be drawn. We place it 5 pixels to the right of the card number `metrics.width + 5`, and 5 pixels from the top, 50 pixels wide, and 50 pixels high.
-
-The image address is specified in the `src` property of the `Image` object. The image looks like this:  
-![The card suits](dom-8.png)
-
-The last thing we need to do in the `card` function is to set the `element` property to the `canvas` and return the `that` object:  
-```javascript
-  that.element = canvas;
-  return that;
-};
-```
-
-[top](#top)
 ### Slow operations
 Sometimes you might want to do something that takes a long time, and you want to give the user the option to regret starting the operation by clicking a _Cancel_ button.
 
