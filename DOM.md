@@ -184,7 +184,7 @@ element.outerHTML = "<div>Hello, my name is "+name+"</div>";
 Now it will look like this in the browser:  
 ![Custom tag modified](dom-16.png)
 
-
+We can still use the `querySelector` method of the `document` object to get to elements even though the browser doesn't know how to render them. We then get the `name` attribute using the `getAttribute` method of the `element`. Now we replace the `element` and all children in the document completely by setting the `outerHTML` property.
 
 [top](#top)
 ### Testing
