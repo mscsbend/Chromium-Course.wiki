@@ -5,7 +5,7 @@
   + [Select Elements](#select-elements)
   + [Add elements](#add-elements)
   + [Changing Style](#changing-style)
-  + [Reacting to events](#reacting-to-events)
+  + [Reacting to events](#reacting-to-events) _Add click example here_
   + [Custom Tags](#custom-tags)
   + [Testing](#testing)
   + [The canvas element](#the-canvas-element)
