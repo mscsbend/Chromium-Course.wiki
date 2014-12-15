@@ -186,6 +186,40 @@ Now it will look like this in the browser:
 
 We can still use the `querySelector` method of the `document` object to get to elements even though the browser doesn't know how to render them. We then get the `name` attribute using the `getAttribute` method of the `element`. Now we replace the `element` and all children in the document completely by setting the `outerHTML` property.
 
+We can use this technique to _template_ our content. Look at this example:  
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>CustomTags</title>
+  </head>
+  <body>
+    <color>red</color>
+    <color>green</color>
+    <color>blue</color>
+    <script src="main.js"></script>  
+  </body>
+</html>
+```
+
+`main.js`:  
+```javascript
+var elements = document.querySelectorAll("color");
+for(var i=0; i<elements.length; i++) {
+  var element = elements[i];
+  var color = element.innerText;
+  element.innerHTML = "<div>"+color+"</div>";
+  var div = element.firstChild;
+  div.style.backgroundColor = color;
+  div.style.color = "white";
+}
+```
+
+Using the `querySelectorAll` method of the `document` object, we first find all the `color` elements. We iterate over them and replace the content using the `innerHTML` method. We set the `background-color` and the `color` on the first child of the element, remember that we just added a child by setting the `innerHTML` property.
+
+It now looks like this in the browser:  
+![Custom tags colors](dom-17.png) 
+
 [top](#top)
 ### Testing
 When you are writing a big application, something can go wrong. Maybe you made a mistake, and now something doesn't work right. You can now of course try to find your mistake using the Chrome Developer Tools that your start by pressing `<Ctrl+Shift+I`> in Chrome, but it is much better if we can make sure that each little piece of the application is working as we expect as we are writing it. This approach is called TDD (Test Driven Development).
