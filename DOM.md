@@ -5,6 +5,7 @@
   + [Select Elements](#select-elements)
   + [Add elements](#add-elements)
   + [Changing Style](#changing-style)
+  + [Custom Tags](#custom-tags)
   + [Testing](#testing)
   + [Reacting to events](#reacting-to-events)
   + [The canvas element](#the-canvas-element)
@@ -148,6 +149,40 @@ element.style.backgroundColor = "red";
 ```
 
 Setting the `style` property is the same as setting the `style` attribute of the element, and that is evaluated last, so whatever you set in JavaScript will be in effect regardless of what was set in the CSS files. If you didn't set a particular property in JavaScript, it will be the value from the CSS files that take effect.
+
+[top](#top)
+### Custom Tags
+When the browser comes across a tag that it doesn't recognize, it just renders the text of the content as if it was HTML and moves on.
+
+Example:  
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>CustomTags</title>
+  </head>
+  <body>
+    <greeting name="Palle"><b>JavaScript is not enabled</b></greeting>
+  </body>
+</html>
+```
+It will look like this in the browser:  
+![Custom tag rendered](dom-15.png)
+
+Now let's add some JavaScript. First add this line as the last in the `body` element:  
+```html
+    <script src="main.js"></script>  
+```
+
+Then create the `main.js` file with the following content:  
+```javascript
+var element = document.querySelector("greeting");
+var name = element.getAttribute("name");
+element.outerHTML = "<div>Hello, my name is "+name+"</div>";
+```
+
+Now it will look like this in the browser:  
+![Custom tag modified](dom-16.png)
 
 
 
