@@ -220,6 +220,10 @@ Using the `querySelectorAll` method of the `document` object, we first find all 
 It now looks like this in the browser:  
 ![Custom tags colors](dom-17.png) 
 
+Do you see the idea? We can basically create our own HTML elements. It is very easy for a web designer to use our new elements. These custom tags are sometimes called _JavaScript Widgets_.
+
+Using this same technique, it is possible to create much more complicated widgets such as date pickers, login forms, menus, or anything else you can imagine.
+
 [top](#top)
 ### Testing
 When you are writing a big application, something can go wrong. Maybe you made a mistake, and now something doesn't work right. You can now of course try to find your mistake using the Chrome Developer Tools that your start by pressing `<Ctrl+Shift+I`> in Chrome, but it is much better if we can make sure that each little piece of the application is working as we expect as we are writing it. This approach is called TDD (Test Driven Development).
