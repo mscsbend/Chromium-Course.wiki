@@ -133,6 +133,21 @@ Notice how the code first checks to see if there are any children using the `has
 [top](#top)
 
 ###Changing Style
+It is possible to change the style of any element using the `style` property. The `style` property is an object that has a property for each possible CSS style that you can set on an HTML element in the web page.
+
+Since it is not convenient to have a dash (`-`) in a property name in JavaScript, each CSS property is changed from it's _dash-separated_ format into _camelCase_.
+
+The format _camelCase_ means that each word starts with an upper-case character except for the first one.
+
+If I wanted to change the `background-color` of an element, I would do this:  
+```javascript
+var element = document.querySelector("#some-element");
+element.style.backgroundColor = "red";
+```
+
+Setting the `style` property is the same as setting the `style` attribute of the element, and that is evaluated last, so whatever you set in JavaScript will be in effect regardless of what was set in the CSS files. If you didn't set a particular property in JavaScript, it will be the value from the CSS files that take effect.
+
+
 
 [top](#top)
 ### Testing
