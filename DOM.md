@@ -5,9 +5,9 @@
   + [Select Elements](#select-elements)
   + [Add elements](#add-elements)
   + [Changing Style](#changing-style)
+  + [Reacting to events](#reacting-to-events)
   + [Custom Tags](#custom-tags)
   + [Testing](#testing)
-  + [Reacting to events](#reacting-to-events)
   + [The canvas element](#the-canvas-element)
   + [Slow operations](#slow-operations)
 * [Where can I find more information?](#where-can-i-find-more-information)
@@ -149,6 +149,46 @@ element.style.backgroundColor = "red";
 ```
 
 Setting the `style` property is the same as setting the `style` attribute of the element, and that is evaluated last, so whatever you set in JavaScript will be in effect regardless of what was set in the CSS files. If you didn't set a particular property in JavaScript, it will be the value from the CSS files that take effect.
+
+[top](#top)
+### Reacting to events
+Call the `addEventListener` method on any element object. When the event occurs, the function you specify as argument will be called, like this:  
+```javascript
+(function(){
+  window.addEventListener("load", function() {
+    var p = document.createElement("p");
+    var text = document.createTextNode("Here is some text");
+    p.appendChild(text);
+    var body = document.querySelector("body");
+    body.appendChild(p);
+  });
+}());
+```
+
+In this example, we added a function to be called when the _Window_ object is done loading the _document_. The `addEventListener` method can be called multiple times, and every function that is added will be called in turn when the event occurs, so we could have done this:  
+```javascript
+(function(){
+  var load = function() {
+    var p = document.createElement("p");
+    var text = document.createTextNode("Here is some text");
+    p.appendChild(text);
+    var body = document.querySelector("body");
+    body.appendChild(p);
+  }
+  var loadMore = function() {
+    var p = document.createElement("p");
+    var text = document.createTextNode("Here is some more text");
+    p.appendChild(text);
+    var body = document.querySelector("body");
+    body.appendChild(p);
+  }
+  window.addEventListener("load", load);
+  window.addEventListener("load", loadMore);
+}());
+```
+
+The resulting page will look like this in the browser:  
+![Multiple event listeners](dom-6.png)
 
 [top](#top)
 ### Custom Tags
@@ -367,46 +407,7 @@ Now the test succeeds is as expected:
 ![Successful test](dom-13.png)
 
 [top](#top)
-### Reacting to events
-Call the `addEventListener` method on any element object. When the event occurs, the function you specify as argument will be called, like this:  
-```javascript
-(function(){
-  window.addEventListener("load", function() {
-    var p = document.createElement("p");
-    var text = document.createTextNode("Here is some text");
-    p.appendChild(text);
-    var body = document.querySelector("body");
-    body.appendChild(p);
-  });
-}());
-```
 
-In this example, we added a function to be called when the _Window_ object is done loading the _document_. The `addEventListener` method can be called multiple times, and every function that is added will be called in turn when the event occurs, so we could have done this:  
-```javascript
-(function(){
-  var load = function() {
-    var p = document.createElement("p");
-    var text = document.createTextNode("Here is some text");
-    p.appendChild(text);
-    var body = document.querySelector("body");
-    body.appendChild(p);
-  }
-  var loadMore = function() {
-    var p = document.createElement("p");
-    var text = document.createTextNode("Here is some more text");
-    p.appendChild(text);
-    var body = document.querySelector("body");
-    body.appendChild(p);
-  }
-  window.addEventListener("load", load);
-  window.addEventListener("load", loadMore);
-}());
-```
-
-The resulting page will look like this in the browser:  
-![Multiple event listeners](dom-6.png)
-
-[top](#top)
 ### The canvas element
 The `canvas` element can be used to draw text and images. We will use it in this example to draw a playing card. The web page will look like this:  
 ![Playing card](dom-7.png)
