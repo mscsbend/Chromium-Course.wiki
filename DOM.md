@@ -5,7 +5,7 @@
   + [Select Elements](#select-elements)
   + [Add elements](#add-elements)
   + [Changing Style](#changing-style)
-  + [Reacting to events](#reacting-to-events) _Add click example here_
+  + [Reacting to events](#reacting-to-events)
   + [The canvas element](#the-canvas-element)
   + [Custom Tags](#custom-tags)
   + [Testing](#testing)
@@ -189,6 +189,11 @@ In this example, we added a function to be called when the _Window_ object is do
 
 The resulting page will look like this in the browser:  
 ![Multiple event listeners](dom-6.png)
+
+You can add an event handler to the `click` event on a button like this:  
+```javascript
+
+```
 
 [top](#top)
 ### The canvas element
