@@ -195,11 +195,85 @@ In this example, we added a function to be called when the _Window_ object is do
 The resulting page will look like this in the browser:  
 ![Multiple event listeners](dom-6.png)
 
-When you implement your _event listener_, you must be careful not to take too much time to handle the event. No other `event` can be handled in the web page until you return from the event listener. It is almost like the mailman having to wait for the recipient to _read _the card before he can deliver the next card. It would be more effective if you could tell the mailman: _This is going to take a while for me to read, so why don't you come back and check if I read it in a while_. The way to do this in JavaScript is my calling the `setTimeout` method on the `window` object. We will get back to this when we talk about _Long Running Processes_ later.
+When you implement your _event listener_, you must be careful not to take too much time to handle the event. No other `event` can be handled in the web page until you return from the event listener. It is almost like the mailman having to wait for the recipient to _read_ the card before he can deliver the next card. It would be more effective if you could tell the mailman: _This is going to take a while for me to read, so why don't you come back and check if I read it in a while_. The way to do this in JavaScript is my calling the `setTimeout` method on the `window` object. We will get back to this when we talk about _Long Running Processes_ later.
 
 You can add an event listener to the `click` event on a button like this:  
-```javascript
+> index.html  
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Events</title>
+  </head>
+  <body>
+    <input id="button" type="button" value="Click me!" />
+    <div id="status">Not clicked yet</div>
+    <script src="main.js"></script> 
+  </body>
+</html>
+```
 
+> main.js  
+```javascript
+(function(){
+  var button = document.querySelector("#button");
+  var status = document.querySelector("#status");
+  button.addEventListener("click", function(event) {
+    status.innerText = "Clicked";
+  });
+}());
+```
+
+There are many different types of events, and the event object has different properties. A list of events can be seen here: [https://developer.mozilla.org/en-US/docs/Web/Events].
+
+You can add multiple handlers to the same event. The browser will call each handler in the order they were added. If you want to prevent other handlers from getting the event, you can call the `stopImmediatePropagation` method on the `event` like this:  
+```javascript
+(function(){
+  var button = document.querySelector("#button");
+  var status = document.querySelector("#status");
+  button.addEventListener("click", function(event) {
+    event.stopImmediatePropagation();
+    status.innerText = "Clicked";
+  });
+  button.addEventListener("click", function(event) {
+    status.innerText = "Clicked, second handler";
+  });
+}());
+```
+
+The second handler is not called.
+
+You can also add the same handler to multiple events. In that case it is useful to know where the event came from. The `event` has a property called `target`. In this example we will use one handler to handle click events from two buttons, and hide the button after it has been clicked.
+> index.html  
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Events</title>
+  </head>
+  <body>
+    <input id="button1" type="button" value="button1" />
+    <input id="button2" type="button" value="button2" />
+    <div id="status">Not clicked yet</div>
+    <script src="main.js"></script> 
+  </body>
+</html>
+```
+
+> main.js  
+```javascript
+(function(){
+  var button1 = document.querySelector("#button1");
+  var button2 = document.querySelector("#button2");
+  var status = document.querySelector("#status");
+  var handler = function(event) {
+    var target = event.target;
+    target.style.display = "none";
+    status.innerText = target.getAttribute("id") + " was clicked";
+  };
+  button1.addEventListener("click", handler);
+  button2.addEventListener("click", handler);
+}());
 ```
 
 [top](#top)
