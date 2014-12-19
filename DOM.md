@@ -152,6 +152,11 @@ Setting the `style` property is the same as setting the `style` attribute of the
 
 [top](#top)
 ### Reacting to events
+Events in the DOM are incidents. Something happened to an element in the web page, and that element emits an `event` to tell whoever cares about it. These event can be caused by user interaction, like a user clicking on a `button` element; actually an `input` element with the `type` attribute set to `button`. They can also be about the loading state of the page or elements in it.
+
+Imagine that you write a Christmas card. You put it in the mailbox. You can think of the card as an `event`. If the mailman never came to pick up the card, no one would know that it was written. Now the mailman comes along and empties the mailbox and delivers the card to the recipient. In JavaScript the recipient of an event is called an _event listener_. The `addEventListener` method on the DOM object tells it that some one cares about the `event`. The method takes one argument which is the function to execute. The `event` object itself is passed as argument to this function when the `event` occurs.
+
+Example:  
 Call the `addEventListener` method on any element object. When the event occurs, the function you specify as argument will be called, like this:  
 ```javascript
 (function(){
@@ -190,7 +195,9 @@ In this example, we added a function to be called when the _Window_ object is do
 The resulting page will look like this in the browser:  
 ![Multiple event listeners](dom-6.png)
 
-You can add an event handler to the `click` event on a button like this:  
+When you implement your _event listener_, you must be careful not to take too much time to handle the event. No other `event` can be handled in the web page until you return from the event listener. It is almost like the mailman having to wait for the recipient to _read _the card before he can deliver the next card. It would be more effective if you could tell the mailman: _This is going to take a while for me to read, so why don't you come back and check if I read it in a while_. The way to do this in JavaScript is my calling the `setTimeout` method on the `window` object. We will get back to this when we talk about _Long Running Processes_ later.
+
+You can add an event listener to the `click` event on a button like this:  
 ```javascript
 
 ```
