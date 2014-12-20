@@ -1,5 +1,5 @@
 Example:  
-![Ringing Bell](dom-14.png)
+[![Ringing Bell](dom-14.png)](http://mscsbend.github.io/book/dom/animation/index.html)
 
 ```html
 <!DOCTYPE html>
