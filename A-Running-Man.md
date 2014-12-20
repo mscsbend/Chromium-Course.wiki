@@ -2,6 +2,7 @@ Example:
 [![A Running Man Example](runner-1.png)](http://mscsbend.github.io/book/projects/runner/index.html)
 
 > index.html  
+
 ```html
 <!DOCTYPE html>
 <html>
@@ -17,6 +18,7 @@ Example:
 ```
 
 > main.js  
+
 ```javascript
 if(!NSMscsBend) {
   var NSMscsBend = {};
