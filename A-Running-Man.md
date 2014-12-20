@@ -18,9 +18,11 @@ Example:
 ```
 
 > background.png  
+
 ![The background](http://mscsbend.github.io/book/projects/runner/background.png)
 
-> body-parts.png
+> body-parts.png  
+
 ![Body Parts](http://mscsbend.github.io/book/projects/runner/body-parts.png)
 
 > main.js  
