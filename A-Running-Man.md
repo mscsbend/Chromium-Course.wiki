@@ -1,4 +1,4 @@
-Example:
+Example:  
 [![A Running Man Example](runner-1.png)](http://mscsbend.github.io/book/projects/runner/index.html)
 
 > index.html  
@@ -49,25 +49,15 @@ NSMscsBend.runner = function(spec) {
   that.renderLimb = function(spec) {
     var context = spec.context;
     context.save();
-    if(spec.parts) {
-      context.translate(spec.hingePoint.x, spec.hingePoint.y);
-      context.rotate(spec.topJointAngle * Math.PI / 180);
-      context.translate(-spec.parts[0].spec.width/2, 0);
-      spec.parts[0].render(context, 0, 0);
-      context.translate(0, spec.parts[0].spec.height);
-      context.rotate(spec.lowerJointAngle * Math.PI / 180);
-      spec.parts[1].render(context, 0, 0);
-    } else {
-      context.translate(spec.hingePoint.x, spec.hingePoint.y);
-      context.beginPath();
-      context.moveTo(0, 0);
-      context.rotate(spec.topJointAngle * Math.PI / 180);
-      context.lineTo(0, spec.length);
-      context.translate(0, spec.length);
-      context.rotate(spec.lowerJointAngle * Math.PI / 180);
-      context.lineTo(0, spec.length);
-      context.stroke();
-    }
+    context.translate(spec.hingePoint.x, spec.hingePoint.y);
+    context.rotate(spec.topJointAngle * Math.PI / 180);
+    context.translate(-spec.parts[0].spec.width/2, 0);
+    spec.parts[0].render(context, 0, 0);
+    context.translate(+spec.parts[0].spec.width/2, 0);
+    context.translate(0, spec.parts[0].spec.height);
+    context.rotate(spec.lowerJointAngle * Math.PI / 180);
+    context.translate(-spec.parts[0].spec.width/2, 0);
+    spec.parts[1].render(context, 0, 0);
     context.restore();
   };
   
@@ -82,7 +72,7 @@ NSMscsBend.runner = function(spec) {
     var head = that.bodyPart({x: 52, y: 2, width: 40, height: 50});
     var body = that.bodyPart({x: 100, y: 2, width: 40, height: 100});
     var upperLeg = that.bodyPart({x: 27, y: 5, width: 20, height: 45});
-    var lowerLeg = that.bodyPart({x: 27, y: 56, width: 20, height: 45});
+    var lowerLeg = that.bodyPart({x: 27, y: 56, width: 68, height: 58});
     var upperArm = that.bodyPart({x: 4, y: 5, width: 20, height: 45});
     var lowerArm = that.bodyPart({x: 4, y: 56, width: 20, height: 45});
     
@@ -91,20 +81,12 @@ NSMscsBend.runner = function(spec) {
     context.translate(center.x, center.y);
     context.rotate(15 * Math.PI / 180);
     context.translate(-center.x, -center.y);
-    // Simple rendering
-    // context.beginPath();
-    // context.ellipse(center.x, 50, 20, 25, 0, 0, Math.PI * 2);
-    // context.fill();
     head.render(context, center.x-20, 25);
-    // Arm back
+    // Arm behind
     that.renderLimb({parts:[upperArm, lowerArm], context: context, hingePoint: {x: center.x, y: 90}, length: 45, topJointAngle: -angle, lowerJointAngle:-45});
-    // Leg back
+    // Leg behind
     that.renderLimb({parts:[upperLeg, lowerLeg], context: context, hingePoint: {x: center.x, y: 165}, length: 45, topJointAngle: angle-10, lowerJointAngle:Math.abs(angle/2)+15});
     // Body
-    // Simple rendering
-    // context.beginPath();
-    // context.ellipse(center.x, 125, 20, 50, 0, 0, Math.PI * 2);
-    // context.fill();
     body.render(context, center.x-20, 75);
     // Arm front
     that.renderLimb({parts:[upperArm, lowerArm], context: context, hingePoint: {x: center.x, y: 90}, length: 45, topJointAngle: angle, lowerJointAngle:-45});
