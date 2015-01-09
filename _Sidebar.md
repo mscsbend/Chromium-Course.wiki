@@ -7,7 +7,7 @@
 [DOM](DOM)  
 ### Part 2 - Projects  
 [A Ringing Bell](A Ringing Bell)  
-[Projectile Motion](Projectile Motion)  
+[Projectile Movement](Projectile Movement)  
 [Slide 15 Puzzle](Slide 15 Puzzle)  
 [A Running Man](A Running Man)  
 [Sudoku](Sudoku)  
