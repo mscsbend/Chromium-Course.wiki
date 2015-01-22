@@ -8,6 +8,7 @@
 ### Part 2 - Projects  
 [A Ringing Bell](A Ringing Bell)  
 [Projectile Movement](Projectile Movement)  
+[Map with location](Map with location)  
 [Slide 15 Puzzle](Slide 15 Puzzle)  
 [A Running Man](A Running Man)  
 [Sudoku](Sudoku)  
