@@ -81,4 +81,5 @@ Create three files; index.html, styles.css, and main.js, and copy, and paste the
 Place these files in the same folder on a web server. If you don't have a web server available, you can use [Google Chrome Dev Editor](https://chrome.google.com/webstore/detail/chrome-dev-editor-develop/pnoffddplpippgcfjdhbmhkofpnaalpg?hl=en), which allows you to run a JavaScript Web App in the built-in web server.
 
 ### Explanation
-Let's take a look at what is happening here. 
+Look up the description of the `XMLHttpRequest` object here:
+<https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest>
