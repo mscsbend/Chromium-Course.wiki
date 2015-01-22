@@ -5,7 +5,8 @@ In this article I am going to show you with a few lines of JavaScript how you ca
 ### The code
 Create three files; index.html, styles.css, and main.js, and copy, and paste the following into them.
 
->index.html  
+>index.html
+
 ```
 <!DOCTYPE html>
 <html>
@@ -22,7 +23,8 @@ Create three files; index.html, styles.css, and main.js, and copy, and paste the
 </html>
 ```
 
->styles.css  
+>styles.css
+
 ```
 #map {
   width: 1000px;
@@ -30,7 +32,8 @@ Create three files; index.html, styles.css, and main.js, and copy, and paste the
 }
 ```
 
->main.js  
+>main.js
+
 ```
 (function(){
   window.addEventListener("load", function() {
