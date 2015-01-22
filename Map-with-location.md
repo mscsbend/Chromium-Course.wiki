@@ -1,0 +1,84 @@
+In this article I am going to show you with a few lines of JavaScript how you can show your current location based on your IP address.
+
+{<3>}![Screenshot](/content/images/2015/01/location.png)
+
+### The code
+Create three files; index.html, styles.css, and main.js, and copy, and paste the following into them.
+
+>index.html
+```
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My location</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://maps.googleapis.com/maps/api/js?v=3.exp"></script>
+    <script src="main.js"></script> 
+  </head>
+  <body>
+    <div>Current location: <span id="location"></span></div>
+    <div id="map"></div>
+  </body>
+</html>
+```
+
+>styles.css
+```
+#map {
+  width: 1000px;
+  height: 500px;
+}
+```
+
+>main.js
+```
+(function(){
+  window.addEventListener("load", function() {
+    var element = document.querySelector("#location");
+    var map = document.querySelector("#map");
+    var request = new XMLHttpRequest();
+    request.onreadystatechange = function() {
+      if(request.status === 200) {
+        if(request.readyState === 4) {
+          var location = request.response;
+          element.innerText = "[" + location.ip + "] " 
+            + location.city + " " 
+            + location.region_code + ", " 
+            + location.country_code;
+          map.innerText = "generating map..."
+          loadMap(location, map, element.innerText);
+        }
+      } else if (request.status === 0) {
+        element.innerText = "loading...";
+      } else {
+        element.innerText = "unknown";
+        map.innerText = "";
+      } 
+    };
+    element.innerText = "requesting...";
+    request.responseType = "json";
+    request.open("GET", "http://freegeoip.net/json");
+    request.send();
+  });
+  
+  var loadMap = function(location, element, title) {
+    var latlng = new google.maps.LatLng(location.latitude, location.longitude);
+    var mapOptions = {
+      zoom: 8,
+      center: latlng
+    }
+    var map = new google.maps.Map(element, mapOptions);
+  
+    var marker = new google.maps.Marker({
+        position: latlng,
+        map: map,
+        title: title
+    });
+  };
+}());
+```
+
+Place these files in the same folder on a web server. If you don't have a web server available, you can use [Google Chrome Dev Editor](https://chrome.google.com/webstore/detail/chrome-dev-editor-develop/pnoffddplpippgcfjdhbmhkofpnaalpg?hl=en), which allows you to run a JavaScript Web App in the built-in web server.
+
+### Explanation
+Let's take a look at what is happening here. 
