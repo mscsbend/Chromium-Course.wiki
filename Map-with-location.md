@@ -1,6 +1,6 @@
 In this article I am going to show you with a few lines of JavaScript how you can show your current location based on your IP address.
 
-{<3>}![Screenshot](/content/images/2015/01/location.png)
+![Screenshot](map-location-1.png)
 
 ### The code
 Create three files; index.html, styles.css, and main.js, and copy, and paste the following into them.
