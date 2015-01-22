@@ -87,6 +87,12 @@ Place these files in the same folder on a web server. If you don't have a web se
 Look up the description of the `XMLHttpRequest` object here:
 <https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest>
 
+A more precise way of getting the location is described here:  
+<http://www.w3schools.com/htmL/html5_geolocation.asp>
+
+### Challenge
+Modify the code so that it first tries to use the HTML5 GeoLocation, and then falls back to using the FreeGeoIP service if it is not available, like if the user denies the request.
+
 ### Other JSON services
 [Google Maps](https://developers.google.com/maps/documentation/webservices/)  
 [Weather Forecast](http://openweathermap.org/api)  
