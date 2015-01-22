@@ -85,4 +85,4 @@ Place these files in the same folder on a web server. If you don't have a web se
 
 ### Explanation
 Look up the description of the `XMLHttpRequest` object here:
-(https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest)
+<https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest>
