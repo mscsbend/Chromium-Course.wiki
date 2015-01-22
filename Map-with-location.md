@@ -57,7 +57,7 @@ Create three files; index.html, styles.css, and main.js, and copy, and paste the
     };
     element.innerText = "requesting...";
     request.responseType = "json";
-    request.open("GET", "http://freegeoip.net/json");
+    request.open("GET", "http://freegeoip.net/json/");
     request.send();
   });
   
