@@ -86,3 +86,9 @@ Place these files in the same folder on a web server. If you don't have a web se
 ### Explanation
 Look up the description of the `XMLHttpRequest` object here:
 <https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest>
+
+### Other JSON services
+[Google Maps](https://developers.google.com/maps/documentation/webservices/)  
+[Weather Forecast](http://openweathermap.org/api)  
+[Wikipedia](https://www.mediawiki.org/wiki/API:Main_page)  
+[Movie search](http://www.omdbapi.com/)
