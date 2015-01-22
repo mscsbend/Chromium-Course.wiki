@@ -30,7 +30,7 @@ Create three files; index.html, styles.css, and main.js, and copy, and paste the
 }
 ```
 
->main.js
+>main.js  
 ```
 (function(){
   window.addEventListener("load", function() {
@@ -82,4 +82,4 @@ Place these files in the same folder on a web server. If you don't have a web se
 
 ### Explanation
 Look up the description of the `XMLHttpRequest` object here:
-<https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest>
+(https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest)
